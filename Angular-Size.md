@@ -1,5 +1,3 @@
-# Angular Size
-
 # Conversion between absolute and angular size units
 
 <figure>
@@ -12,8 +10,7 @@ length <span class="math inline"><em>x</em></span> (radian) in the unit
 circle.</figcaption>
 </figure>
 
-As mentioned in <a href="Describing_Precision" class="wikilink"
-title="Describing Precision">Describing Precision</a>, group size is
+As mentioned in [[Describing-Precision"]], group size is
 often measured in terms of its angular diameter in addition to reporting
 absolute length. Angles can be measured equivalently either in degree or
 in radian. If $`x`$ is the angular measurement in radian, and
