@@ -1,5 +1,3 @@
-**Title page "Fliers" to replace existing page of that name**
-
 # Fliers - Defects or Outliers?
 
 To target shooters a shot is colloquially labeled as a "flier" if the
