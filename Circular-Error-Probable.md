@@ -3,10 +3,10 @@
 # Circular Error Probable (CEP)
 
 The Circular Error Probable $CEP(p)$ for
-$p \in [0,1)$ is the estimated radius of the smallest circle that is expected to cover proportion $p$ of the shot group. Some authors restrict the name "CEP" to the case of $p = 0.5$, and refer to, e.g., $R95$ for $p = 0.95$. We make no such distinction here. How $CEP(p)$ should be estimated depends on what assumptions are made regarding the distribution of radial errors, i.e., the distribution of miss distances of shots to the point of aim (POA). In turn, the distribution of radial error depends on the bivariate distribution of ***x***- and ***y***-coordinates of the shots. If the ***x**''- and***y**''-coordinates of the shots follow a bivariate normal distribution, the radial error around the POA can follow one of several distributions, depending on the cirumstances (Beckmann [[1962|CEP-literature#Beckmann1962]];
+$p \in [0,1)$ is the estimated radius of the smallest circle that is expected to cover proportion $p$ of the shot group. Some authors restrict the name "CEP" to the case of $p = 0.5$, and refer to, e.g., $R95$ for $p = 0.95$. We make no such distinction here. How $CEP(p)$ should be estimated depends on what assumptions are made regarding the distribution of radial errors, i.e., the distribution of miss distances of shots to the point of aim (POA). In turn, the distribution of radial error depends on the bivariate distribution of ***x***- and ***y***-coordinates of the shots. If the ***x***- and ***y***-coordinates of the shots follow a bivariate normal distribution, the radial error around the POA can follow one of several distributions, depending on the circumstances (Beckmann [[1962|CEP-literature#Beckmann1962]];
 [[1964|CEP-literature#Beckmann1964]]):
 
-> ![Distribution of radial error (red arrow) in different kinds of bivariate normal distribution. POA = point of aim, POI = mean point of impact"](media/radialErrorDistributions.jpg)
+> ![Distribution of radial error (red arrow) in different kinds of bivariate normal distribution. POA = point of aim, POI = mean point of impact](media/radialErrorDistributions.jpg)
 > 
 > Distribution of radial error (red arrow) in different kinds
 > of bivariate normal distribution. POA = point of aim, POI = mean point
@@ -137,7 +137,6 @@ implementation:
   distribution function is very close but can diverge from it for
   $p < 0.25$ with some distribution shapes.
 
-<!-- -->
 
 - The Grubbs-Patnaik estimator
   ([[Grubbs, 1964|CEP-literature#Grubbs1964]]) differs from the Grubbs-Pearson
@@ -148,7 +147,6 @@ implementation:
   some distribution shapes, the approximation can diverge significantly
   from the true cumulative distribution function.
 
-<!-- -->
 
 - The Grubbs-Liu estimate was not proposed by Grubbs but can be
   constructed following the same principle as his original estimators.
@@ -157,7 +155,6 @@ implementation:
   four-moment non-central $\chi^{2}$-approximation of the true
   cumulative distribution function of radial error.
 
-<!-- -->
 
 - The [[Rayleigh estimator|Closed-Form-Precision]] uses the Rayleigh
   quantile function for radial error
@@ -175,7 +172,6 @@ implementation:
     calculating MSE. With large bias however, the RMSE estimator becomes
     seriously wrong.
 
-<!-- -->
 
 - The [[Ethridge (1983)|CEP-literature#Ethridge1983]] estimator is not based on
   the assumption of bivariate normality of
@@ -189,7 +185,7 @@ implementation:
 
 # Comparing CEP estimators
 
-If the true variances of ***x**''- and***y**''-coordinates as well as
+If the true variances of ***x***- and ***y***-coordinates as well as
 their covariance is known then the closed-form general correlated normal
 estimator is ideal.
 
