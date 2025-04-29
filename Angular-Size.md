@@ -1,16 +1,8 @@
 # Conversion between absolute and angular size units
 
-<figure>
-<img src="media/AnglesCircle.jpg"
-title="Angle in degree and radian|Angle \varphi (degree) with corresponding arc length x (radian) in the unit circle."
-width="236" />
-<figcaption>Angle in degree and radian|Angle <span
-class="math inline"><em>φ</em></span> (degree) with corresponding arc
-length <span class="math inline"><em>x</em></span> (radian) in the unit
-circle.</figcaption>
-</figure>
+[[media/AnglesCircle.jpg|alt=Angle in degree and radian]]
 
-As mentioned in [[Describing-Precision]], group size is
+As mentioned in [[Describing-Precision|Describing Precision]], group size is
 often measured in terms of its angular diameter in addition to reporting
 absolute length. Angles can be measured equivalently either in degree or
 in radian. If $`x`$ is the angular measurement in radian, and
@@ -42,11 +34,8 @@ provides an interactive online tool to convert between absolute and
 angular size units.
 
   
-== Calculating the angular diameter of an object ==
-<img src="media/AnglesCenter.jpg"
-title="Angular diameter|Angular diameter of object with absolute size s at distance to target d. Right triangle formed by d and object of size s/2. s corresponds to angle \alpha (degree) and arc length x (radian)."
-width="417"
-alt="Angular diameter|Angular diameter of object with absolute size s at distance to target d. Right triangle formed by d and object of size s/2. s corresponds to angle \alpha (degree) and arc length x (radian)." />
+## Calculating the angular diameter of an object
+[[media/AnglesCenter.jpg|alt=Angular diameter|Angular diameter of object with absolute size s at distance to target d. Right triangle formed by d and object of size s/2. s corresponds to angle \alpha (degree) and arc length x (radian).|width=417px]]
 
 The angle $`\alpha`$ subtended by an object of size $`s`$ at distance
 $`d`$ can be calculated from the right triangle with hypotenuse of
@@ -106,33 +95,18 @@ $`d`$ given absolute object size $`s`$ and angle $`\alpha`$**:
 
 ## Less accurate calculation of angular size
 
-<figure>
-<img src="media/AnglesSit.jpg"
-title="Approximate angular diameter|Object &quot;sits&quot; on line of sight: right triangle formed by distance to target d and object of size s. s corresponds to angle \alpha&#39; (degree) and arc length x&#39; (radian)."
-width="334" />
-<figcaption>Approximate angular diameter|Object "sits" on line of sight:
-right triangle formed by distance to target <span
-class="math inline"><em>d</em></span> and object of size <span
-class="math inline"><em>s</em></span>. <span
-class="math inline"><em>s</em></span> corresponds to angle <span
-class="math inline"><em>α</em><sup>′</sup></span> (degree) and arc
-length <span class="math inline"><em>x</em><sup>′</sup></span>
-(radian).</figcaption>
-</figure>
+[[media/AnglesSit.jpg|alt=Approximate angular diameter|Object "sits" on line of sight:
+right triangle formed by distance to target d and object of size s. s corresponds to angle α′ (degree) and arc
+length x′
+(radian).|width=334px]]
 
-<figure>
-<img src="media/AnglesCmp.jpg"
-title="Angular size comparison|Comparison between actual angular diameter \alpha (red) and the approximate angular size \alpha&#39; (blue) as well as between arc lengths x (red) and x&#39; (blue) corresponding to s at distance d."
-width="410" />
-<figcaption>Angular size comparison|Comparison between actual angular
-diameter <span class="math inline"><em>α</em></span> (red) and the
-approximate angular size <span
-class="math inline"><em>α</em><sup>′</sup></span> (blue) as well as
-between arc lengths <span class="math inline"><em>x</em></span> (red)
-and <span class="math inline"><em>x</em><sup>′</sup></span> (blue)
-corresponding to <span class="math inline"><em>s</em></span> at distance
-<span class="math inline"><em>d</em></span>.</figcaption>
-</figure>
+[[media/AnglesCmp.jpg|alt=Angular size comparison|Comparison between actual angular
+diameter α (red) and the
+approximate angular size α′ (blue) as well as
+between arc lengths x (red)
+and x′ (blue)
+corresponding to s at distance
+d.|width=410px]]
 
 Sometimes, a slightly different angular size is reported as
 corresponding to absolute size $`s`$ at distance $`d`$: This is the
