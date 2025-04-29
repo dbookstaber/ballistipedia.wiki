@@ -1,10 +1,11 @@
 # Precision vs Accuracy
 
-<figure>
-<img src="media/Precision_v_Accuracy.png" width="600" alt="Precision_v_Accuracy.png" />
-<figcaption>Precision vs Accuracy</figcaption>
-</figure>
-
+> <figure>
+> <img src="media/Precision_v_Accuracy.png" width="600" alt="Precision_v_Accuracy.png" />
+> 
+> Precision vs Accuracy
+> </figure>  
+  
 Before going any further we need to distinguish precision from accuracy, and show why we care so
 much about the former, but won't be dealing with the latter at all. Note
 that here we use the specific statistical meaning of these terms, even
@@ -25,9 +26,7 @@ distances between individual shots than a less precise system. However
 in contrast to accuracy, precision can't be "adjusted" into a shooting
 system by dialing some knob on the weapon.
 
-> <figure>
-> <img src="media/PrecisionVsAccuracy2.png" alt="PrecisionVsAccuracy2.png" />
-> </figure>
+> ![](media/PrecisionVsAccuracy2.png)
 
 
 # Precision in Shooting
