@@ -4,7 +4,7 @@ precision of projectile weapon systems.[^1]
 High level topics, which are good places to start exploring the site,
 include:
 
-- [[What is Precision?|What-is-Precision?]]: An important
+- [[What is Precision?|What-is-Precision]]: An important
   explanation of the difference between precision and accuracy as the
   terms are used in statistics
 - [[Why BPC|Why-BPC]]: How
