@@ -19,7 +19,7 @@ broadly accepted model of a random variable like the dispersion of a
 physical gunshot from its center point. The normal distribution is
 parameterized by its mean and standard deviation, or
 $(\mu, \sigma)$. As explained in
-*[[What is Precision?|What-is-Precision?]]* we are only
+[[What is Precision?|What-is-Precision]] we are only
 interested in the dispersion component, since the center point of impact
 is controlled by
 [[sighting in the gun|FAQ#How-many-shots-do-I-need-to-sight-in.3F]] (i.e., adjusting its
