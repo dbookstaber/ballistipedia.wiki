@@ -28,8 +28,7 @@ $$\widehat{\sigma^{2}_{ML}} = \frac{1}{2N} \cdot \text{SSR}$$
 
 When the $(\mu_{X}, \mu_{Y})$-center is estimated by
 $(\bar{x}, \bar{y})$, the
-<a href="Closed_Form_Precision#Bessel_correction_factor"
-class="wikilink" title="Bessel correction">Bessel correction</a> is
+[[Bessel correction|Closed-Form-Precision#Bessel-correction-factor]] is
 required to make the ML-estimate of the variance unbiased:
 
 $$\widehat{\sigma^{2}_{ub}} = \frac{N}{N-1} \cdot \frac{1}{2N} \cdot \text{SSR} = \frac{1}{2(N-1)} \cdot \text{SSR}$$
@@ -49,9 +48,7 @@ $$E(Q) = \sqrt{2} \cdot \frac{\Gamma\left(\frac{k+1}{2}\right)}{\Gamma\left(\fra
 When $X$ is a normally distributed random variable
 with $n$ observations, and $$s^{2} := \frac{1}{n-1} \sum\limits_{i=1}^{n}(x-\bar{x})^{2}$$ is
 the Bessel-corrected variance estimate, $E(s^{2}) = \sigma^{2}$. Then
-<a href="Closed_Form_Precision#Gaussian_correction_factor"
-class="wikilink"
-title="$c_{4}(n)$ is the correction factor">$c_{4}(n)$
+$c_{4}(n)$ [[is the correction factor|Closed-Form-Precision#Gaussian-correction-factor]]
 is the correction factor</a> such that $E(s) = c_{4}(n) \cdot \sigma$. With
 $Q$ as given above, $c_{4}(n) = \frac{1}{\sqrt{k}} \cdot E(Q)$ with
 $k := n-1$:
