@@ -1,6 +1,6 @@
 ## Introduction
 
-Ballistic Precision Classification™ is a mathematically rigorous system
+Ballistic Precision Classification is a mathematically rigorous system
 for describing and understanding the precision of ballistic tools like
 rifles. It provides information that is:
 
@@ -28,7 +28,7 @@ component, but also compute its expected shooting precision.[^1]
 <table>
 <thead>
 <tr>
-<th><p>BPC™</p></th>
+<th><p>BPC</p></th>
 <th><p>Sigma (σ)</p></th>
 <th><p>Typical examples</p></th>
 <th><p>Shots within<br />
@@ -89,7 +89,7 @@ the extreme spread of a 3- or 5-shot group:
 <table>
 <thead>
 <tr>
-<th><p>BPC™</p></th>
+<th><p>BPC</p></th>
 <th><p>5-shot Groups<br />
 ⌀ &lt; 1MOA</p></th>
 <th><p>Median 5-shot<br />
@@ -169,11 +169,11 @@ subsonic projectiles can begin to suffer after just 25 yards.
 
 ### Nomenclature
 
-BPC™ is only meaningful when it conforms to established terms and
+BPC is only meaningful when it conforms to established terms and
 conventions. BPC must be determined by testing in accordance with
 [[the BPC Protocol|#Protocol]] described in this document.
 
-Ballistic Precision Classification™ must be supported by the following
+Ballistic Precision Classification must be supported by the following
 descriptive parameters:
 
 1.  Product tested. (Any component, or group of components, associated
@@ -233,8 +233,7 @@ have independent $N(0,\sigma)$ distributions along orthogonal
 axes, the radius of each shot is described by the Rayleigh probability
 density function:
 
-  
-  $$f(r,\sigma)=\frac{r}{\sigma^2}e^{−r^2/2\sigma^2}$$
+$$f(r,\sigma)=\frac{r}{\sigma^2}e^{−r^2/2\sigma^2}$$
 
 The [[unbiased estimator for the parameter σ|Closed-Form-Precision#Rayleigh-Estimates]] comes from $\widehat{\sigma^2} = \frac{\sum r_i^2}{2(n−1)}$, with confidence
 $$\widehat{\sigma^2} \sim \frac{\sum r^2}{\chi_{2n-2}^2}$$
@@ -257,7 +256,7 @@ whatever group size is being studied.
 
 ## Protocol
 
-The Ballistic Precision Classification™ shall be the upper bound of the
+The Ballistic Precision Classification shall be the upper bound of the
 90% confidence range on estimated sigma, in units of MOA, multiplied by
 10 and rounded to the nearest integer. For example, if the 90%
 confidence value for sigma on a tested gun is 0.47MOA, then the BPC
@@ -285,24 +284,21 @@ multiple groups can be used.
 
 **Calculations:** The formulas to transform these data into a confidence
 interval for sigma, and the corresponding BPC, are shown in
-[[Media:BallisticAccuracyClassification.xlsx|Media:BallisticAccuracyClassification.xlsx]].
+[BallisticAccuracyClassification.xlsx](https://github.com/dbookstaber/ballistipedia/wiki/media/BallisticAccuracyClassification.xlsx).
 Given a sample of *n* shots, over *g* groups, at a distance *d*:
 
 1.  For each measurement, convert to units of MOA. For example, if
     measurements are taken in inches, and the target was shot at a
     distance of *d* yards, then divide each measurement by 0.01047*d*
-2.  For each group *g*, calculate the center of the group as
-    $(\bar{x}_{i \in g},\bar{y}_{i \in g})$
+2.  For each group *g*, calculate the center of the group as $(\bar{x}_{i \in g}, \bar{y}_{i \in g})$
 3.  For each shot *i*, find its radius squared relative to the center of
-    the group as $r_i^2=(x_i−\bar{x}_g)^2+(y_i−\bar{y}_g)^2$
+    the group as $r_i^2 = (x_i−\bar{x}_g)^2 + (y_i−\bar{y}_g)^2$
 4.  Calculate the upper 90% confidence value for sigma as
     `σ`<sub>`U`</sub>`=SQRT[SUM(r2)/CHIINV(0.95,2n-2g)]`
 5.  Calculate the Ballistic Precision Class as
     `=ROUND(10 × σ`<sub>`U`</sub>`,0)`
 
 ## Notes
-
-<references />
 
 [^1]: The proportion of shots expected to fall within radius *rσ* of the
     center of impact is $1-e^{-r^2/2}$.
