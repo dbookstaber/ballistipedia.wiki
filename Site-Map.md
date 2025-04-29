@@ -1,6 +1,6 @@
 # [[Home|Home]]
 
-- [[What is Precision?|What-is-Precision?]]
+- [[What is Precision?|What-is-Precision]]
 - [[Describing Precision|Describing-Precision]]
   - [[Angular Size|Angular-Size]]
 - [[Precision Models|Precision-Models]]
@@ -18,9 +18,8 @@
 - [[Prior Art|Prior-Art]]
 - [[CEP literature|CEP-literature]]
 
-# [[Examples|:Category:Examples]]
+# [[Examples]]
 
-- [[Printable Targets|:Category:Printable-Targets]]
 - [[22LR CCI 40gr HV 40-shot 100-yard Example|22LR-CCI-40gr-HV-40-shot-100-yard-Example]]
 - [[300BLK Subsonic 20-shot 100-yard Example|300BLK-Subsonic-20-shot-100-yard-Example]]
 - [[300BLK Subsonic 60-shot 100-yard Example|300BLK-Subsonic-60-shot-100-yard-Example]]
