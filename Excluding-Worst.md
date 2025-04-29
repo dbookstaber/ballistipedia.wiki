@@ -1,5 +1,3 @@
-# Excluding Worst
-
 ## Extreme Spread Excluding Worst Shot
 
 Extreme spread is, by definition, sensitive to extreme events
@@ -20,7 +18,7 @@ red line is extreme spread. Dashed blue line is extreme spread excluding
 worst shot.
 
 <figure>
-<img src="media/Ex0-1.png" title="Ex0-1.png" width="800" />
+<img src="media/Ex0-1.png" width="800" alt="Ex0-1.png" />
 <figcaption>Ex0-1.png</figcaption>
 </figure>
 
@@ -29,7 +27,7 @@ a 10-shot group is about the same as extreme spread of regular 5-shot
 group.
 
 <figure>
-<img src="media/Ex1-1.png" title="Ex1-1.png" width="800" />
+<img src="media/Ex1-1.png" width="800" alt="Ex1-1.png" />
 <figcaption>Ex1-1.png</figcaption>
 </figure>
 
@@ -39,7 +37,7 @@ random 3% of shots were pulled from distribution with standard deviation
 three times higher than usual.
 
 <figure>
-<img src="media/Ex2-1.png" title="Ex2-1.png" width="800" />
+<img src="media/Ex2-1.png" width="800" alt="Ex2-1.png" />
 <figcaption>Ex2-1.png</figcaption>
 </figure>
 

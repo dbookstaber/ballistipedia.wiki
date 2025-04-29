@@ -1,22 +1,14 @@
-# Precision Models
-
-<B>Previous:</B> <a href="Describing_Precision" class="wikilink"
-title="Describing Precision">Describing Precision</a>
+<B>Previous:</B> [[Describing-Precision|Describing Precision]]
 
 # Models of Dispersion
 
 We present five models for measuring and analyzing precision:
 
-1.  <a href="Closed_Form_Precision" class="wikilink"
-    title="Closed Form Precision">Closed Form Precision</a>
-2.  <a href="Circular_Error_Probable" class="wikilink"
-    title="Circular Error Probable">Circular Error Probable</a>
-3.  <a href="Elliptic_Error_Probable" class="wikilink"
-    title="Elliptic Error Probable">Elliptic Error Probable</a>
-4.  <a href="Range_Statistics" class="wikilink"
-    title="Range Statistics">Range Statistics</a>
-5.  <a href="Order_Statistics" class="wikilink"
-    title="Order Statistics">Order Statistics</a>
+1.  [[Closed-Form-Precision|Closed Form Precision]]
+2.  [[Circular-Error-Probable|Circular Error Probable]]
+3.  [[Elliptic-Error-Probable|Elliptic Error Probable]]
+4.  [[Range-Statistics|Range Statistics]]
+5.  [[Order-Statistics|Order Statistics]]
 
 Before selecting one consider the following background:
 
@@ -26,23 +18,21 @@ Before selecting one consider the following background:
 distribution](http://en.wikipedia.org/wiki/Normal_distribution) is the
 broadly accepted model of a random variable like the dispersion of a
 physical gunshot from its center point. The normal distribution is
-parameterized by its mean and standard deviation, or $`(\mu, \sigma)`$.
-As explained in *<a href="What_is_Precision?" class="wikilink"
-title="What is Precision?">What is Precision?</a>* we are only
+parameterized by its mean and standard deviation, or
+$(\mu, \sigma)$. As explained in
+*[[What-is-Precision?|What is Precision?]]* we are only
 interested in the dispersion component, since the center point of impact
 is controlled by
-<a href="FAQ#How_many_shots_do_I_need_to_sight_in.3F" class="wikilink"
-title="sighting in the gun">sighting in the gun</a> (i.e., adjusting its
+[[FAQ#How-many-shots-do-I-need-to-sight-in.3F|sighting in the gun]] (i.e., adjusting its
 aiming device). Therefore we will assume that a gunner can dial
-$`\mu \approx 0`$ and leave that parameter out of the question in what
-follows.
+$\mu \approx 0$ and leave that parameter out of the question in
+what follows.
 
 Since we are interested in shot dispersion on a two-dimensional target
 we will look at a [bivariate normal
 distribution](http://en.wikipedia.org/wiki/Bivariate_normal_distribution),
 which has separate parameters for the standard deviation in each
-dimension, $`\sigma_x, \sigma_y`$, as well as a correlation parameter
-*ρ*.
+dimension, $\sigma_x, \sigma_y$, as well as a correlation parameter *ρ*.
 
 ## Uncorrelated Bivariate Normal
 
@@ -51,10 +41,9 @@ between the horizontal and vertical dispersion of gunshots. Therefore,
 throughout our analysis we will assume *ρ* = 0.
 
 We do know that targets can often exhibit vertical or horizontal
-stringing, and therefore $`\sigma_x \neq \sigma_y`$. To the extent these
+stringing, and therefore $\sigma_x \neq \sigma_y$. To the extent these
 parameters are not equal they produce
-<a href="Elliptic_Error_Probable" class="wikilink"
-title="elliptic">elliptic</a> instead of circular shot groups.
+[[Elliptic-Error-Probable|elliptic]] instead of circular shot groups.
 
 However, we know some of the significant sources of stringing and can
 potentially factor them out:
@@ -64,54 +53,47 @@ potentially factor them out:
     variance” term from that axis. E.g., *Suppose the orthogonal
     component of wind is ranging at random from 0-10mph during the
     shooting. Given lag-time*t*this will expand the no-wind horizontal
-    dispersion at the target by $`\sigma_w`$.*[^1] Since variances are
-    additive we could adjust $`\sigma_x`$ via the equation
-    $`{\sigma'}_x^2 = \sigma_x^2 - \sigma_w^2`$.
+    dispersion at the target by $\sigma_w$.*[^1] Since
+    variances are additive we could adjust $\sigma_x$ via the
+    equation ${\sigma'}_x^2 = \sigma_x^2 - \sigma_w^2$.
 2.  The primary source of y-specific variance is muzzle velocity, which
     we can actually measure with a chronograph (or assert) and then
     remove from that axis. E.g., "If standard deviation of muzzle
-    velocity is $`\sigma_{mv}`$ then, given the bullet's ballistic model
-    for the given target distance, the vertical spread attributable to
-    that is some $`\sigma_v`$. Here too we can remove this known source
-    of dispersion from our samples via the equation
-    $`{\sigma'}_y^2 = \sigma_y^2 - \sigma_v^2`$. This adjustment is
-    shown in several of the examples:
-    - <a href="22LR_CCI_40gr_HV_40-shot_100-yard_Example" class="wikilink"
-      title="22LR CCI 40gr HV 40-shot 100-yard Example">22LR CCI 40gr HV
-      40-shot 100-yard Example</a>
-    - <a href="300BLK_Subsonic_20-shot_100-yard_Example" class="wikilink"
-      title="300BLK Subsonic 20-shot 100-yard Example">300BLK Subsonic 20-shot
-      100-yard Example</a>
+    velocity is $\sigma_{mv}$ then, given the bullet's ballistic
+    model for the given target distance, the vertical spread
+    attributable to that is some $\sigma_v$. Here too we can
+    remove this known source of dispersion from our samples via the
+    equation ${\sigma'}_y^2 = \sigma_y^2 - \sigma_v^2$. This adjustment is shown in several
+    of the examples:
+    - [[22LR-CCI-40gr-HV-40-shot-100-yard-Example|22LR CCI 40gr HV
+      40-shot 100-yard Example]]
+    - [[300BLK-Subsonic-20-shot-100-yard-Example|300BLK Subsonic 20-shot
+      100-yard Example]]
 
 # Statistical Analysis of Dispersion
 
 In view of the preceding:
 
-1.  The <a href="Closed_Form_Precision" class="wikilink"
-    title="Closed Form Precision">Closed Form Precision</a> model
+1.  The [[Closed-Form-Precision|Closed Form Precision]] model
     requires that we assume the shot group is, or can be normalized to
     be, a fairly symmetric bivariate Gaussian process. This assumption
     is the most amenable to statistical analysis.
-2.  <a href="Order_Statistics" class="wikilink"
-    title="Order Statistics">Order Statistics</a> are slightly less
+2.  [[Order-Statistics|Order Statistics]] are slightly less
     efficient and amenable to abstract analysis, but are both more
     robust and easier to apply "in the field."
-3.  <a href="Circular_Error_Probable" class="wikilink"
-    title="Circular Error Probable">Circular Error Probable</a>
+3.  [[Circular-Error-Probable|Circular Error Probable]]
     disregards any ellipticity in the actual shot process in order to
     characterize precision using a single parameter. Since most of
     precision estimation is for the purposes of comparing loads, rifles,
     and shooters, we need a single number and we don't care if the
     dispersion is elliptic: tighter is always better.
-4.  <a href="Elliptic_Error_Probable" class="wikilink"
-    title="Elliptic Error Probable">Elliptic Error Probable</a> allows
+4.  [[Elliptic-Error-Probable|Elliptic Error Probable]] allows
     for a full characterization of the General Bivariate Normal model.
     For some applications – e.g., computing hit probabilities on
     non-circular targets – we want to preserve statistically significant
     ellipticity.
 5.  Extreme Spread and the other
-    <a href="Range_Statistics" class="wikilink"
-    title="Range Statistics">Range Statistics</a>, which increase with
+    [[Range-Statistics|Range Statistics]], which increase with
     number of shots per group *n*, do not have any useful functional
     forms. The characteristics of these measures have to be derived from
     Monte Carlo simulation. They are the least efficient statistics but
@@ -120,12 +102,11 @@ In view of the preceding:
 
 One practical question that many shooters raise is what to do with
 outliers, known in the sport as "fliers." We address
-<a href="Fliers" class="wikilink" title="fliers here">fliers here</a>.
+[[Fliers|fliers here]].
 
 # Tools
 
-See <a href="Measuring_Tools" class="wikilink"
-title="Measuring Tools">Measuring Tools</a> for convenient ways of
+See [[Measuring-Tools|Measuring Tools]] for convenient ways of
 measuring and analyzing precision.
 
 # References

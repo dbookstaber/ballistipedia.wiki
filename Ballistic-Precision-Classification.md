@@ -1,5 +1,3 @@
-# Ballistic Precision Classification
-
 ## Introduction
 
 Ballistic Precision Classification™ is a mathematically rigorous system
@@ -11,7 +9,7 @@ rifles. It provides information that is:
 - Statistically sound enough for experts to validate
 
 *For more background see
-<a href="Why_BPC" class="wikilink" title="Why BPC">Why BPC</a>.*
+[[Why-BPC|Why BPC]].*
 
 All firearms and components can be assigned a Ballistic Precision Class™
 (BPC™), which fully characterizes their accuracy potential. Lower
@@ -151,8 +149,8 @@ Group Spread</p></th>
 ### Understanding MOA
 
 Accuracy is described in
-<a href="Angular_Size" class="wikilink" title="angular terms">angular
-terms</a>, most commonly using the unit "Minute of Arc" (MOA). One arc
+[[Angular-Size|angular
+terms]], most commonly using the unit "Minute of Arc" (MOA). One arc
 minute spans 1.047" at 100 yards. Rifle shooters often practice on 100
 yard targets, and so they often think in terms of how wide their groups
 are at 100 yards. People often just round it off and think of 1 MOA as
@@ -174,8 +172,8 @@ subsonic projectiles can begin to suffer after just 25 yards.
 
 BPC™ is only meaningful when it conforms to established terms and
 conventions. BPC must be determined by testing in accordance with
-<a href="#Protocol" class="wikilink" title="the BPC Protocol">the BPC
-Protocol</a> described in this document.
+[[#Protocol|the BPC
+Protocol]] described in this document.
 
 Ballistic Precision Classification™ must be supported by the following
 descriptive parameters:
@@ -233,18 +231,16 @@ class="wikilink"
 title="we use the Rayleigh distribution to model the radius r">we use
 the Rayleigh distribution to model the radius r</a>, or dispersion of
 each shot, from the center of impact. When the coordinates of the shots
-have independent $`N(0,\sigma)`$ distributions along orthogonal axes,
-the radius of each shot is described by the Rayleigh probability density
-function:
+have independent $N(0,\sigma)$ distributions along orthogonal
+axes, the radius of each shot is described by the Rayleigh probability
+density function:
 
   
-  $`f(r,\sigma)=\frac{r}{\sigma^2}e^{−r^2/2\sigma^2}`$
+  $$f(r,\sigma)=\frac{r}{\sigma^2}e^{−r^2/2\sigma^2}$$
 
-The <a href="Closed_Form_Precision#Rayleigh_Estimates" class="wikilink"
-title="unbiased estimator for the parameter σ">unbiased estimator for
-the parameter σ</a> comes from
-$`\widehat{\sigma^2} = \frac{\sum r_i^2}{2(n−1)}`$, with confidence
-$`\widehat{\sigma^2} \sim \frac{\sum r^2}{\chi_{2n-2}^2}`$.
+The [[Closed-Form-Precision#Rayleigh-Estimates|unbiased estimator for
+the parameter σ]] comes from $\widehat{\sigma^2} = \frac{\sum r_i^2}{2(n−1)}$, with confidence
+$$\widehat{\sigma^2} \sim \frac{\sum r^2}{\chi_{2n-2}^2}$$.
 
 ### Simulation
 
@@ -254,8 +250,8 @@ distribution of the extreme spread of a particular number of shots, can
 only be produced through simulation.
 
 For simulation purposes random shots should be generated as (x, y)
-coordinates, where $`X,Y \sim N(0,\sigma)`$. It is critical to "forget"
-the known center when using simulated data. When shooting a real gun we
+coordinates, where $X,Y \sim N(0,\sigma)$. It is critical to "forget" the
+known center when using simulated data. When shooting a real gun we
 never get to know the true center of impact, and instead have to use the
 sample center. Likewise, Monte Carlo simulations must not reference the
 known 0 center, and should instead only reference the sample center of
@@ -282,7 +278,7 @@ estimated value.[^3]
 You must not discard data points during testing except for an unrelated
 failure. (E.g., if you are testing a barrel and you encounter a squib
 load, that shot may be excluded. But
-"<a href="fliers" class="wikilink" title="fliers">fliers</a>" should not
+"[[fliers|fliers]]" should not
 generally be excluded.)
 
 **Data:** Target distance, and (*x,y*) coordinates of the center of each
@@ -291,17 +287,16 @@ multiple groups can be used.
 
 **Calculations:** The formulas to transform these data into a confidence
 interval for sigma, and the corresponding BPC, are shown in
-<a href="Media:BallisticAccuracyClassification.xlsx" class="wikilink"
-title="Media:BallisticAccuracyClassification.xlsx">Media:BallisticAccuracyClassification.xlsx</a>.
+[[Media:BallisticAccuracyClassification.xlsx|Media:BallisticAccuracyClassification.xlsx]].
 Given a sample of *n* shots, over *g* groups, at a distance *d*:
 
 1.  For each measurement, convert to units of MOA. For example, if
     measurements are taken in inches, and the target was shot at a
     distance of *d* yards, then divide each measurement by 0.01047*d*
 2.  For each group *g*, calculate the center of the group as
-    $`(\bar{x}_{i \in g},\bar{y}_{i \in g})`$
+    $(\bar{x}_{i \in g},\bar{y}_{i \in g})$
 3.  For each shot *i*, find its radius squared relative to the center of
-    the group as $`r_i^2=(x_i−\bar{x}_g)^2+(y_i−\bar{y}_g)^2`$
+    the group as $r_i^2=(x_i−\bar{x}_g)^2+(y_i−\bar{y}_g)^2$
 4.  Calculate the upper 90% confidence value for sigma as
     `σ`<sub>`U`</sub>`=SQRT[SUM(r2)/CHIINV(0.95,2n-2g)]`
 5.  Calculate the Ballistic Precision Class as
@@ -312,7 +307,7 @@ Given a sample of *n* shots, over *g* groups, at a distance *d*:
 <references />
 
 [^1]: The proportion of shots expected to fall within radius *rσ* of the
-    center of impact is $`1-e^{-r^2/2}`$.
+    center of impact is $1-e^{-r^2/2}$.
 
 [^2]: There are two atmospheric effects that can finally create excess
     variance in one axis: Variable wind will increase horizontal

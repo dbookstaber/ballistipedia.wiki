@@ -1,5 +1,3 @@
-# Leslie 1993
-
 # Leslie, 1993, *Is "Group Size" the Best Measure of Accuracy?*
 
 <a
@@ -50,12 +48,11 @@ accurately and using fewer sample shots than the other measures.
     well.
 2.  Leslie, like Grubbs, estimates MR by sampling the mean of radii.
     This is less efficient than using
-    <a href="Closed_Form_Precision#Mean_Radius_.28MR.29" class="wikilink"
-    title="the MR computed from the Rayleigh parameter fitted to the sample">the
-    MR computed from the Rayleigh parameter fitted to the sample</a>.
+    [[Closed-Form-Precision#Mean-Radius-.28MR.29|the
+    MR computed from the Rayleigh parameter fitted to the sample]].
     The latter process is equally and maximally efficient for all
     invariant measures that are products of the Rayleigh distribution
-    parameter $`\Re`$.
+    parameter $\Re$.
 3.  Leslie notes "The RSD was the most accurate measure I examined for
     determining the tightest grouping load."
       

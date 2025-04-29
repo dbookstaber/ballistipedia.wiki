@@ -1,27 +1,20 @@
-# Range Statistics
-
-<B>Previous:</B> <a href="Precision_Models" class="wikilink"
-title="Precision Models">Precision Models</a>
+<B>Previous:</B> [[Precision-Models|Precision Models]]
 
 # Range Statistics
 
-<img src="media/RangeStatistics.png"
-title="Graph of expected ranges of size statistics|Median values for size statistics when σ = 1. Bands cover 50% of samples around each median."
-width="455"
-alt="Graph of expected ranges of size statistics|Median values for size statistics when σ = 1. Bands cover 50% of samples around each median." />
+<figure>
+<img src="media/RangeStatistics.png" width="455" alt="Median values for size statistics when σ = 1. Bands cover 50% of samples around each median." />
+<figcaption>Median values for size statistics when σ = 1. Bands cover 50% of samples around each median.</figcaption>
+</figure>
 The three measures that vary with *n*
-(<a href="Describing_Precision#Extreme_Spread" class="wikilink"
-title="Extreme Spread">Extreme Spread</a>,
-<a href="Describing_Precision#Diagonal" class="wikilink"
-title="Diagonal">Diagonal</a>, and
-<a href="Describing_Precision#Figure_of_Merit" class="wikilink"
-title="Figure of Merit">Figure of Merit</a>) are range statistics that
+([[Describing-Precision#Extreme-Spread|Extreme Spread]],
+[[Describing-Precision#Diagonal|Diagonal]], and
+[[Describing-Precision#Figure-of-Merit|Figure of Merit]]) are range statistics that
 lack convenient functional forms. However both the mean and standard
 deviation of their expected value, as well as quantiles, scale directly
 with *σ*, so it is sufficient to calculate those statistics once for *σ*
 = 1 and multiply the resulting values by the desired *σ*.
-<a href="Media:Sigma1RangeStatistics.xls" class="wikilink"
-title="Media:Sigma1RangeStatistics.xls">Media:Sigma1RangeStatistics.xls</a>
+[[Media:Sigma1RangeStatistics.xls|Media:Sigma1RangeStatistics.xls]]
 contains quantiles and moments for *n* up to 100.
 
 The [shotGroups app](https://github.com/dwoll/shotGroups) provides an
@@ -34,11 +27,10 @@ statistics (see below).
 
 *What extreme spread should I expect for 5-shot groups from my rifle?*
 The extreme spread median
-<a href="Media:Sigma1RangeStatistics.xls" class="wikilink"
-title="from the table">from the table</a> for 5 shots is 3.0 *σ*. I've
+[[Media:Sigma1RangeStatistics.xls|from the table]] for 5 shots is 3.0 *σ*. I've
 determined my rifle has precision *σ* = ½MOA. If I take five shots at
 100 yards we would expect half my groups to be less than 3.0/2 = 1.5MOA
-$`\approx`$ 1.6".
+$\approx$ 1.6".
 
 Multiplying the rest of the distribution data for that row by my 0.5MOA
 we can also say that the extreme spread of my 5-shot groups should
@@ -53,8 +45,7 @@ exhibit the following distributions:
 Over many tests I have found my rifle produces 5-shot groups with an
 average extreme spread of 1MOA. *What extreme spread should I expect if
 I instead start shooting 10-shot groups?*
-<a href="Media:Sigma1ShotStatistics.ods" class="wikilink"
-title="The table">The table</a> shows that the ratio of expected extreme
+[[Media:Sigma1ShotStatistics.ods|The table]] shows that the ratio of expected extreme
 spreads on 10-shot groups is 1.24 times the value on 5-shot groups. So
 my a priori expectation would be for 10-shot groups to average 1.24MOA.
 
@@ -63,8 +54,7 @@ my a priori expectation would be for 10-shot groups to average 1.24MOA.
 Following the Central Limit Theorem we can use the sampling distribution
 of the mean to make statistical inferences. The methods for this are
 detailed well by
-<a href="Prior_Art#Kolbe.2C_2010.2C_Group_Statistics" class="wikilink"
-title="Kolbe">Kolbe</a>. Suppose we want to estimate a gun's extreme
+[[Prior-Art#Kolbe.2C-2010.2C-Group-Statistics|Kolbe]]. Suppose we want to estimate a gun's extreme
 spread. We need to specify three values:
 
 1.  Shots per group, ***n*** – because range statistics increase with
@@ -87,39 +77,35 @@ estimate the extreme spread **±*E**'' with confidence***K**'' is given
 by
 
   
-  $`g = (\frac{Z V}{E})^2`$
+  $g = (\frac{Z V}{E})^2$
 
 where:
 
 - ***V**'' is the Coefficient of Variation, which is equal to the
   standard deviation divided by the mean for the given group
   size***n**'' in
-  <a href="Media:Sigma1RangeStatistics.xls" class="wikilink"
-  title="Media:Sigma1RangeStatistics.xls">Media:Sigma1RangeStatistics.xls</a>
+  [[Media:Sigma1RangeStatistics.xls|Media:Sigma1RangeStatistics.xls]]
 - ***Z*** is the Critical Value associated with ***K**'', which is the
   inverse of the standard normal. The spreadsheet function for***Z**''
   is `=NORMSINV(`*`K`*` + (1-`*`K`*`)/2)`
 
 The required data and formulas for this calculation can be found in
-<a href="Media:RangeStatisticEstimation.xls" class="wikilink"
-title="Media:RangeStatisticEstimation.xls">Media:RangeStatisticEstimation.xls</a>.
+[[Media:RangeStatisticEstimation.xls|Media:RangeStatisticEstimation.xls]].
 
 ## Efficient Estimators
 
-<img src="media/Extreme_Spread_Relative_Efficiency.png"
-title="Relative Efficiency of Extreme Spread estimation by group size."
-width="400"
-alt="Relative Efficiency of Extreme Spread estimation by group size." />
+<figure>
+<img src="media/Extreme_Spread_Relative_Efficiency.png" width="400" alt="Relative Efficiency of Extreme Spread estimation by group size." />
+<figcaption>Relative Efficiency of Extreme Spread estimation by group size.</figcaption>
+</figure>
 If our goal is to characterize a range statistic using the least number
 of shots then we should pick our group size carefully.
-<a href="Prior_Art#Kolbe.2C_2010.2C_Group_Statistics" class="wikilink"
-title="Kolbe">Kolbe</a> et. al. noted that for any desired error and
+[[Prior-Art#Kolbe.2C-2010.2C-Group-Statistics|Kolbe]] et. al. noted that for any desired error and
 confidence level it looked like 7-shot groups produced a significant
 estimate using the lowest number of total shots fired.
-<a href="Media:RangeStatisticEstimation.xls" class="wikilink"
-title="Using our more extensive simulations of the coefficient of variation we can see now">Using
+[[Media:RangeStatisticEstimation.xls|Using
 our more extensive simulations of the coefficient of variation we can
-see now</a> that **6-shot groups are actually the most efficient**, and
+see now]] that **6-shot groups are actually the most efficient**, and
 that **5-shot groups are practically as efficient** (and for many
 scenarios identical).
 
@@ -133,12 +119,10 @@ In practice we are usually limited to shooting small numbers of groups,
 which will have significant positive skewness. In order to more
 accurately characterize the distribution of small samples we fall back
 on direct simulation to produce quantile functions.
-<a href="Media:ES_Quantiles.c" class="wikilink"
-title="Media:ES_Quantiles.c">Media:ES_Quantiles.c</a> runs 2 million
+[[Media:ES-Quantiles.c|Media:ES_Quantiles.c]] runs 2 million
 iterations per scenario, with a number of small scenarios shown in
-<a href="Media:Extreme_Spread_Quantiles.xlsx" class="wikilink"
-title="Media:Extreme Spread Quantiles.xlsx">Media:Extreme Spread
-Quantiles.xlsx</a>.
+[[Media:Extreme-Spread-Quantiles.xlsx|Media:Extreme Spread
+Quantiles.xlsx]].
 
 We can see that the skewness disappears quite rapidly as we average
 samples: The following table shows the 90% quantiles on averages of
@@ -168,15 +152,12 @@ confidence interval on that estimate is 0.7MOA × (0.81, 1.21) =
 (0.57MOA, 0.85MOA).
 
 How efficient is this test protocol? From
-<a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a> we know that the
+[[Closed-Form-Precision|Closed Form Precision]] we know that the
 best precision estimator for a symmetric bivariate process is the
 Rayleigh estimator, so using
-<a href="Media:RayleighEstimatorQuantile.c" class="wikilink"
-title="Media:RayleighEstimatorQuantile.c">Media:RayleighEstimatorQuantile.c</a>
+[[Media:RayleighEstimatorQuantile.c|Media:RayleighEstimatorQuantile.c]]
 we simulated quantile curves for that as well:
-<a href="Media:RayleighEstimatorQuantiles.xls" class="wikilink"
-title="Media:RayleighEstimatorQuantiles.xls">Media:RayleighEstimatorQuantiles.xls</a>
+[[Media:RayleighEstimatorQuantiles.xls|Media:RayleighEstimatorQuantiles.xls]]
 provides quantiles for groups ranging from 2 to 50 shots. From these
 data we can see that the 5% and 95% quantiles of the Rayleigh estimator
 reach the confidence range (0.81, 1.21) – the range the NRA protocol
@@ -190,6 +171,5 @@ achieves with 25 shots – after just 19 shots. I.e.,
 (Granted, unless you have an electronic target, it’s easier to measure
 and average 5 extreme spreads in the field than to measure the radius of
 each shot and
-<a href="Closed_Form_Precision#Rayleigh_Estimates" class="wikilink"
-title="compute the corrected sum of squares">compute the corrected sum
-of squares</a>, so that trade-off may be worthwhile.)
+[[Closed-Form-Precision#Rayleigh-Estimates|compute the corrected sum
+of squares]], so that trade-off may be worthwhile.)

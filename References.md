@@ -1,10 +1,8 @@
-# References
-
-**<a href="Prior_Art" class="wikilink" title="Prior Art">Prior Art</a>**
+**[[Prior-Art|Prior Art]]**
 details previous work on the problem of estimating shooting statistics.
 
-**<a href="CEP_literature" class="wikilink" title="CEP literature">CEP
-literature</a>** focuses on the broader body of work related to
+**[[CEP-literature|CEP
+literature]]** focuses on the broader body of work related to
 characterizing Circular Error Probable, which is applicable not only to
 ballistics but also to fields like navigation and signal processing.
 
@@ -140,10 +138,9 @@ Following is a complete list of useful References and Prior Art:
   1961.*)
 
 ***Important Note on Siddiqui**: Siddiqui parameterizes the Rayleigh
-distribution with $`\frac{\sigma}{\sqrt{2}}`$. Therefore, should you
-endeavor to relate Siddiqui's work to that referenced here and in more
-modern usage, remember that
-$`\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}`$.*
+distribution with $\frac{\sigma}{\sqrt{2}}$. Therefore, should you endeavor
+to relate Siddiqui's work to that referenced here and in more modern
+usage, remember that $\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}$.*
 
 - Strohm, Luke (2013). [**An Introduction to the Sources of Delivery
   Error for Direct-Fire Ballistic Projectiles**
@@ -180,8 +177,7 @@ $`\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}`$.*
 
 - ![](media/SymmetricBivariateSigma1.xls "SymmetricBivariateSigma1.xls"):
   Monte Carlo simulation results validating the
-  <a href="Closed_Form_Precision" class="wikilink"
-  title="Closed Form Precision">Closed Form Precision</a> math.
+  [[Closed-Form-Precision|Closed Form Precision]] math.
 
 [BallisticSimulations.ipynb](https://github.com/dbookstaber/ballistipedia/blob/main/BallisticSimulations.ipynb)
 is a Jupyter notebook containing extensive illustrations and validation

@@ -1,9 +1,6 @@
-# Describing Precision
+<B>Previous:</B> [[What-is-Precision?|What is Precision?]]
 
-<B>Previous:</B> <a href="What_is_Precision?" class="wikilink"
-title="What is Precision?">What is Precision?</a>
-
-# <a href="Angular_Size" class="wikilink" title="Units">Units</a>
+# [[Angular-Size|Units]]
 
 When we talk about shooting precision we are referring to the amount of
 dispersion we expect to see of each shot about a center point (which
@@ -15,8 +12,8 @@ common to quote precision in inches of extreme spread at 100 yards, or
 "inches per hundred yards" (IPHY).
 
 It is more common, however, to describe
-<a href="Angular_Size" class="wikilink" title="Angular Size">Angular
-Size</a> – i.e., the angle of the cone at its tip – since this is
+[[Angular-Size|Angular
+Size]] – i.e., the angle of the cone at its tip – since this is
 independent of the distance at which a target is shot. The higher the
 precision, the tighter the cone and the smaller the angle at its tip.
 
@@ -36,9 +33,9 @@ Fortunately, a milliradian — 3600" tan (1/1000 radians) ≈ 3.600001"
 inches at 100 yards — is almost exactly equal to a mil so there’s no
 harm interchanging *mil*, *mrad*, *milrad*, and *milliradian*.
 
-**NB: 1 mil = 3.6 SMOA $`\approx`$ 3.44 MOA**. See
-<a href="Angular_Size" class="wikilink" title="Angular Size">Angular
-Size</a> for detailed illustrations and conversion formulas.
+**NB: 1 mil = 3.6 SMOA $\approx$ 3.44 MOA**. See
+[[Angular-Size|Angular
+Size]] for detailed illustrations and conversion formulas.
 
 # Examples
 
@@ -49,8 +46,7 @@ significance.
 
 Following are common measurements used in the industry:
 
-- <a href="Range_Statistics" class="wikilink"
-  title="Extreme Spread">Extreme Spread</a> of a 3-shot group, usually
+- [[Range-Statistics|Extreme Spread]] of a 3-shot group, usually
   at 100 yards. This is statistically almost meaningless, especially
   when there is no reference to how many 3-shot groups were sampled.
   ([An extended practical, and amusing, critique of the 3-shot group is
@@ -72,10 +68,10 @@ Following are common measurements used in the industry:
 
 # Measures
 
-<img src="media/SCAR17_150gr_100yd.png"
-title="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls"
-width="365"
-alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
+<figure>
+<img src="media/SCAR17_150gr_100yd.png" width="365" alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
+<figcaption>Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls</figcaption>
+</figure>
 Eight different measures have been used to characterize the dispersion
 of bullet holes in a sample target. Some are easier to calculate than
 others.
@@ -84,39 +80,35 @@ In the following formulas assume that we are looking at a target
 reflecting *n* shots and that we are able to determine the center
 coordinates *x* and *y* for each shot.
 
-As is customary, the mean value of a set of values $`\lbrace x \rbrace`$
-is called "x-bar" and defined as $`\bar{x} \equiv \sum_{}^n x_i / n`$.
+As is customary, the mean value of a set of values $\lbrace x \rbrace$
+is called "x-bar" and defined as $\bar{x} \equiv \sum_{}^n x_i / n$.
 
 (There are some methods for dealing with the case of targets with
-<a href="ragged_holes" class="wikilink" title="ragged holes">ragged
-holes</a> in which we can't determine the precise coordinates of each
+[[ragged-holes|ragged
+holes]] in which we can't determine the precise coordinates of each
 shot.)
 
 ## Mean Radius (MR)
 
   
-  $`\bar{R} = \sum_{}^n r_i / n`$ where
-$`r_i = \sqrt{(x_i - \bar{x})^2 + (y_i - \bar{y})^2}`$
+  $\bar{R} = \sum_{}^n r_i / n$ where $$r_i = \sqrt{(x_i - \bar{x})^2 + (y_i - \bar{y})^2}$$
 
-As we will see in <a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a>, the Mean Radius
+As we will see in [[Closed-Form-Precision|Closed Form Precision]], the Mean Radius
 is typically only 6% larger than the Circular Error Probable. Since this
 is within the margin of error of most real-world usage the terms MR and
 CEP may be casually interchanged.
 
-## <a href="Circular_Error_Probable" class="wikilink"
-title="Circular Error Probable">Circular Error Probable</a> (CEP)
+## [[Circular-Error-Probable|Circular Error Probable]] (CEP)
 
-CEP(*p*), for $`p \in [0, 1)`$, is the expected radius of the smallest
-circle that covers proportion *p* of the shot group. When *p* is not
-indicated it is assumed to be 50%, which is the true **median shot
-radius**.
+CEP(*p*), for $p \in [0, 1)$, is the expected radius of the
+smallest circle that covers proportion *p* of the shot group. When *p*
+is not indicated it is assumed to be 50%, which is the true **median
+shot radius**.
 
 ## Horizontal and Vertical Variance
 
   
- 
-$`\sigma_h^2 = \frac{\sum^{n}(x_i - \bar{x})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(y_i - \bar{y})^2}{n - 1}`$
+  $$\sigma_h^2 = \frac{\sum^{n}(x_i - \bar{x})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(y_i - \bar{y})^2}{n - 1}$$
 
 (Often these will be given as standard deviations, which is just the
 square root of variance.)
@@ -124,43 +116,38 @@ square root of variance.)
 ## Radial Standard Deviation (RSD)
 
 RSD is typically defined in the
-<a href="Prior_Art" class="wikilink" title="Prior Art">Prior Art</a> as
-$`\sqrt{\sigma_x^2 + \sigma_y^2}`$. This does not express the standard
-deviation of shot radii. However it turns out to be $`\sqrt{2}`$ times
-the biased estimator of the
-<a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a> model and has
+[[Prior-Art|Prior Art]] as
+$\sqrt{\sigma_x^2 + \sigma_y^2}$. This does not express the standard deviation of
+shot radii. However it turns out to be $\sqrt{2}$ times the
+biased estimator of the [[Closed-Form-Precision|Closed Form Precision]] model and has
 therefore served as a useful reference.
 
 In order to avoid confusion with this measure that is both biased and
 misnamed we will try to avoid any further reference to RSD.
 
-Note that in general the actual standard deviation of radii $`r_i`$ is
-not easy to calculate: When $`\sigma_x \neq \sigma_y`$ the variance of
-radii is
-$`\frac{\sigma_x^2}{\pi} (\pi - 2 K^2(1 - \frac{\sigma_y^2}{\sigma_x^2})) + \sigma_y^2`$
-where *K* is the complete elliptic integral.
+Note that in general the actual standard deviation of radii
+$r_i$ is not easy to calculate: When $\sigma_x \neq \sigma_y$
+the variance of radii is $$\frac{\sigma_x^2}{\pi} (\pi - 2 K^2(1 - \frac{\sigma_y^2}{\sigma_x^2})) + \sigma_y^2$$ where *K* is the complete
+elliptic integral.
 
-In the special case that $`\sigma_x = \sigma_y`$ then, per the Rayleigh
-model described in <a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a>, we get the
+In the special case that $\sigma_x = \sigma_y$ then, per the Rayleigh
+model described in [[Closed-Form-Precision|Closed Form Precision]], we get the
 following simple formula:
 
   
-  $`RSD = \sigma \sqrt{\frac{4 - \pi}{2}}`$
+  $RSD = \sigma \sqrt{\frac{4 - \pi}{2}}$
 
 ## Diagonal
 
-Let $`\hat{X} = x_\max - x_\min, \quad \hat{Y} = y_\max - y_\min`$ —
-i.e., the ranges of *x* and *y* values.
+Let $$\hat{X} = x_\max - x_\min, \quad \hat{Y} = y_\max - y_\min$$ — i.e., the ranges of *x* and *y* values.
 
-The diagonal $`D = \sqrt{\hat{X}^2 + \hat{Y}^2}`$ is the length of the
-diagonal line through the smallest rectangle covering the sample group.
+The diagonal $D = \sqrt{\hat{X}^2 + \hat{Y}^2}$ is the length of the diagonal line
+through the smallest rectangle covering the sample group.
 
 ## Figure of Merit
 
-FoM = $`(\hat{X} + \hat{Y}) / 2`$ is the average extreme width and
-height of the group.
+FoM = $(\hat{X} + \hat{Y}) / 2$ is the average extreme width and height of
+the group.
 
 ## Covering Circle Radius
 
@@ -171,15 +158,14 @@ points.
 
 ## Extreme Spread
 
-The Extreme Spread $`ES = \max \sqrt{(x_i - x_j)^2 - (y_i - y_j)^2)}`$
-is the largest distance between any two points, *i* and *j*, in the
-group. Statistical literature has also used the term *bivariant range*.
-Shooters typically called this measure *group size*.
+The Extreme Spread $ES = \max \sqrt{(x_i - x_j)^2 - (y_i - y_j)^2)}$ is the largest distance between
+any two points, *i* and *j*, in the group. Statistical literature has
+also used the term *bivariant range*. Shooters typically called this
+measure *group size*.
 
 # Which Measure is Best?
 
-<a href="Precision_Models" class="wikilink"
-title="Precision Models">Precision Models</a> will detail the
+[[Precision-Models|Precision Models]] will detail the
 mathematical relationships between many of these measures.
 
 ## Invariant Measures
@@ -193,12 +179,11 @@ It is worth noting that these first four measures do not vary with group
 size. I.e., taking more shots tightens their confidence interval but
 doesn't change their expected value.
 
-In fact we will see that when $`\sigma_h = \sigma_v`$ each of these four
+In fact we will see that when $\sigma_h = \sigma_v$ each of these four
 measures is just a scalar function of *σ*, so they all convey the same
 underlying information.
 
-## <a href="Range_Statistics" class="wikilink"
-title="Range Statistics">Range Statistics</a>
+## [[Range-Statistics|Range Statistics]]
 
 - Extreme Spread
 - Diagonal
@@ -209,8 +194,7 @@ These measures increase with group size. They are more commonly used
 because they are easier to calculate. But they are statistically far
 weaker because they virtually ignore inner data points.
 
-## <a href="Order_Statistics" class="wikilink"
-title="Order Statistics">Order Statistics</a>
+## [[Order-Statistics|Order Statistics]]
 
 This relatively new approach combines the computational ease of Range
 Statistics with more statistical power and robustness.
@@ -219,5 +203,4 @@ Statistics with more statistical power and robustness.
 
 <HR/>
 
-<B>Next:</B> <a href="Precision_Models" class="wikilink"
-title="Precision Models">Precision Models</a>
+<B>Next:</B> [[Precision-Models|Precision Models]]

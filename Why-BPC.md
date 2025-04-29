@@ -1,5 +1,3 @@
-# Why BPC
-
 ## The Pursuit of Accuracy (or *Precision*[^1])
 
 ***Accuracy:*** Most shooters and manufacturers care about it, but they
@@ -7,8 +5,7 @@ don't have a proper way to evaluate or describe it.
 
 Present customs are to make unqualified references to "MOA" performance
 and group size. Manufacturers give
-<a href="Closed_Form_Precision#The_3-shot_Group" class="wikilink"
-title="&quot;MOA&quot; guarantees">"MOA" guarantees</a>, and shooters
+[[Closed-Form-Precision#The-3-shot-Group|"MOA" guarantees]], and shooters
 show off small shot groups, but neither of those are particularly
 meaningful. They don't inform essential questions like:
 
@@ -18,15 +15,13 @@ meaningful. They don't inform essential questions like:
 3.  Does my gun even have the capability to hit a given target with a
     high probability?
 
-<a href="Ballistic_Precision_Classification" class="wikilink"
-title="BPC™">BPC™</a> provides an efficient and standardized system for
+[[Ballistic-Precision-Classification|BPC™]] provides an efficient and standardized system for
 characterizing and talking about ballistic accuracy.
 
 What follows is an exposition of current customs and their shortcoming,
 which are mitigated by the
-<a href="Ballistic_Precision_Classification" class="wikilink"
-title="Ballistic Precision Classification">Ballistic Precision
-Classification</a>™ system.
+[[Ballistic-Precision-Classification|Ballistic Precision
+Classification]]™ system.
 
 ## The Problem
 
@@ -34,7 +29,7 @@ Classification</a>™ system.
 fool others.*
 
 First note that even the most precise rail gun will occasionally print a
-"<a href="Fliers" class="wikilink" title="flier">flier</a>." If 99 out
+"[[Fliers|flier]]." If 99 out
 of 100 shots nestle into a dime group, but one breaks away by an inch,
 would you characterize the precision of that gun as shooting one-inch
 groups?
@@ -76,8 +71,8 @@ rifle and lot of ammunition, after 1000 shots[^2] your aggregated target
 would look something like this:
 
 <figure>
-<img src="media/1000Shots.png"
-title="1000 shot simulation. Dots represent the center of each hit, not the size of the holes cut by the bullets." />
+<img src="media/1000Shots.png" alt="1000 shot simulation. Dots represent the center of each hit,
+not the size of the holes cut by the bullets." />
 <figcaption>1000 shot simulation. Dots represent the center of each hit,
 not the size of the holes cut by the bullets.</figcaption>
 </figure>
@@ -102,9 +97,8 @@ describing the accuracy of a gun. And a shooter doesn't have to
 understand the statistics to understand what those statistics imply for
 performance.
 
-The <a href="Ballistic_Precision_Classification" class="wikilink"
-title="Ballistic Precision Classification">Ballistic Precision
-Classification</a> (BPC™) system allows anyone – a shooter or a
+The [[Ballistic-Precision-Classification|Ballistic Precision
+Classification]] (BPC™) system allows anyone – a shooter or a
 manufacturer – to determine how accurate a gun is using a single number.
 And that number lets you derive all sorts of useful and statistically
 meaningful information. For example:
@@ -114,9 +108,8 @@ meaningful information. For example:
 - How many 3- or 5-shot groups should measure under an inch at 100
   yards?
 
-The <a href="Ballistic_Precision_Classification" class="wikilink"
-title="Ballistic Precision Classification">Ballistic Precision
-Classification</a> white paper explains exactly how BPC works. It
+The [[Ballistic-Precision-Classification|Ballistic Precision
+Classification]] white paper explains exactly how BPC works. It
 provides a step-by-step guide to what information you need and how to
 actually calculate BPC. Everything can be done in a simple spreadsheet.
 
@@ -134,10 +127,9 @@ statistician.
 <references />
 
 [^1]: Most of the time,
-    <a href="What_is_Precision%3F#Precision_vs_Accuracy" class="wikilink"
-    title="when people talk about &quot;accuracy&quot; they&#39;re actually talking about &quot;precision.&quot;">when
+    [[What-is-Precision%3F#Precision-vs-Accuracy|when
     people talk about "accuracy" they're actually talking about
-    "precision."</a>
+    "precision."]]
 
 [^2]: This is at a "point-blank" target, by which we mean one that is
     close enough that wind variation and muzzle velocity variation are

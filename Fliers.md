@@ -1,5 +1,3 @@
-# Fliers
-
 In target shooting a "flier" is a shot that flies wide of the target, or
 appears to be an outlier. Every shooter experiences fliers. Sometimes
 the cause of a flier is known or can be found.
@@ -50,8 +48,7 @@ dispersion model that allows us to exclude samples that may be due to a
 defective round, wind gust, etc. But practically we are already pushing
 the bounds on the sample size needed just to determine covariance for a
 general bivariate normal model, so adding a fourth parameter to the
-<a href="Precision_Models#Models_of_Dispersion" class="wikilink"
-title="models of dispersion">models of dispersion</a> may be a bridge
+[[Precision-Models#Models-of-Dispersion|models of dispersion]] may be a bridge
 too far.
 
   

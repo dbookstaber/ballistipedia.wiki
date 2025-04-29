@@ -1,7 +1,4 @@
-# CEP literature
-
-The literature on the <a href="Circular_Error_Probable" class="wikilink"
-title="circular error probable (CEP)">circular error probable (CEP)</a>
+The literature on the [[Circular-Error-Probable|circular error probable (CEP)]]
 is extensive and diverse: Applications for CEP are found in areas such
 as target shooting, missile ballistics, error analysis for geopositional
 asessments, or positional accuracy of navigation and guidance systems
@@ -18,49 +15,36 @@ relevant publications may be roughly categorized into different groups:
 
 - Articles that develop a CEP estimator or the modification of one – e.
   g., RAND-234
-  (<a href="#RAND1952" class="wikilink" title="RAND Corporation, 1952">RAND
-  Corporation, 1952</a>), modified RAND-234
-  (<a href="#Pesapane1977" class="wikilink"
-  title="Pesapane &amp; Irvine, 1977">Pesapane &amp; Irvine, 1977</a>),
-  <a href="#Grubbs1964" class="wikilink" title="Grubbs (1964)">Grubbs
-  (1964)</a>, Rayleigh (<a href="#Culpepper1978" class="wikilink"
-  title="Culpepper, 1978">Culpepper, 1978</a>;
-  <a href="#Saxena2005" class="wikilink"
-  title="Saxena &amp; Singh, 2005">Saxena &amp; Singh, 2005</a>;
-  <a href="#Singh1992" class="wikilink" title="Singh, 1992">Singh,
-  1992</a>),
-  <a href="#Ethridge1983" class="wikilink" title="Ethridge (1983">Ethridge
-  (1983</a>;
-  <a href="#Hogg1967" class="wikilink" title="Hogg, 1967">Hogg, 1967</a>),
-  <a href="#Bell1973" class="wikilink" title="Bell (1973)">Bell (1973)</a>,
-  <a href="#Nicholson1974" class="wikilink"
-  title="Nicholson (1974)">Nicholson (1974)</a>,
-  <a href="#Siouris1993" class="wikilink" title="Siouris (1993)">Siouris
-  (1993)</a>, <a href="#Krempasky2003" class="wikilink"
-  title="Krempasky (2003)">Krempasky (2003)</a>,
-  <a href="#Ignani2010" class="wikilink" title="Ignani (2010)">Ignani
-  (2010)</a>, general bivariate normal
-  (<a href="#DiDonato1961a" class="wikilink"
-  title="DiDonato &amp; Jarnagin, 1961a">DiDonato &amp; Jarnagin,
-  1961a</a>; <a href="#Evans1985" class="wikilink"
-  title="Evans, Govindarajulu, &amp; Barthoulot, 1985">Evans,
-  Govindarajulu, &amp; Barthoulot, 1985</a>), and Bayes
-  (<a href="#Spall1992" class="wikilink"
-  title="Spall &amp; Maryak, 1992">Spall &amp; Maryak, 1992</a>).
+  ([[#RAND1952|RAND
+  Corporation, 1952]]), modified RAND-234
+  ([[#Pesapane1977|Pesapane &amp; Irvine, 1977]]),
+  [[#Grubbs1964|Grubbs
+  (1964)]], Rayleigh ([[#Culpepper1978|Culpepper, 1978]];
+  [[#Saxena2005|Saxena &amp; Singh, 2005]];
+  [[#Singh1992|Singh,
+  1992]]),
+  [[#Ethridge1983|Ethridge
+  (1983]];
+  [[#Hogg1967|Hogg, 1967]]),
+  [[#Bell1973|Bell (1973)]],
+  [[#Nicholson1974|Nicholson (1974)]],
+  [[#Siouris1993|Siouris
+  (1993)]], [[#Krempasky2003|Krempasky (2003)]],
+  [[#Ignani2010|Ignani
+  (2010)]], general bivariate normal
+  ([[#DiDonato1961a|DiDonato &amp; Jarnagin,
+  1961a]]; [[#Evans1985|Evans,
+  Govindarajulu, &amp; Barthoulot, 1985]]), and Bayes
+  ([[#Spall1992|Spall &amp; Maryak, 1992]]).
 
 - Some articles focus on the confidence intervals for CEP
-  (<a href="#DiDonato2007" class="wikilink"
-  title="DiDonato, 2007">DiDonato, 2007</a>;
-  <a href="#Sathe1991" class="wikilink"
-  title="Sathe, Joshi, &amp; Nabar, 1991">Sathe, Joshi, &amp; Nabar,
-  1991</a>; <a href="#Taub1983b" class="wikilink"
-  title="Taub &amp; Thomas, 1983b">Taub &amp; Thomas, 1983b</a>;
-  <a href="#Thomas1973a" class="wikilink"
-  title="Thomas et al., 1973a">Thomas et al., 1973a</a>;
-  <a href="#Thomas1974" class="wikilink"
-  title="Thomas &amp; Crigler, 1974">Thomas &amp; Crigler, 1974</a>;
-  <a href="#Zhang2012" class="wikilink" title="Zhang &amp; An, 2012">Zhang
-  &amp; An, 2012</a>).
+  ([[#DiDonato2007|DiDonato, 2007]];
+  [[#Sathe1991|Sathe, Joshi, &amp; Nabar,
+  1991]]; [[#Taub1983b|Taub &amp; Thomas, 1983b]];
+  [[#Thomas1973a|Thomas et al., 1973a]];
+  [[#Thomas1974|Thomas &amp; Crigler, 1974]];
+  [[#Zhang2012|Zhang
+  &amp; An, 2012]]).
 
 - <div id="compStudies">
 
@@ -68,105 +52,94 @@ relevant publications may be roughly categorized into different groups:
 
   Articles or Master's theses comparing the characteristics of CEP
   estimators in different scenarios
-  (<a href="#Blischke1966" class="wikilink"
-  title="Blischke &amp; Halpin, 1966">Blischke &amp; Halpin, 1966</a>;
-  <a href="#Elder1986" class="wikilink" title="Elder, 1986">Elder,
-  1986</a>;
-  <a href="#Kamat1962" class="wikilink" title="Kamat, 1962">Kamat,
-  1962</a>; <a href="#McMillan2008" class="wikilink"
-  title="McMillan &amp; McMillan, 2008">McMillan &amp; McMillan, 2008</a>;
-  <a href="#Moranda1959" class="wikilink" title="Moranda, 1959">Moranda,
-  1959</a>,
-  <a href="#Moranda1960" class="wikilink" title="1960">1960</a>;
-  <a href="#Nelson1988" class="wikilink" title="Nelson, 1988">Nelson,
-  1988</a>;
-  <a href="#Puhek1992" class="wikilink" title="Puhek, 1992">Puhek,
-  1992</a>;
-  <a href="#Tongue1993" class="wikilink" title="Tongue, 1993">Tongue,
-  1993</a>; <a href="#Taub1983a" class="wikilink"
-  title="Taub &amp; Thomas, 1983a">Taub &amp; Thomas, 1983a</a>;
-  <a href="#Wang2013a" class="wikilink"
-  title="Wang, Jia, Yang, &amp; Wang, 2013">Wang, Jia, Yang, &amp; Wang,
-  2013</a>; <a href="#Wang2013b" class="wikilink"
-  title="Wang, Yang, Jia, &amp; Wang, 2013">Wang, Yang, Jia, &amp; Wang,
-  2013</a>; <a href="#Wang2014" class="wikilink"
-  title="Wang, Yang, Yan, Wang, &amp; Song, 2014">Wang, Yang, Yan, Wang,
-  &amp; Song, 2014</a>; <a href="#Williams1997" class="wikilink"
-  title="Williams, 1997">Williams, 1997</a>).
+  ([[#Blischke1966|Blischke &amp; Halpin, 1966]];
+  [[#Elder1986|Elder,
+  1986]];
+  [[#Kamat1962|Kamat,
+  1962]]; [[#McMillan2008|McMillan &amp; McMillan, 2008]];
+  [[#Moranda1959|Moranda,
+  1959]],
+  [[#Moranda1960|1960]];
+  [[#Nelson1988|Nelson,
+  1988]];
+  [[#Puhek1992|Puhek,
+  1992]];
+  [[#Tongue1993|Tongue,
+  1993]]; [[#Taub1983a|Taub &amp; Thomas, 1983a]];
+  [[#Wang2013a|Wang, Jia, Yang, &amp; Wang,
+  2013]]; [[#Wang2013b|Wang, Yang, Jia, &amp; Wang,
+  2013]]; [[#Wang2014|Wang, Yang, Yan, Wang,
+  &amp; Song, 2014]]; [[#Williams1997|Williams, 1997]]).
 
 - Publications studying the correlated bivariate normal distribution
   with 0 mean, re-written in polar coordinates radius and angle
-  (<a href="#Chew1962" class="wikilink" title="Chew &amp; Boyce, 1962">Chew
-  &amp; Boyce, 1962</a>; <a href="#Greenwalt1962" class="wikilink"
-  title="Greenwalt &amp; Shultz, 1962">Greenwalt &amp; Shultz, 1962</a>;
-  <a href="#Harter1960" class="wikilink" title="Harter, 1960">Harter,
-  1960</a>;
-  <a href="#Hoover1984" class="wikilink" title="Hoover, 1984">Hoover,
-  1984</a>;
-  <a href="#Hoyt1947" class="wikilink" title="Hoyt, 1947">Hoyt, 1947</a>).
+  ([[#Chew1962|Chew
+  &amp; Boyce, 1962]]; [[#Greenwalt1962|Greenwalt &amp; Shultz, 1962]];
+  [[#Harter1960|Harter,
+  1960]];
+  [[#Hoover1984|Hoover,
+  1984]];
+  [[#Hoyt1947|Hoyt, 1947]]).
   The distribution of the radius is known as the Hoyt
-  (<a href="#Hoyt1947" class="wikilink" title="1947">1947</a>)
+  ([[#Hoyt1947|1947]])
   distribution. The closed form expression for its cumulative
   distribution function has only recently been identified as the
   symmetric difference between two Marcum Q-functions
-  (<a href="#Marcum1950" class="wikilink" title="Marcum, 1950">Marcum,
-  1950</a>;
-  <a href="#Paris2009" class="wikilink" title="Paris, 2009">Paris,
-  2009</a>). The latter is the complement (with respect to unity) of a
-  special case of the non-central $`\chi^2`$-distribution
-  (<a href="#Nuttall1975" class="wikilink" title="Nuttall, 1975">Nuttall,
-  1975</a>). A nearly correct closed-form solution for the 50% quantile
-  is given by <a href="#Krempasky2003" class="wikilink"
-  title="Krempasky (2003)">Krempasky (2003)</a>,
-  <a href="#Childs1975" class="wikilink" title="Childs (1975)">Childs
-  (1975)</a> and
-  <a href="#Ignani2010" class="wikilink" title="Ignani (2010)">Ignani
-  (2010)</a> provide polynomial approximations for the 50%; 90%, 95%,
+  ([[#Marcum1950|Marcum,
+  1950]];
+  [[#Paris2009|Paris,
+  2009]]). The latter is the complement (with respect to unity) of a
+  special case of the non-central $\chi^2$-distribution
+  ([[#Nuttall1975|Nuttall,
+  1975]]). A nearly correct closed-form solution for the 50% quantile
+  is given by [[#Krempasky2003|Krempasky (2003)]],
+  [[#Childs1975|Childs
+  (1975)]] and
+  [[#Ignani2010|Ignani
+  (2010)]] provide polynomial approximations for the 50%; 90%, 95%,
   and 99% quantile. The statistical literature on coverage problems in
   the multivariate normal distribution is reviewed in
-  <a href="#Guenther1964" class="wikilink"
-  title="Guenther &amp; Terragno (1964)">Guenther &amp; Terragno
-  (1964)</a>. From the perspective of radio engineering, Beckmann
-  (<a href="#Beckmann1962" class="wikilink" title="1962">1962</a>,
-  <a href="#Beckmann1964" class="wikilink" title="1964">1964</a>) works
+  [[#Guenther1964|Guenther &amp; Terragno
+  (1964)]]. From the perspective of radio engineering, Beckmann
+  ([[#Beckmann1962|1962]],
+  [[#Beckmann1964|1964]]) works
   out the relationship between the Rayleigh, Rice and Hoyt distribution
   and their generalization.
 
-- <a href="#Moranda1960" class="wikilink" title="Moranda (1960)">Moranda
-  (1960)</a>, DiDonato and Jarnagin
-  (<a href="#DiDonato1961a" class="wikilink" title="1961a">1961a</a>,
-  <a href="#DiDonato1961b" class="wikilink" title="1961b">1961b</a>,
-  <a href="#DiDonato1962a" class="wikilink" title="1962a">1962a</a>,
-  <a href="#DiDonato1962b" class="wikilink" title="1962b">1962b</a>)
+- [[#Moranda1960|Moranda
+  (1960)]], DiDonato and Jarnagin
+  ([[#DiDonato1961a|1961a]],
+  [[#DiDonato1961b|1961b]],
+  [[#DiDonato1962a|1962a]],
+  [[#DiDonato1962b|1962b]])
   Gilliland
-  (<a href="#Gilliland1962" class="wikilink" title="1962">1962</a>,
-  <a href="#Gilliland1974" class="wikilink" title="1974">1974</a>),
-  <a href="#Cadwell1964" class="wikilink" title="Cadwell (1964)">Cadwell
-  (1964)</a> as well as
-  <a href="#Shultz1963" class="wikilink" title="Shultz (1963)">Shultz
-  (1963)</a>,
-  <a href="#Bell1973" class="wikilink" title="Bell (1973)">Bell (1973)</a>
+  ([[#Gilliland1962|1962]],
+  [[#Gilliland1974|1974]]),
+  [[#Cadwell1964|Cadwell
+  (1964)]] as well as
+  [[#Shultz1963|Shultz
+  (1963)]],
+  [[#Bell1973|Bell (1973)]]
   and
-  <a href="#Evans1985" class="wikilink" title="Evans et al. (1985)">Evans
-  et al. (1985)</a> develop methods to use the correlated bivariate
+  [[#Evans1985|Evans
+  et al. (1985)]] develop methods to use the correlated bivariate
   normal distribution for CEP estimation when systematic accuracy bias
   must be taken into account. This requires integrating the distribution
   over a disc that is not centered on the true mean of the shot group
   but on the point of aim. This so-called offset circle probability is
   the probability of a quadratic form of a normal variable The exact
   distribution of quadratic forms is a weighted average of non-central
-  $`\chi^{2}`$-distributions and difficult to calculate without
+  $\chi^{2}$-distributions and difficult to calculate without
   numerical tools. Therefore, the
-  <a href="#Patnaik1949" class="wikilink" title="Patnaik (1949)">Patnaik
-  (1949)</a> two-moment central $`\chi^{2}`$-approximation or the
-  Pearson
-  (<a href="#Imhof1961" class="wikilink" title="Imhof, 1961">Imhof,
-  1961</a>;
-  <a href="#Pearson1959" class="wikilink" title="Pearson, 1959">Pearson,
-  1959</a>) three-moment central $`\chi^{2}`$-approximation are often
-  used. Recently, <a href="#Liu2009" class="wikilink"
-  title="Liu, Tang &amp; Zhang (2009)">Liu, Tang &amp; Zhang (2009)</a>
-  proposed a four-moment non-central $`\chi^{2}`$-approximation.
+  [[#Patnaik1949|Patnaik
+  (1949)]] two-moment central $\chi^{2}$-approximation or
+  the Pearson
+  ([[#Imhof1961|Imhof,
+  1961]];
+  [[#Pearson1959|Pearson,
+  1959]]) three-moment central $\chi^{2}$-approximation are
+  often used. Recently, [[#Liu2009|Liu, Tang &amp; Zhang (2009)]]
+  proposed a four-moment non-central $\chi^{2}$-approximation.
 
 - <div id="algos">
 
@@ -175,45 +148,38 @@ relevant publications may be roughly categorized into different groups:
   A number of articles present algorithms for the efficient numerical
   calculation of the Hoyt cumulative distribution function (cdf), as
   well as for its inverse, the quantile function (DiDonato,
-  <a href="#DiDonato2004" class="wikilink" title="2004">2004</a>,
-  <a href="#DiDonato2007" class="wikilink" title="2007">2007</a>;
-  <a href="#Gillis1991" class="wikilink" title="Gillis, 1991">Gillis,
-  1991</a>; <a href="#Govindarajulu1986" class="wikilink"
-  title="Govindarajulu 1986">Govindarajulu 1986</a>;
-  <a href="#Pyati1993" class="wikilink" title="Pyati, 1993">Pyati,
-  1993</a>;
-  <a href="#Rogers1993" class="wikilink" title="Rogers, 1993">Rogers,
-  1993</a>; <a href="#Shnidman1995" class="wikilink"
-  title="Shnidman, 1995">Shnidman, 1995</a>). The distribution of
+  [[#DiDonato2004|2004]],
+  [[#DiDonato2007|2007]];
+  [[#Gillis1991|Gillis,
+  1991]]; [[#Govindarajulu1986|Govindarajulu 1986]];
+  [[#Pyati1993|Pyati,
+  1993]];
+  [[#Rogers1993|Rogers,
+  1993]]; [[#Shnidman1995|Shnidman, 1995]]). The distribution of
   quadratic forms of normal random variables and numerical algorithms
   for their calculation were studied by
-  <a href="#Cacoullos1984" class="wikilink"
-  title="Cacoullos (1984)">Cacoullos (1984)</a>,
-  <a href="#Davies1980" class="wikilink" title="Davies (1980)">Davies
-  (1980)</a>, Farebrother
-  (<a href="#Farebrother1984" class="wikilink" title="1984">1984</a>,
-  <a href="#Farebrother1990" class="wikilink" title="1990">1990</a>),
-  <a href="#Imhof1961" class="wikilink" title="Imhof (1961)">Imhof
-  (1961)</a>, <a href="#Sheil1977" class="wikilink"
-  title="Sheil &amp; O&#39;Muircheartaigh (1977)">Sheil &amp;
-  O'Muircheartaigh (1977)</a>, and
-  <a href="#Kuonen1999" class="wikilink" title="Kuonen (1999)">Kuonen
-  (1999)</a>. A comparison and implementation numerical integration
-  algorithms can be found in <a href="#Duchesne2010" class="wikilink"
-  title="Duchesne and Lafaye de Micheaux (2010)">Duchesne and Lafaye de
-  Micheaux (2010)</a>.
+  [[#Cacoullos1984|Cacoullos (1984)]],
+  [[#Davies1980|Davies
+  (1980)]], Farebrother
+  ([[#Farebrother1984|1984]],
+  [[#Farebrother1990|1990]]),
+  [[#Imhof1961|Imhof
+  (1961)]], [[#Sheil1977|Sheil &amp;
+  O'Muircheartaigh (1977)]], and
+  [[#Kuonen1999|Kuonen
+  (1999)]]. A comparison and implementation numerical integration
+  algorithms can be found in [[#Duchesne2010|Duchesne and Lafaye de
+  Micheaux (2010)]].
 
-- <a href="#Childs1975" class="wikilink" title="Childs (1975)">Childs
-  (1975)</a>,
-  <a href="#Ignani2010" class="wikilink" title="Ignani (2010)">Ignani
-  (2010)</a>, Singh
-  (<a href="#Singh1962" class="wikilink" title="1962">1962</a>,
-  <a href="#Singh1970" class="wikilink" title="1970">1970</a>),
-  <a href="#DiDonato1988" class="wikilink"
-  title="DiDonato (1988)">DiDonato (1988)</a>,
-  <a href="#Siouris1993" class="wikilink" title="Siouris (1993)">Siouris
-  (1993)</a> and <a href="#Thomas1973b" class="wikilink"
-  title="Thomas et al. (1973b)">Thomas et al. (1973b)</a>, treat the
+- [[#Childs1975|Childs
+  (1975)]],
+  [[#Ignani2010|Ignani
+  (2010)]], Singh
+  ([[#Singh1962|1962]],
+  [[#Singh1970|1970]]),
+  [[#DiDonato1988|DiDonato (1988)]],
+  [[#Siouris1993|Siouris
+  (1993)]] and [[#Thomas1973b|Thomas et al. (1973b)]], treat the
   Spherical Error Probable SEP.
 
 - <div id="gps">
@@ -221,9 +187,8 @@ relevant publications may be roughly categorized into different groups:
   </div>
 
   The GPS-related literature on accuracy measures in navigation includes
-  <a href="#Mertikas1985" class="wikilink"
-  title="Mertikas (1985)">Mertikas (1985)</a> and
-  <a href="#Chin1987" class="wikilink" title="Chin (1987)">Chin (1987)</a>.
+  [[#Mertikas1985|Mertikas (1985)]] and
+  [[#Chin1987|Chin (1987)]].
 
 # List of references
 
@@ -273,8 +238,8 @@ relevant publications may be roughly categorized into different groups:
   </div>
 
   Cacoullos, T., & Koutras, M. (1984). Quadratic Forms in Spherical
-  Random Variables: Generalized Noncentral $`\chi^{2}`$ Distribution.
-  Naval Research Logistics Quarterly, 31(3), 447-461.
+  Random Variables: Generalized Noncentral $\chi^{2}$
+  Distribution. Naval Research Logistics Quarterly, 31(3), 447-461.
 
 - <div id="Cadwell1964">
 
@@ -323,9 +288,10 @@ relevant publications may be roughly categorized into different groups:
   </div>
 
   Davies, R. B. (1980). Algorithm AS 155: The distribution of a linear
-  combination of $`\chi^{2
-  }`$ random variables. Journal of the Royal Statistical Society, C , 29
-  , 323–333. <http://www.jstor.org/stable/2346911>
+  combination of $$\chi^{2
+}$$ random variables. Journal of the
+  Royal Statistical Society, C , 29 , 323–333.
+  <http://www.jstor.org/stable/2346911>
 
 - <div id="DiDonato1988">
 
@@ -428,8 +394,8 @@ relevant publications may be roughly categorized into different groups:
   </div>
 
   Farebrother, R. W. (1984). Algorithm AS 204: The distribution of a
-  positive linear combination of $`\chi^{2}`$ random variables. Journal
-  of the Royal Statistical Society, C, 33, 332–339.
+  positive linear combination of $\chi^{2}$ random variables.
+  Journal of the Royal Statistical Society, C, 33, 332–339.
   <http://www.jstor.org/stable/2347721>
 
 - <div id="Farebrother1990">
@@ -680,7 +646,7 @@ relevant publications may be roughly categorized into different groups:
 
   </div>
 
-  Patnaik, P. B. (1949). The non-central $`\chi^{2}`$- and
+  Patnaik, P. B. (1949). The non-central $\chi^{2}$- and
   F-distributions and their applications. Biometrika, 36 (1–2), 202–232.
   <http://www.jstor.org/stable/2332542>
 
@@ -689,7 +655,7 @@ relevant publications may be roughly categorized into different groups:
   </div>
 
   Pearson, E. S. (1959). Note on an approximation to the distribution of
-  non-central $`\chi^{2}`$. Biometrika, 46 (3–4), 364.
+  non-central $\chi^{2}$. Biometrika, 46 (3–4), 364.
   <http://www.jstor.org/stable/2333533>
 
 - <div id="Pesapane1977">

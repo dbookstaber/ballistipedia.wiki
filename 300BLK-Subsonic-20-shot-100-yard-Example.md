@@ -1,5 +1,3 @@
-# 300BLK Subsonic 20-shot 100-yard Example
-
 - **Shots:** 20
 - **Distance:** 100 yards
 - **Ammunition:** Remington Express 220gr Subsonic
@@ -29,9 +27,8 @@ as two methods of adjustment. It contains 5 sheets:
     for muzzle velocity variance
 4.  **Rank Adjusted** Shot Data, correcting each shot by correlating
     each muzzle velocity measurement with the vertical point of impact
-5.  <a href="#Target_Data" class="wikilink"
-    title="Chart of both the raw and rank-adjusted shot data">Chart of both
-    the raw and rank-adjusted shot data</a>
+5.  [[#Target-Data|Chart of both
+    the raw and rank-adjusted shot data]]
 
 The **Statistical Adjustment** based on variances is a *lower bound* on
 the inherent precision of this system after controlling for the spread
@@ -46,17 +43,14 @@ Nevertheless, the Rank Adjustment is probably close to the true value
 because it reduces the vertical variance to the same magnitude as the
 horizontal variance, and also because the resulting sigma is in line
 with
-<a href="Predicting_Precision#Typical_values_of_.CF.83" class="wikilink"
-title="typical values of light factory rifle precision">typical values
-of light factory rifle precision</a>.
+[[Predicting-Precision#Typical-values-of-.CF.83|typical values
+of light factory rifle precision]].
 
 # Target Data
 
 <figure>
-<img src="media/300BLK_Subsonic_Target_w_MV_Adjustment.png"
-title="300BLK_Subsonic_Target_w_MV_Adjustment.png" />
+<img src="media/300BLK_Subsonic_Target_w_MV_Adjustment.png" alt="300BLK_Subsonic_Target_w_MV_Adjustment.png" />
 <figcaption>300BLK_Subsonic_Target_w_MV_Adjustment.png</figcaption>
 </figure>
 
-<a href="Category:_Examples" class="wikilink"
-title="Category: Examples">Category: Examples</a>
+[[Category:-Examples|Category: Examples]]

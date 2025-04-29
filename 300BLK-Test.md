@@ -1,5 +1,3 @@
-# 300BLK Test
-
 # Objective
 
 Improve the accuracy of 300BLK subsonic ammunition.
@@ -125,9 +123,8 @@ interact with stainless steel as effectively as it does with other
 standard barrel alloys. Therefore this test will be repeated with 4140
 chrome-moly nitride barrels.
 
-While studying <a href="300BLK_Test#Guns" class="wikilink"
-title="the barrels assembled for this test">the barrels assembled for
-this test</a> we found one more potential variable: the bore and rifling
+While studying [[300BLK-Test#Guns|the barrels assembled for
+this test]] we found one more potential variable: the bore and rifling
 dimensions. Although all three use 5-land rifling the lands on the
 Noveske barrel are far wider than on the AAC barrel. *We need to slug
 the barrels and determine whether cross section varies enough to explain
@@ -445,14 +442,14 @@ bullet jump was a significant contributor to that accuracy.
 
 ## hBN plating
 
-<img src="media/UncoatedFired.jpg"
-title="Micrograph of the beginning of rifled groove engraved on a .30&quot; copper-jacketed bullet."
-width="320"
-alt="Micrograph of the beginning of rifled groove engraved on a .30&quot; copper-jacketed bullet." />
-<img src="media/HBNfired.jpg"
-title="Micrograph of rifled engraving on a .30&quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black)."
-width="320"
-alt="Micrograph of rifled engraving on a .30&quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black)." />
+<figure>
+<img src="media/UncoatedFired.jpg" width="320" alt="Micrograph of the beginning of rifled groove engraved on a .30&amp;quot; copper-jacketed bullet." />
+<figcaption>Micrograph of the beginning of rifled groove engraved on a .30&quot; copper-jacketed bullet.</figcaption>
+</figure>
+<figure>
+<img src="media/HBNfired.jpg" width="320" alt="Micrograph of rifled engraving on a .30&amp;quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black)." />
+<figcaption>Micrograph of rifled engraving on a .30&quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black).</figcaption>
+</figure>
 Testing the impact-plated bullets in both stainless and 4140 barrels,
 coated or uncoated, shows the bullet coating actually *adversely impacts
 performance*: **muzzle velocity is slightly higher, velocity dispersion

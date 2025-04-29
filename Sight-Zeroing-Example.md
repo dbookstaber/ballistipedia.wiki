@@ -1,5 +1,3 @@
-# Sight Zeroing Example
-
 ... back to
 <a href="Closed_Form_Precision#How_many_sighter_shots_do_you_need?"
 class="wikilink"
@@ -10,13 +8,11 @@ This example shows how confidence in the center of impact increases with
 the number of shots used to compute it. We're showing the 90% Confidence
 region, or CEP(90%), which is the area (around the sample center) that
 should contain the true center 90% of the time.
-<a href="Closed_Form_Precision#Summary_Probabilities" class="wikilink"
-title="As detailed here">As detailed here</a>, CEP(x) =
-$`\sigma \sqrt{-2 \ln(1-x)}`$, and for purposes of estimating the true
-center the radius of that region scales with the square root of the
-number of shots *n* used to compute it. I.e., 90% of the time the true
-center is inside the circle of radius $`\frac{CEP(90\%)}{\sqrt{n}}`$
-about the sample center.
+[[Closed-Form-Precision#Summary-Probabilities|As detailed here]], CEP(x) =
+$\sigma \sqrt{-2 \ln(1-x)}$, and for purposes of estimating the true center the
+radius of that region scales with the square root of the number of shots
+*n* used to compute it. I.e., 90% of the time the true center is inside
+the circle of radius $\frac{CEP(90\%)}{\sqrt{n}}$ about the sample center.
 
 The following diagrams are based on a simulation with σ=1. The first
 group was simulated with the sights misaligned to center on (1, 1).
@@ -26,7 +22,7 @@ example we know the true center because it was specified in the
 simulation.
 
 <figure>
-<img src="media/SighterGroup1.png" title="SighterGroup1.png" />
+<img src="media/SighterGroup1.png" alt="SighterGroup1.png" />
 <figcaption>SighterGroup1.png</figcaption>
 </figure>
 
@@ -39,19 +35,18 @@ Shots on all of the following targets were simulated with a center at
 (0,0).
 
 <figure>
-<img src="media/SighterGroup2.png" title="SighterGroup2.png" />
+<img src="media/SighterGroup2.png" alt="SighterGroup2.png" />
 <figcaption>SighterGroup2.png</figcaption>
 </figure>
 
 <figure>
-<img src="media/SighterGroup3.png" title="SighterGroup3.png" />
+<img src="media/SighterGroup3.png" alt="SighterGroup3.png" />
 <figcaption>SighterGroup3.png</figcaption>
 </figure>
 
 <figure>
-<img src="media/SighterGroup4.png" title="SighterGroup4.png" />
+<img src="media/SighterGroup4.png" alt="SighterGroup4.png" />
 <figcaption>SighterGroup4.png</figcaption>
 </figure>
 
-<a href="Category:_Examples" class="wikilink"
-title="Category: Examples">Category: Examples</a>
+[[Category:-Examples|Category: Examples]]

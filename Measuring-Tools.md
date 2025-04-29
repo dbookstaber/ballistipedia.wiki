@@ -1,5 +1,3 @@
-# Measuring Tools
-
 Tools and practical methods for measuring and analyzing precision.
 
 # [Ballistipedia Spreadsheet](https://docs.google.com/spreadsheets/d/1i_trin4mHuTJI4HnAnPiVwJHMc0m0X09E7Ya7_aWGFQ/)
@@ -9,16 +7,13 @@ statistics](https://colab.research.google.com/drive/1FN4Nq-14N-JhYEtwYcSydJgJG5o
 [Also available as an Excel
 spreadsheet](https://github.com/dbookstaber/ballistipedia/blob/main/Ballistipedia.xlsx).
 
-# <a href="Prior_Art#Danielson.2C_2005.2C_Testing_loads" class="wikilink"
-title="2-Shot Method">2-Shot Method</a>
+# [[Prior-Art#Danielson.2C-2005.2C-Testing-loads|2-Shot Method]]
 
 If you're willing to sacrifice statistical efficiency,
-<a href="Prior_Art#Danielson.2C_2005.2C_Testing_loads" class="wikilink"
-title="Brent Danielson">Brent Danielson</a> noted that you can get away
+[[Prior-Art#Danielson.2C-2005.2C-Testing-loads|Brent Danielson]] noted that you can get away
 with a single measurement for successive 2-shot groups, instead of the
 coordinate (*x*, *y*) measurements of each shot required for the
-<a href="Closed_Form_Precision#Rayleigh_Estimates" class="wikilink"
-title="maximally efficient estimator">maximally efficient estimator</a>.
+[[Closed-Form-Precision#Rayleigh-Estimates|maximally efficient estimator]].
 I.e.,
 
 1.  Fire two shots at a single point of aim.
@@ -32,15 +27,13 @@ one dimension for every two shots. The drawback is that, to get the same
 statistical confidence, this requires almost double the number of shots
 as if measuring the coordinates of all the shots in a single group.
 (With *n* shots split over *g* groups,
-<a href="Closed_Form_Precision#Confidence_Intervals" class="wikilink"
-title="the statistical formulas">the statistical formulas</a> show that
+[[Closed-Form-Precision#Confidence-Intervals|the statistical formulas]] show that
 confidence is an increasing function of (*n-g*), so going from 1 group
 to *n*/2 groups requires 2*n*-1 shots.)
 
 Calculation of sigma from Danielson's sample data, as well as confidence
 intervals and hypothesis testing, are shown in
-<a href="Media:DanielsonExample.xlsx" class="wikilink"
-title="Media:DanielsonExample.xlsx">Media:DanielsonExample.xlsx</a>.
+[[Media:DanielsonExample.xlsx|Media:DanielsonExample.xlsx]].
 
 # [OnTarget](http://ontargetshooting.com/)
 
@@ -48,11 +41,9 @@ Jeffrey Block's [OnTarget Precision
 Calculator](http://ontargetshooting.com/) is the most convenient package
 for converting a target image into data points for analysis. It accounts
 for scale and distance and automatically calculates
-<a href="Describing_Precision#Mean_Radius" class="wikilink"
-title="Mean Radius">Mean Radius</a> (called "Average to Center" in the
+[[Describing-Precision#Mean-Radius|Mean Radius]] (called "Average to Center" in the
 software) and
-<a href="Describing_Precision#Extreme_Spread" class="wikilink"
-title="Extreme Spread">Extreme Spread</a> (called "Max Spread").
+[[Describing-Precision#Extreme-Spread|Extreme Spread]] (called "Max Spread").
 
 The more expensive [Target Data
 System](http://ontargetshooting.com/tds/) can automatically identify and
@@ -73,12 +64,10 @@ package for the open-source [statistical environment
 R](http://www.r-project.org/) provides functions to analyze target
 groups with respect to their shape, location (accuracy) and spread
 (precision). Among others, it provides implementions for many
-<a href="Circular_Error_Probable" class="wikilink"
-title="CEP estimators">CEP estimators</a> and descriptive
-<a href="Describing_Precision" class="wikilink"
-title="precision measures">precision measures</a>. The package works
+[[Circular-Error-Probable|CEP estimators]] and descriptive
+[[Describing-Precision|precision measures]]. The package works
 with point data exported from
-<a href="#OnTarget" class="wikilink" title="OnTarget">OnTarget</a> or
+[[#OnTarget|OnTarget]] or
 [Taran](http://taran.ptosis.ch/taran.html) and includes functions to
 plot the group with precision indicators like the bounding box, maximum
 spread or minimum covering circle.
@@ -116,20 +105,15 @@ first introduction to R, see:
 # Spreadsheet Analysis
 
 Given a target data set, whether compiled using the
-<a href="#2-Shot_Method" class="wikilink" title="#2-Shot Method">#2-Shot
-Method</a> or
-<a href="#OnTarget" class="wikilink" title="#OnTarget">#OnTarget</a>,
-<a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a> analysis can be
+[[#2-Shot-Method|#2-Shot
+Method]] or
+[[#OnTarget|#OnTarget]],
+[[Closed-Form-Precision|Closed Form Precision]] analysis can be
 performed using standard spreadsheet functions. See, for example
-<a href="Media:CCI_40gr_HV_100yd.xlsx" class="wikilink"
-title="Media:CCI 40gr HV 100yd.xlsx">Media:CCI 40gr HV 100yd.xlsx</a> or
+[[Media:CCI-40gr-HV-100yd.xlsx|Media:CCI 40gr HV 100yd.xlsx]] or
 any of the other workbooks linked in the
-<a href=":Category:Examples" class="wikilink"
-title="Examples">Examples</a>.
+[[:Category:Examples|Examples]].
 
-<a href="Media:RangeStatisticEstimation.xls" class="wikilink"
-title="Media:RangeStatisticEstimation.xls">Media:RangeStatisticEstimation.xls</a>
+[[Media:RangeStatisticEstimation.xls|Media:RangeStatisticEstimation.xls]]
 is spreadsheet for calculating the statistical significance of
-<a href="Range_Statistics" class="wikilink"
-title="Range Statistics">Range Statistics</a> estimates.
+[[Range-Statistics|Range Statistics]] estimates.

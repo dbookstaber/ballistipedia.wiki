@@ -1,7 +1,5 @@
-# Covering Circle Radius versus Extreme Spread
-
 <figure>
-<img src="media/Covering_circle.jpg" width="250" />
+![](media/Covering_circle.jpg)
 </figure>
 
 The figure to the right illustrates the difference between the Covering
@@ -24,7 +22,7 @@ Consider the radius of the circle circumscribing the top green region
 and points A and B. Let C be the upper point where the circles about A
 and B intersect. Then AB = BC = AC, thus ABC forms an equilateral
 triangle. The circumscribing circle has an diameter of:  
-    Diameter = $`\frac{2 \sqrt{3}}{3} AB \approx 1.155 AB`$
+    Diameter = $\frac{2 \sqrt{3}}{3} AB \approx 1.155 AB$
 
 Thus:  
-    $`0.577 ES \geq CCR \geq 0.5 ES`$
+    $ 0.577 ES \geq CCR \geq 0.5 ES$

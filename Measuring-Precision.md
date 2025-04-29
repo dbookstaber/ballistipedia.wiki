@@ -1,5 +1,3 @@
-# Measuring Precision
-
 |             |
 |-------------|
 | \_\_TOC\_\_ |
@@ -23,8 +21,8 @@ example the inches in diameter of a group of shots at 100 yards. Thus a
 linear distance measure should change in direct proportion to the
 distance.
 
-*<a href="Angular_Size" class="wikilink" title="Angular Size">Angular
-Size</a>* is another common unit and is the angle at the tip of the
+*[[Angular-Size|Angular
+Size]]* is another common unit and is the angle at the tip of the
 *cone of fire* since this is independent of the distance at which a
 target is shot. The higher the precision, the tighter the cone and hence
 the smaller the angle at its tip.
@@ -90,8 +88,8 @@ clarity the latter unit is properly called "Shooters MOA," or **SMOA**.
 
 ## Conversions between measuring units
 
-See <a href="Angular_Size" class="wikilink" title="Angular Size">Angular
-Size</a> wiki page for detailed illustrations and conversion formulas.
+See [[Angular-Size|Angular
+Size]] wiki page for detailed illustrations and conversion formulas.
 
 # Variant and Invariant Target Measures
 
@@ -184,10 +182,10 @@ measurement.
 # Dispersion Measures about COI
 
 <figure>
-<img src="media/raleigh.jpg"
-title=" When shots are dispersed circularly about the true COI, then the distance from each shot to the true COI follows a Rayleigh distribution."
-width="365" />
-<figcaption> When shots are dispersed circularly about the true COI,
+<img src="media/raleigh.jpg" width="365" alt="When shots are dispersed circularly about the true COI,
+then the distance from each shot to the true COI follows a Rayleigh
+distribution." />
+<figcaption>When shots are dispersed circularly about the true COI,
 then the distance from each shot to the true COI follows a Rayleigh
 distribution.</figcaption>
 </figure>
@@ -212,8 +210,10 @@ quality, the same quality, or better quality.
 <table>
 <tbody>
 <tr>
-<td><p><img src="media/Bullseye.jpg" title="Bullseye.jpg" width="50"
-alt="Bullseye.jpg" /> '''</p></td>
+<td><p><figure>
+<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
+<figcaption>Bullseye.jpg</figcaption>
+</figure> '''</p></td>
 <td><p>CAREFUL</p></td>
 <td><p><strong>An old adage:</strong>A fool with a tool is still a
 fool.'''<br />
@@ -249,14 +249,13 @@ For mathematical symbols and symbols see the
 The following headings for each measure are linked to a more detailed
 discussion of that measure.
 
-### <a href="Circular_Error_Probable" class="wikilink"
-title="Circular Error Probable">Circular Error Probable</a> (CEP)
+### [[Circular-Error-Probable|Circular Error Probable]] (CEP)
 
-<img src="media/SCAR17_150gr_100yd.png"
-title="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls"
-width="365"
-alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
-CEP(p), for $`0 \leq p \leq 1`$, is the radius of the smallest circle,
+<figure>
+<img src="media/SCAR17_150gr_100yd.png" width="365" alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
+<figcaption>Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls</figcaption>
+</figure>
+CEP(p), for $0 \leq p \leq 1$, is the radius of the smallest circle,
 centered at the COI, that is expected to cover proportion *p* of the
 shot group. When *p* is not indicated it is assumed to be CEP(0.5),
 which is the true *median shot radius* (50% radius).
@@ -279,9 +278,8 @@ distribution shape parameter to the data then it is not a robust
 estimator.
 
 **See Also:**
-<a href="Covering_Circle_Radius_versus_Extreme_Spread" class="wikilink"
-title="Covering Circle Radius versus Extreme Spread">Covering Circle
-Radius versus Extreme Spread</a> - A discussion of the difference and
+[[Covering-Circle-Radius-versus-Extreme-Spread|Covering Circle
+Radius versus Extreme Spread]] - A discussion of the difference and
 interrelationship between the Covering Circle Radius and the Extreme
 Spread measurements.
 
@@ -294,9 +292,9 @@ diagonal may be determined by two to four points depending on the
 pattern of shots within the group.
 
 Formula:  
-    $`D = \sqrt{(h_{max} - h_{min})^2 + (v_{max} - v_{min})^2)}`$  
-where $`(h_{max} - h_{min})`$ and $`(v_{max} - v_{min})`$ are the
-observed horizontal and vertical ranges respectively.
+    $$D = \sqrt{(h_{max} - h_{min})^2 + (v_{max} - v_{min})^2)}$$  
+where $(h_{max} - h_{min})$ and $(v_{max} - v_{min})$ are the observed
+horizontal and vertical ranges respectively.
 
 The D measurement is a not a robust estimator since it depends on the
 extreme shot values.
@@ -307,21 +305,21 @@ horizontal and vertical variance, the difference is essentially is "How
 is the *average* of both axes to be calculated?" The Diagonal uses
 square root of the horizontal and vertical ranges squared. The FOM is
 averaging the horizontal and vertical ranges as:  
-    $`FOM = \frac{(h_{max} - h_{min}) + (v_{max} - v_{min})}{2}`$
+    $$FOM = \frac{(h_{max} - h_{min}) + (v_{max} - v_{min})}{2}$$
 
 ### Elliptical Error Probable (EEP)
 
-<img src="media/Hoyt.jpg"
-title=" Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution."
-width="250"
-alt=" Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution." />
+<figure>
+<img src="media/Hoyt.jpg" width="250" alt="Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution." />
+<figcaption>Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution.</figcaption>
+</figure>
 The EEP(p) is analogous to the Circular Error Probable (CEP), in that
-covers proportion *p* of the shot group with $`0 \leq p \le 1`$, the
+covers proportion *p* of the shot group with $0 \leq p \le 1$, the
 ellipse being centered about the COI. When *p* is not indicated it is
 assumed to be EEP(0.5). Elliptical Error Probable assumes that the
 distances from the shots to the true COI follow the Hoyt distribution,
-so the calculations would be flexible enough to calculate $`s_h, s_v,`$
-and $`\rho`$.
+so the calculations would be flexible enough to calculate
+$s_h, s_v,$ and $\rho$.
 
 The general notion is that the ratios of the major and minor axes should
 equal the ratios of the variances. There are numerous ways to do the
@@ -340,14 +338,14 @@ is unlikely that this measurement would use the medians so that it would
 be robust since that would require an extraordinary amount of
 experimental data to get a good value.  
 
-### <a href="Extreme_Spread" class="wikilink" title="Extreme Spread">Extreme
-Spread</a> (ES)
+### [[Extreme-Spread|Extreme
+Spread]] (ES)
 
 The *Extreme Spread* is is the largest center-to-center distance between
 any two points, *i* and *j*, in the group.
 
 Formula:  
-    $`ES = \max \sqrt{(h_i - h_j)^2 + (v_i - v_j)^2}`$
+    $ES = \max \sqrt{(h_i - h_j)^2 + (v_i - v_j)^2}$
 
 The ES measurement is a not a robust estimator since it depends on the
 extreme shot values.
@@ -362,9 +360,8 @@ will often refer to the range of values from a chronograph as the
 correct meaning of the phrase.
 
 **See Also:**
-<a href="Covering_Circle_Radius_versus_Extreme_Spread" class="wikilink"
-title="Covering Circle Radius versus Extreme Spread">Covering Circle
-Radius versus Extreme Spread</a> - A discussion of the difference and
+[[Covering-Circle-Radius-versus-Extreme-Spread|Covering Circle
+Radius versus Extreme Spread]] - A discussion of the difference and
 interrelationship between the Covering Circle Radius and the Extreme
 Spread measurements.
 
@@ -375,7 +372,7 @@ group. The FOM may be determined by two to four points depending on the
 pattern within the group.
 
 Formula:  
-    $`FOM = \frac{(h_{max} - h_{min}) + (v_{max} - v_{min})}{2}`$
+    $$FOM = \frac{(h_{max} - h_{min}) + (v_{max} - v_{min})}{2}$$
 
 The FOM measurement is a not a robust estimator since it depends on the
 extreme shot values.
@@ -387,12 +384,12 @@ the *average* of both ranges to be calculated?"
 
 The FOM is averaging the horizontal and vertical ranges. The Diagonal
 uses square root of the horizontal and vertical ranges squared.  
-$`D = \sqrt{(h_{max} - h_{min})^2 + (v_{max} - v_{min})^2)}`$  
+$$D = \sqrt{(h_{max} - h_{min})^2 + (v_{max} - v_{min})^2)}$$  
 
 ### Horizontal and Vertical Variances
 
 Formula:  
-    $`\sigma_h^2 = \frac{\sum^{n}(h_i - \bar{h})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(v_i - \bar{v})^2}{n - 1}`$
+    $$\sigma_h^2 = \frac{\sum^{n}(h_i - \bar{h})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(v_i - \bar{v})^2}{n - 1}$$
 
 Often these will be given as standard deviations, which is just the
 square root of variance.
@@ -406,14 +403,12 @@ The Mean Radius is the average distance over all shots to the groups
 center.
 
 Formula:  
-    $`\bar{r} = \sum_{i=1}^n r_i / n`$ where
-$`r_i = \sqrt{(h_i - \bar{h})^2 + (v_i - \bar{v})^2}`$
+    $\bar{r} = \sum_{i=1}^n r_i / n$ where $$r_i = \sqrt{(h_i - \bar{h})^2 + (v_i - \bar{v})^2}$$
 
 The MR measurement is not a robust estimator since one large extreme
 value could change the value significantly.
 
-As we will see in <a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a>, the Mean Radius
+As we will see in [[Closed-Form-Precision|Closed Form Precision]], the Mean Radius
 is typically only 6% larger than the Circular Error Probable. Since this
 is within the margin of error of most real-world usage the terms MR and
 CEP may be interchanged in casual usage.
@@ -426,18 +421,18 @@ Given that the shots follow the Rayleigh distribution, then an alternate
 measurement was desired other than the Radial Standard Deviation. Using
 the mode value of the Rayleigh distribution seems like a logical choice
 since:  
-   $`RDM = \Re`$
+   $RDM = \Re$
 
 The RDM measure is directly proportional to the RSD measurement, so it
 has exactly the same relative standard deviation though the actual value
 will be a little smaller. Since the Rayleigh distribution is skewed
 towards larger values:
 
-   $`\text{Mean} ( = \Re \sqrt{\frac{\pi}{2}} \approx 1.253 \Re ) \gt \text{Median} ( = \Re \sqrt{\ln{4}} \approx 1.177 \Re) > Mode ( = \Re)`$  
-Since $`\Re`$ isn't calculated as the second moment about some mean, it
-seems more natural to think of the fitted parameter $`\Re`$ for the
-Rayleigh distribution as a special radius, than it does to think of it
-as "standard deviation" of some sort.
+   $$\text{Mean} ( = \Re \sqrt{\frac{\pi}{2}} \approx 1.253 \Re ) \gt \text{Median} ( = \Re \sqrt{\ln{4}} \approx 1.177 \Re) > Mode ( = \Re)$$  
+Since $\Re$ isn't calculated as the second moment about
+some mean, it seems more natural to think of the fitted parameter
+$\Re$ for the Rayleigh distribution as a special radius,
+than it does to think of it as "standard deviation" of some sort.
 
 If the RDM measurement is determined from a measurement of the actual
 peak of a measured distribution then it would be a robust estimator. If
@@ -449,32 +444,32 @@ require an extraordinary amount of experimental data.
 ### Radial Standard Deviation (RSD)
 
 The Radial Standard Deviation (RSD) is typically defined as
-$`\sqrt{\sigma_h^2 + \sigma_v^2}`$ in the literature. It is proportional
-to the constant coefficient, the Rayleigh shape parameter $`\Re`$, in
-the Rayleigh distribution equation, and has therefore served as a useful
-reference to that constant.
+$\sqrt{\sigma_h^2 + \sigma_v^2}$ in the literature. It is proportional to the
+constant coefficient, the Rayleigh shape parameter
+$\Re$, in the Rayleigh distribution equation, and has
+therefore served as a useful reference to that constant.
 
-   $`RSD = \Re \sqrt{2}`$
+   $RSD = \Re \sqrt{2}$
 
 The RSD is also not the same as the standard deviation of the mean
 radius which is given by the formula:  
-   $`\sigma_{MR} = \sqrt{ \frac{\sum_{i=1}^n r_i^2}{n-1}}`$ where
-$`r_i = \sqrt{(h_i - \bar{h})^2 + (v_i - \bar{v})^2}`$  
-In terms of the Rayleigh shape parameter $`\Re`$:  
-   $`\sigma_{MR} = \Re \sqrt{\frac{4 - \pi}{2}}`$
+   $$\sigma_{MR} = \sqrt{ \frac{\sum_{i=1}^n r_i^2}{n-1}}$$ where $$r_i = \sqrt{(h_i - \bar{h})^2 + (v_i - \bar{v})^2}$$  
+In terms of the Rayleigh shape parameter $\Re$:  
+   $\sigma_{MR} = \Re \sqrt{\frac{4 - \pi}{2}}$
 
 In spite of the rather sexy name there is nothing special about the RSD.
 Since the Raleigh distribution has a single constant to be fitted, any
-of its expressions which is directly proportional to to $`\Re`$ would
-have the same relative error (i.e. error as a %) as the fitted constant
-$`\Re`$.
+of its expressions which is directly proportional to to
+$\Re$ would have the same relative error (i.e. error as
+a %) as the fitted constant $\Re$.
 
 Using a "standard deviation" as a measure also lacks a certain intuitive
 feel. The other measures are all in linear units (or angular
-equivalents), so it would be nice if the fitted $`\Re`$ coefficient were
-used in a measurement that was linear too. Thus the main discussion of
-fitting the $`\Re`$ coefficient will be moved to the *Rayleigh
-Distribution Mode (RDM)* measurement where $`\Re = RDM`$.
+equivalents), so it would be nice if the fitted $\Re$
+coefficient were used in a measurement that was linear too. Thus the
+main discussion of fitting the $\Re$ coefficient will be
+moved to the *Rayleigh Distribution Mode (RDM)* measurement where
+$\Re = RDM$.
 
 In order to avoid confusion with this measure that is both biased and
 misnamed, reference to RSD will be minimized.
@@ -490,13 +485,12 @@ shot values are weighted more heavily.
 ### String Length (SL) Method
 
 <figure>
-<img src="media/Rice.jpg"
-title=" Rice Distribution - The distances of the shots to the true COI follow a Rayleigh distribution, but the distances of the shots to the offset center of the target follow a Rice distribution. "
-width="250" />
-<figcaption> Rice Distribution - The distances of the shots to the true
+<img src="media/Rice.jpg" width="250" alt="Rice Distribution - The distances of the shots to the true
 COI follow a Rayleigh distribution, but the distances of the shots to
-the offset center of the target follow a Rice distribution.
-</figcaption>
+the offset center of the target follow a Rice distribution." />
+<figcaption>Rice Distribution - The distances of the shots to the true
+COI follow a Rayleigh distribution, but the distances of the shots to
+the offset center of the target follow a Rice distribution.</figcaption>
 </figure>
 
 This is what could be called an "old-fashion" method for measuring a
@@ -513,7 +507,7 @@ Thus this version of the measurement isn't just measuring precision but
 accuracy as well.
 
 Formula:  
-    $`SL =\sum_{i=1}^n \sqrt{(h_i - h_{POA})^2 + (v_i - v_{POA})^2}`$
+    $$SL =\sum_{i=1}^n \sqrt{(h_i - h_{POA})^2 + (v_i - v_{POA})^2}$$
 
 Assuming that the shot dispersion around the COI followed the Rayleigh
 distribution, then the individual string segments measured to the POA
@@ -539,45 +533,34 @@ Ellipitical ! Dispersion
 Class ! Accuracy  
   - or -  
 Precision \|- \|
-<a href="#Circular_Error_Probable_.28CEP.29" class="wikilink"
-title=" Circular Error Probable (CEP)"> Circular Error Probable
-(CEP)</a> \| Invariant \| Maybe \| Circular \| Rayleigh \| Precision \|-
-\| <a href="#Covering_Circle_Radius_.28CCR.29" class="wikilink"
-title=" Covering Circle Radius (CCR)"> Covering Circle Radius (CCR)</a>
+[[#Circular-Error-Probable-.28CEP.29| Circular Error Probable
+(CEP)]] \| Invariant \| Maybe \| Circular \| Rayleigh \| Precision \|-
+\| [[#Covering-Circle-Radius-.28CCR.29| Covering Circle Radius (CCR)]]
 \| Variant \| No \| Circular \| Rayleigh \| Precision \|- \|
-<a href="#Diagonal_.28D.29" class="wikilink" title=" Diagonal (D)">
-Diagonal (D)</a> \| Variant \| No \| Circular \| Rayleigh \| Precision
-\|- \| <a href="#Elliptical_Error_Probable_.28EEP.29" class="wikilink"
-title=" Elliptical Error Probable (EEP)"> Elliptical Error Probable
-(EEP)</a> \| Invariant \| Unlikely \| Elliptical \| Hoyt \| Precision
-\|- \| <a href="#Extreme_Spread_.28ES.29" class="wikilink"
-title=" Extreme Spread (ES)"> Extreme Spread (ES)</a> \| Variant \| No
+[[#Diagonal-.28D.29|
+Diagonal (D)]] \| Variant \| No \| Circular \| Rayleigh \| Precision
+\|- \| [[#Elliptical-Error-Probable-.28EEP.29| Elliptical Error Probable
+(EEP)]] \| Invariant \| Unlikely \| Elliptical \| Hoyt \| Precision
+\|- \| [[#Extreme-Spread-.28ES.29| Extreme Spread (ES)]] \| Variant \| No
 \| Circular \| Rayleigh \| Precision \|- \|
-<a href="#Figure_of_Merit_.28FOM.29" class="wikilink"
-title=" Figure of Merit (FOM)"> Figure of Merit (FOM)</a> \| Variant \|
+[[#Figure-of-Merit-.28FOM.29| Figure of Merit (FOM)]] \| Variant \|
 No \| Circular \| Rayleigh \| Precision \|- \|
-<a href="#Horizontal_and_Vertical_Variances" class="wikilink"
-title=" Horiz. and Vert. Variances"> Horiz. and Vert. Variances</a> \|
+[[#Horizontal-and-Vertical-Variances| Horiz. and Vert. Variances]] \|
 Invariant \| No \| Elliptical \| Orthogonal Elliptical  
   - or -  
 Hoyt \| Precision \|- \|
-<a href="#Mean_Radius_.28MR.29" class="wikilink"
-title=" Mean Radius (MR)"> Mean Radius (MR)</a> \| Invariant \| No \|
+[[#Mean-Radius-.28MR.29| Mean Radius (MR)]] \| Invariant \| No \|
 Circular \| Rayleigh \| Precision \|- \|
-<a href="#Rayleigh_Distribution_Mode_.28RDM.29" class="wikilink"
-title=" Rayleigh Distribution Mode (RDM)"> Rayleigh Distribution Mode
-(RDM)</a> \| Invariant \| Unlikely \| Circular \| Rayleigh \| Precision
-\|- \| <a href="#Radial_Standard_Deviation_.28RSD.29" class="wikilink"
-title=" Radial Standard Deviation (RSD)"> Radial Standard Deviation
-(RSD)</a> \| Invariant \| No \| Circular \| Rayleigh \| Precision \|- \|
-<a href="#String_Length_.28SL.29_Method" class="wikilink"
-title=" String Length"> String Length</a> \| Variant \| No \| Circular
+[[#Rayleigh-Distribution-Mode-.28RDM.29| Rayleigh Distribution Mode
+(RDM)]] \| Invariant \| Unlikely \| Circular \| Rayleigh \| Precision
+\|- \| [[#Radial-Standard-Deviation-.28RSD.29| Radial Standard Deviation
+(RSD)]] \| Invariant \| No \| Circular \| Rayleigh \| Precision \|- \|
+[[#String-Length-.28SL.29-Method| String Length]] \| Variant \| No \| Circular
 \| Rice \| SL = F(Precision, Accuracy) \|}
 
 # Which Measure is Best?
 
-<a href="Precision_Models" class="wikilink"
-title="Precision Models">Precision Models</a> discusses in more detail
+[[Precision-Models|Precision Models]] discusses in more detail
 the assumptions about shot dispersion. The disconcerting truth is that
 there is no *universally best measurement*. All measurements are
 dependent on assumptions about the "true" distribution for the
@@ -631,12 +614,13 @@ robust estimators</a>.
 
 |  |
 |----|
-| <img src="media/Bullseye.jpg" title="Bullseye.jpg" width="50"
-alt="Bullseye.jpg" /> "The difference between theory and practice is larger in practice than in theory." |
+| <figure>
+<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
+<figcaption>Bullseye.jpg</figcaption>
+</figure> "The difference between theory and practice is larger in practice than in theory." |
 
   
 
 <hr />
 
-<B>Next:</B> <a href="Precision_Models" class="wikilink"
-title="Precision Models">Precision Models</a>
+<B>Next:</B> [[Precision-Models|Precision Models]]

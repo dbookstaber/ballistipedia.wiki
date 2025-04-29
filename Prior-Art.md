@@ -1,5 +1,3 @@
-# Prior Art
-
 # [Danielson, 2005, *Testing loads*](http://www.public.iastate.edu/~jessie/PPB/Stats/Testing%20loads.htm)
 
 [Brent J.
@@ -18,8 +16,7 @@ shoot many 2-shot groups and measure the extreme spread of each.
   two samples have different precision parameters is
   `=POWER(1-TTEST({Sample1},{Sample2},2,3), 2)`. This is all illustrated
   using Danielson's own data set in
-  <a href="Media:DanielsonExample.xlsx" class="wikilink"
-  title="Media:DanielsonExample.xlsx">Media:DanielsonExample.xlsx</a>.
+  [[Media:DanielsonExample.xlsx|Media:DanielsonExample.xlsx]].
 
 # Gammon, 2017, *Shot Group Statistics for Small Arms Applications*
 
@@ -90,16 +87,14 @@ accurately and using fewer sample shots than the other measures.
 Note that, like Grubbs, Leslie estimates MR by sampling the mean of
 radii. This is less efficient than using the Rayleigh estimator on the
 radii, and then
-<a href="Closed_Form_Precision#Mean_Radius_.28MR.29" class="wikilink"
-title="computing MR based on the sample Rayleigh parameter">computing MR
-based on the sample Rayleigh parameter</a>. The latter process is
+[[Closed-Form-Precision#Mean-Radius-.28MR.29|computing MR
+based on the sample Rayleigh parameter]]. The latter process is
 equally and maximally efficient for all invariant measures that are
 products of the Rayleigh parameter σ.
 
 # [Kolbe, 2010, *Group Statistics*](http://www.geoffrey-kolbe.com/articles/rimfire_accuracy/group_statistics.htm)
 
-Attributing the work to <a href="Media:Sitton_1990.pdf" class="wikilink"
-title="Sitton et. al., 1990">Sitton et. al., 1990</a>, [Geoffrey
+Attributing the work to [[Media:Sitton-1990.pdf|Sitton et. al., 1990]], [Geoffrey
 Kolbe](http://www.geoffrey-kolbe.com/articles/rimfire_accuracy/group_statistics.htm)
 walks through applied statistics to show how many groups of how many
 shots are required to estimate Extreme Spread to within 10% of the true
@@ -109,11 +104,9 @@ class="wikilink" title="Grubb&#39;s">Grubb's</a> thousand-iteration
 simulations he determines that 7-shot groups are the most efficient for
 estimating Extreme Spread.
 
-Running <a href="Range_Statistics#Estimation" class="wikilink"
-title="the same analysis">the same analysis</a> with our
-<a href="Media:Sigma1RangeStatistics.xls" class="wikilink"
-title="million-iteration simulation values">million-iteration simulation
-values</a> reveals that 6-shot groups are actually optimal, and not
+Running [[Range-Statistics#Estimation|the same analysis]] with our
+[[Media:Sigma1RangeStatistics.xls|million-iteration simulation
+values]] reveals that 6-shot groups are actually optimal, and not
 significantly more so than 5-shot groups.
 
 # [Molon, 2006, *The Trouble With 3-Shot Groups*](http://www.ar15.com/mobile/topic.html?b=3&f=118&t=279218)
@@ -135,8 +128,7 @@ class="wikilink"
 title="Approximate Probability Distributions for the Extreme Spread, Taylor &amp; Grubbs, 1975"><em>Approximate
 Probability Distributions for the Extreme Spread</em>, Taylor &amp;
 Grubbs, 1975</a>: notes that there is no closed-form expression for
-<a href="Describing_Precision#Extreme_Spread" class="wikilink"
-title="Extreme Spread">Extreme Spread</a>. Uses Monte Carlo simulations
+[[Describing-Precision#Extreme-Spread|Extreme Spread]]. Uses Monte Carlo simulations
 of 10,000 iterations to estimate the first four moments of the
 distribution of extreme spread for shot groups of size 3 to 34. Checks
 fit against the Chi, LogNormal, and Weibull distributions.

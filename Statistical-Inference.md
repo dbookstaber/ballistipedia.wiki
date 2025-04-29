@@ -1,5 +1,3 @@
-# Statistical Inference
-
 This has not yet been documented here. For now, the formulas are
 [detailed and verified
 here](https://github.com/dbookstaber/ballistipedia/blob/main/Inference%20Simulations.ipynb),

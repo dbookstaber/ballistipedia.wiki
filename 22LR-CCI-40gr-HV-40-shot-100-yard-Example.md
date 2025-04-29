@@ -1,5 +1,3 @@
-# 22LR CCI 40gr HV 40-shot 100-yard Example
-
 - **Shots:** 40
 - **Distance:** 100 yards
 - **Ammunition:** CCI 40gr HV .22LR
@@ -22,8 +20,7 @@ variance in each axis is practically identical.
 
 The precision analysis, as well as the data and process for adjusting
 the sample for muzzle velocity dispersion, is documented in
-<a href="Media:CCI_40gr_HV_100yd.xlsx" class="wikilink"
-title="Media:CCI 40gr HV 100yd.xlsx">Media:CCI 40gr HV 100yd.xlsx</a>,
+[[Media:CCI-40gr-HV-100yd.xlsx|Media:CCI 40gr HV 100yd.xlsx]],
 which has four sheets:
 
 1.  Standard precision analysis of the raw data
@@ -31,18 +28,19 @@ which has four sheets:
     attributable to the dispersion in muzzle velocity
 3.  Precision analysis of the shot data adjusted for muzzle velocity
     variance
-4.  <a href="#Combined_Adjusted_Data" class="wikilink"
-    title="Chart of the adjusted shot data">Chart of the adjusted shot
-    data</a>
+4.  [[#Combined-Adjusted-Data|Chart of the adjusted shot
+    data]]
 
 # Raw Targets
 
-<img src="media/40grCCI_HV_100Yards_String1.jpg"
-title="40grCCI_HV_100Yards_String1.jpg" width="499"
-alt="40grCCI_HV_100Yards_String1.jpg" />
-<img src="media/40grCCI_HV_100Yards_String2.jpg"
-title="40grCCI_HV_100Yards_String2.jpg" width="525"
-alt="40grCCI_HV_100Yards_String2.jpg" />
+<figure>
+<img src="media/40grCCI_HV_100Yards_String1.jpg" width="499" alt="40grCCI_HV_100Yards_String1.jpg" />
+<figcaption>40grCCI_HV_100Yards_String1.jpg</figcaption>
+</figure>
+<figure>
+<img src="media/40grCCI_HV_100Yards_String2.jpg" width="525" alt="40grCCI_HV_100Yards_String2.jpg" />
+<figcaption>40grCCI_HV_100Yards_String2.jpg</figcaption>
+</figure>
 
 # Combined Adjusted Data
 
@@ -52,17 +50,14 @@ shots, although two more (for a total of 55%) are technically inside its
 radius:
 
 <figure>
-<img src="media/22LR_CCI_40gr_HV_40shot.png"
-title="22LR_CCI_40gr_HV_40shot.png" />
+<img src="media/22LR_CCI_40gr_HV_40shot.png" alt="22LR_CCI_40gr_HV_40shot.png" />
 <figcaption>22LR_CCI_40gr_HV_40shot.png</figcaption>
 </figure>
 
 <HR/>
 
 For a case in which velocity adjustment is applied by rank see
-<a href="300BLK_Subsonic_20-shot_100-yard_Example" class="wikilink"
-title="300BLK Subsonic 20-shot 100-yard Example">300BLK Subsonic 20-shot
-100-yard Example</a>.
+[[300BLK-Subsonic-20-shot-100-yard-Example|300BLK Subsonic 20-shot
+100-yard Example]].
 
-<a href="Category:_Examples" class="wikilink"
-title="Category: Examples">Category: Examples</a>
+[[Category:-Examples|Category: Examples]]

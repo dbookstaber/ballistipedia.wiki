@@ -1,5 +1,3 @@
-# Fliers vs. Outliers
-
 **Title page "Fliers" to replace existing page of that name**
 
 # Fliers - Defects or Outliers?
@@ -50,17 +48,19 @@ In essence a defective shot is a shot which has a different distribution
 than "regular" shots. For the purposes of this discussion let's define
 the distribution of shots by their Center Of Impact (COI) and their Mean
 Radius (MR). So for regular shots assume:  
-    $`COI_{reg}, MR_{reg}`$
+    $COI_{reg}, MR_{reg}$
 
 but let's assume that we have 6 different possible defects each with its
 own different distribution:  
-    $`COI_{defect(1)}, MR_{defect(1)}`$  
-    $`COI_{defect(2)}, MR_{defect(2)}`$  
+    $COI_{defect(1)}, MR_{defect(1)}$  
+    $COI_{defect(2)}, MR_{defect(2)}$  
     ...  
-    $`COI_{defect(6)}, MR_{defect(6)}`$  
+    $COI_{defect(6)}, MR_{defect(6)}$  
 When we were considering the overall system error we added the various
 error sources as:  
-    $`\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2`$  
+    $$
+\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 
+$$  
 because the weapon contributes some error, then the ammunition
 contributes some more error, and the shooter even more. However defects
 are handled differently.
@@ -90,9 +90,8 @@ requires a more sophisticated distribution model, and more assumptions.
 You might think that we might be able to get the fliers to go to one
 group and the regular shots to another. It might work for different
 ammunition types, but there is no guarantee. It could be that
-$`COI_{reg} = COI_{flier}`$ but that
-$`MeanRadius_{flier} \gg MeanRadius_{reg}`$ in which case the fliers
-would be sprayed all around the COI.
+$COI_{reg} = COI_{flier}$ but that $MeanRadius_{flier} \gg MeanRadius_{reg}$ in which case the
+fliers would be sprayed all around the COI.
 
 Obviously another problem with trying to "pattern" the two types is
 sampling. With 1/6 fliers (an appalling bad defect probability!) to get
@@ -179,8 +178,7 @@ dispersion model that allows us to exclude samples that may be due to a
 defective round, wind gust, etc. But practically we are already pushing
 the bounds on the sample size needed just to determine covariance for a
 general bivariate normal model, so adding a fourth parameter to the
-<a href="Precision_Models#Models_of_Dispersion" class="wikilink"
-title="models of dispersion">models of dispersion</a> may be a bridge
+[[Precision-Models#Models-of-Dispersion|models of dispersion]] may be a bridge
 too far.
 
 # Counting Fliers

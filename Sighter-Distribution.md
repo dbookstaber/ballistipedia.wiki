@@ -1,5 +1,3 @@
-# Sighter Distribution
-
 ... back to
 <a href="Closed_Form_Precision#How_many_sighter_shots_do_you_need?"
 class="wikilink"
@@ -16,8 +14,7 @@ distance from the true POI center.
 
 To analyze the characteristics of sighting error we continue to use the
 symmetric bivariate normal model of shot impacts that allowed us to
-perform <a href="Closed_Form_Precision" class="wikilink"
-title="Closed Form Precision">Closed Form Precision</a> analysis. Using
+perform [[Closed-Form-Precision|Closed Form Precision]] analysis. Using
 Cartesian coordinates we have
 
 \$\$X, Y \sim N(0, \sigma)\$\$
@@ -48,7 +45,7 @@ By the properties of a chi-square random variable, we have \$\$W_n=\frac
 \text{Exp}(2\sigma^2/n)\$\$ i.e. \$\$f\_{W_n}(w_n) = \frac
 {n}{2\sigma^2}\cdot \exp\Big \\-\frac {n}{2\sigma^2} w_n\Big\\\$\$
 
-Define $`R_n = \sqrt {W_n}`$. By the change-of-variable formula we have
+Define $R_n = \sqrt {W_n}$. By the change-of-variable formula we have
 
 \$\$W_n = R_n^2 \Rightarrow \frac {dW_n}{dR_n} = 2R_n\$\$ and so
 
@@ -56,5 +53,5 @@ Define $`R_n = \sqrt {W_n}`$. By the change-of-variable formula we have
 {n}{2\sigma^2} r_n^2\Big\\ = \frac {r_n}{\alpha^2} \exp\Big \\-\frac
 {r_n^2}{2\alpha^2} \Big\\,\\\\\alpha \equiv \sigma/\sqrt n\$\$
 
-So $`R_n`$ follows a Rayleigh distribution with parameter
-$`\alpha = \sigma / \sqrt{n}`$.
+So $R_n$ follows a Rayleigh distribution with parameter
+$\alpha = \sigma / \sqrt{n}$.

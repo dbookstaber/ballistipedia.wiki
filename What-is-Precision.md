@@ -1,9 +1,9 @@
-# What is Precision?
-
 # Precision vs Accuracy
 
-<img src="media/Precision_v_Accuracy.png" title="Precision_v_Accuracy.png"
-width="300" alt="Precision_v_Accuracy.png" /> Before going any further
+<figure>
+<img src="media/Precision_v_Accuracy.png" width="300" alt="Precision_v_Accuracy.png" />
+<figcaption>Precision_v_Accuracy.png</figcaption>
+</figure> Before going any further
 we need to distinguish precision from accuracy, and show why we care so
 much about the former, but won't be dealing with the latter at all. Note
 that here we use the specific statistical meaning of these terms, even
@@ -25,7 +25,7 @@ in contrast to accuracy, precision can't be "adjusted" into a shooting
 system by dialing some knob on the weapon.
 
 <figure>
-<img src="media/PrecisionVsAccuracy2.png" title="PrecisionVsAccuracy2.png" />
+<img src="media/PrecisionVsAccuracy2.png" alt="PrecisionVsAccuracy2.png" />
 <figcaption>PrecisionVsAccuracy2.png</figcaption>
 </figure>
 
@@ -38,7 +38,9 @@ consider three major subsystems, the weapon, the ammunition, and the
 shooter. However when analyzing a target the only directly observable
 precision is the precision of the whole system. Thus the observable
 error is something like:  
-    $`\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Sighting}^2`$
+    $$
+\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Sighting}^2
+$$
 
 On one extreme are devices like [rail
 guns](http://www.google.com/url?q=http%3A%2F%2Fwww.box.net%2Fshared%2Fstatic%2Fvs86o5rcf9.jpg&sa=D&sntz=1&usg=AFQjCNHgAZE23FQbP9UpZsu5eFClvL4cGQ),
@@ -80,10 +82,12 @@ sources will be discussed in the following subsections.
 In the real world the overall system variance includes measurement
 errors. Conceptually at least each hole position would have some error
 associated with it. So the overall system variance should really be:  
-    $`\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Measurement}^2`$
+    $$
+\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Measurement}^2
+$$
 
 Unless noted in some special considerations, it is assumed that
-$`\sigma_{Measurement}^2`$ is insignificant. For example when measuring
+$\sigma_{Measurement}^2$ is insignificant. For example when measuring
 extreme spread it would be very unusual for the measurement error to be
 significant. Thus measuring a 5-shot group which has a 1.507 inch
 extreme spread measurement to a thousandth of an inch has vastly more
@@ -215,14 +219,14 @@ coefficient. In essence such a ballistic coefficient allows for the time
 to the target to be calculated. From this time the projectile drop can
 be calculated.
 
-     $`h_{Drop} = \frac{1}{2}gt^2`$
+     $h_{Drop} = \frac{1}{2}gt^2$
 
   
 using gravity constant as 32.2 ft/sec^2, 12 inches in a foot, and
-$`t_{flight}`$ as the flight time in seconds, then the drop in inches
-is:  
+$t_{flight}$ as the flight time in seconds, then the drop in
+inches is:  
 
-     $`h_{Drop} = 193.2 t_{flight}^2`$
+     $h_{Drop} = 193.2 t_{flight}^2$
 
 There is also the concept of *point blank range* which means that the
 difference vertical drop between two distances is insignificant with
@@ -249,10 +253,11 @@ The sighting error is referring to an inherent error in the sighting
 process due to sampling rather than errors due to a shooter's ability to
 aim. Sights are adjusted based on a center of impact measurement which
 by definition must be imperfect. The imperfection in this case is due to
-sampling since only $`n`$ sighter shots are used instead of an infinite
-number. Thus even we we could measure the COI on the target perfectly
-and if we could adjust our sights perfectly based on that measurement,
-we'd still never be able to adjust the sights perfectly.
+sampling since only $n$ sighter shots are used instead
+of an infinite number. Thus even we we could measure the COI on the
+target perfectly and if we could adjust our sights perfectly based on
+that measurement, we'd still never be able to adjust the sights
+perfectly.
 
 Here perfection doesn't mean that ever shot would land on the center of
 the target. Rather perfection in this case can be illustrated in a
@@ -267,10 +272,14 @@ Since perfection is unobtainable, the goal is to simply to make the
 sighting error insignificant. To effectively make the sighting error
 insignificant we should strive for at least:
 
-    $`\sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 > 3 \sigma_{Sighting}^2`$
+    $$
+\sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 > 3 \sigma_{Sighting}^2
+$$
 
-<img src="media/ShotStatWiki.png" title="ShotStatWiki.png" width="67"
-alt="ShotStatWiki.png" /> Note also that precision shooters will often
+<figure>
+<img src="media/ShotStatWiki.png" width="67" alt="ShotStatWiki.png" />
+<figcaption>ShotStatWiki.png</figcaption>
+</figure> Note also that precision shooters will often
 intentionally align their sights so that groups do *not* center on their
 aiming point so that their aiming point isn't degraded or "shot out" for
 subsequent shots. For example, a common load development target is the
@@ -334,5 +343,4 @@ groups not to exceed 4.00” mean radius maximum average at 200 yards.
 
 <hr/>
 
-Next: <a href="Describing_Precision" class="wikilink"
-title="Describing Precision">Describing Precision</a>
+Next: [[Describing-Precision|Describing Precision]]
