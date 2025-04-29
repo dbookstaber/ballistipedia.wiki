@@ -1,9 +1,9 @@
 # Precision vs Accuracy
 
-<figure>
+<center><figure>
 <img src="media/Precision_v_Accuracy.png" alt="Precision_v_Accuracy.png" />
 <figcaption>Precision vs Accuracy</figcaption>
-</figure>
+</figure></center>
 
 Before going any further we need to distinguish precision from accuracy, and show why we care so
 much about the former, but won't be dealing with the latter at all. Note
