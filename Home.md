@@ -52,7 +52,7 @@ calculated formulaically. If the values don't have a distribution with a
 closed form expression then they can be estimated via Monte Carlo
 approaches.
 
-[[Examples|:Category:Examples]] of the application of these
+[[Examples]] of the application of these
 [[methods|Precision-Models]]
 and [[tools|Measuring-Tools]]
 include:
