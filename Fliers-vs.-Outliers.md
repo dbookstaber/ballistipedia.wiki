@@ -46,19 +46,22 @@ In essence a defective shot is a shot which has a different distribution
 than "regular" shots. For the purposes of this discussion let's define
 the distribution of shots by their Center Of Impact (COI) and their Mean
 Radius (MR). So for regular shots assume:  
-    $COI_{reg}, MR_{reg}$
+
+$$COI_{reg}, MR_{reg}$$
 
 but let's assume that we have 6 different possible defects each with its
-own different distribution:  
-    $COI_{defect(1)}, MR_{defect(1)}$  
-    $COI_{defect(2)}, MR_{defect(2)}$  
-    ...  
-    $COI_{defect(6)}, MR_{defect(6)}$  
+own different distribution:
+
+$$COI_{defect(1)}, MR_{defect(1)}$$
+$$COI_{defect(2)}, MR_{defect(2)}$$
+$$...$$
+$$COI_{defect(6)}, MR_{defect(6)}$$
+
 When we were considering the overall system error we added the various
 error sources as:  
-    $$
-\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 
-$$  
+
+$$\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2$$  
+
 because the weapon contributes some error, then the ammunition
 contributes some more error, and the shooter even more. However defects
 are handled differently.
