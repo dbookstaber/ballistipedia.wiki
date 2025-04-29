@@ -1,4 +1,6 @@
-This site explains and demonstrates statistics for analyzing the
+This wiki [attempts to mirror](https://github.com/dbookstaber/mediawiki-to-github) http://ballistipedia.com/ but (as of 2025) falls short because GitHub wikis ... don't support many formatting features.
+
+This wiki explains and demonstrates statistics for analyzing the
 precision of projectile weapon systems.[^1]
 
 High level topics, which are good places to start exploring the site,
