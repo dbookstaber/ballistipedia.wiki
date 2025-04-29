@@ -3,10 +3,10 @@
 # Circular Error Probable (CEP)
 
 The Circular Error Probable $CEP(p)$ for
-$p \in [0,1)$ is the estimated radius of the smallest circle that is expected to cover proportion $p$ of the shot group. Some authors restrict the name "CEP" to the case of $p = 0.5$, and refer to, e.g., $R95$ for $p = 0.95$. We make no such distinction here. How $CEP(p)$ should be estimated depends on what assumptions are made regarding the distribution of radial errors, i.e., the distribution of miss distances of shots to the point of aim (POA). In turn, the distribution of radial error depends on the bivariate distribution of ***x***- and ***y***-coordinates of the shots. If the ***x***- and ***y***-coordinates of the shots follow a bivariate normal distribution, the radial error around the POA can follow one of several distributions, depending on the circumstances (Beckmann [[1962|CEP-literature#Beckmann1962]];
+$p \in [0,1)$ is the estimated radius of the smallest circle that is expected to cover proportion $p$ of the shot group. Some authors restrict the name "CEP" to the case of $p = 0.5$, and refer to, e.g., $R_{95}$ for $p = 0.95$. We make no such distinction here. How $CEP(p)$ should be estimated depends on what assumptions are made regarding the distribution of radial errors, i.e., the distribution of miss distances of shots to the point of aim (POA). In turn, the distribution of radial error depends on the bivariate distribution of ***x***- and ***y***-coordinates of the shots. If the ***x***- and ***y***-coordinates of the shots follow a bivariate normal distribution, the radial error around the POA can follow one of several distributions, depending on the circumstances (Beckmann [[1962|CEP-literature#Beckmann1962]];
 [[1964|CEP-literature#Beckmann1964]]):
 
-> ![Distribution of radial error (red arrow) in different kinds of bivariate normal distribution. POA = point of aim, POI = mean point of impact](media/radialErrorDistributions.jpg)
+> ![Distribution of radial error (red arrow) in different kinds of bivariate normal distribution. POA = point of aim, POI = mean point of impact](media/RadialErrorDistributions.jpg)
 > 
 > Distribution of radial error (red arrow) in different kinds
 > of bivariate normal distribution. POA = point of aim, POI = mean point
