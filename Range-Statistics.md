@@ -14,7 +14,7 @@ lack convenient functional forms. However both the mean and standard
 deviation of their expected value, as well as quantiles, scale directly
 with *σ*, so it is sufficient to calculate those statistics once for *σ*
 = 1 and multiply the resulting values by the desired *σ*.
-[[Media:Sigma1RangeStatistics.xls|Media:Sigma1RangeStatistics.xls]]
+[Sigma1RangeStatistics.xls](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1RangeStatistics.xls)
 contains quantiles and moments for *n* up to 100.
 
 The [shotGroups app](https://github.com/dwoll/shotGroups) provides an
@@ -27,7 +27,7 @@ statistics (see below).
 
 *What extreme spread should I expect for 5-shot groups from my rifle?*
 The extreme spread median
-[[from the table|Media:Sigma1RangeStatistics.xls]] for 5 shots is 3.0 *σ*. I've
+[from the table](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1RangeStatistics.xls) for 5 shots is 3.0 *σ*. I've
 determined my rifle has precision *σ* = ½MOA. If I take five shots at
 100 yards we would expect half my groups to be less than 3.0/2 = 1.5MOA
 $\approx$ 1.6".
@@ -45,7 +45,7 @@ exhibit the following distributions:
 Over many tests I have found my rifle produces 5-shot groups with an
 average extreme spread of 1MOA. *What extreme spread should I expect if
 I instead start shooting 10-shot groups?*
-[[The table|Media:Sigma1ShotStatistics.ods]] shows that the ratio of expected extreme
+[The table](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1ShotStatistics.ods) shows that the ratio of expected extreme
 spreads on 10-shot groups is 1.24 times the value on 5-shot groups. So
 my a priori expectation would be for 10-shot groups to average 1.24MOA.
 
@@ -64,33 +64,32 @@ spread. We need to specify three values:
     fraction of the estimated value.
 3.  Confidence Level ***K*** – the coverage probability of the
     confidence interval. Roughly, it reflects the confidence that the
-    true value is within ***E**'' of the estimated value (on either
+    true value is within ***E*** of the estimated value (on either
     side). The width of the CI indicates the amount of uncertainty
     behind the point estimate - a narrower CI means less uncertainty
     about the true value. The precise technical meaning is harder to
     grasp: The CI is calculated using a method that, in the long run,
-    guarantees it will include the true parameter value***K**'' percent
+    guarantees it will include the true parameter value ***K*** percent
     of the time if all model assumptions are valid.
 
 The number of groups ***g*** we need to shoot and measure in order to
-estimate the extreme spread **±*E**'' with confidence***K**'' is given
+estimate the extreme spread ***±E*** with confidence ***K*** is given
 by
-
-  
-  $g = (\frac{Z V}{E})^2$
+ 
+$$g = (\frac{Z V}{E})^2$$
 
 where:
 
-- ***V**'' is the Coefficient of Variation, which is equal to the
+- ***V*** is the Coefficient of Variation, which is equal to the
   standard deviation divided by the mean for the given group
-  size***n**'' in
-  [[Media:Sigma1RangeStatistics.xls|Media:Sigma1RangeStatistics.xls]]
-- ***Z*** is the Critical Value associated with ***K**'', which is the
-  inverse of the standard normal. The spreadsheet function for***Z**''
-  is `=NORMSINV(`*`K`*` + (1-`*`K`*`)/2)`
+  size ***n*** in
+  [Sigma1RangeStatistics.xls](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1RangeStatistics.xls)
+- ***Z*** is the Critical Value associated with ***K***, which is the
+  inverse of the standard normal. The spreadsheet function for ***Z***
+  is `=NORMSINV(K + (1 - K)/2)`
 
 The required data and formulas for this calculation can be found in
-[[Media:RangeStatisticEstimation.xls|Media:RangeStatisticEstimation.xls]].
+[RangeStatisticEstimation.xls](https://github.com/dbookstaber/ballistipedia/wiki/media/RangeStatisticEstimation.xls).
 
 ## Efficient Estimators
 
@@ -103,9 +102,8 @@ of shots then we should pick our group size carefully.
 [[Kolbe|Prior-Art#Kolbe.2C-2010.2C-Group-Statistics]] et. al. noted that for any desired error and
 confidence level it looked like 7-shot groups produced a significant
 estimate using the lowest number of total shots fired.
-[[Using our more extensive simulations of the coefficient of variation we can see now|Media:RangeStatisticEstimation.xls]] that **6-shot groups are actually the most efficient**, and
-that **5-shot groups are practically as efficient** (and for many
-scenarios identical).
+[Using our more extensive simulations of the coefficient of variation we can see now](https://github.com/dbookstaber/ballistipedia/wiki/media/RangeStatisticEstimation.xls) that **6-shot groups are actually the most efficient**, and
+that **5-shot groups are practically as efficient** (and for many scenarios identical).
 
 4- and 8-shot groups are almost as efficient, but if you're shooting
 3-shot groups or groups larger than 9 shots then you are wasting
@@ -117,9 +115,9 @@ In practice we are usually limited to shooting small numbers of groups,
 which will have significant positive skewness. In order to more
 accurately characterize the distribution of small samples we fall back
 on direct simulation to produce quantile functions.
-[[Media:ES-Quantiles.c|Media:ES-Quantiles.c]] runs 2 million
+[ES-Quantiles.c](https://github.com/dbookstaber/ballistipedia/wiki/media/ES-Quantiles.c) runs 2 million
 iterations per scenario, with a number of small scenarios shown in
-[[Media:Extreme Spread Quantiles.xlsx|Media:Extreme-Spread-Quantiles.xlsx]].
+[Extreme Spread Quantiles.xlsx](https://github.com/dbookstaber/ballistipedia/wiki/media/Extreme-Spread-Quantiles.xlsx).
 
 We can see that the skewness disappears quite rapidly as we average
 samples: The following table shows the 90% quantiles on averages of
@@ -152,9 +150,9 @@ How efficient is this test protocol? From
 [[Closed Form Precision|Closed-Form-Precision]] we know that the
 best precision estimator for a symmetric bivariate process is the
 Rayleigh estimator, so using
-[[Media:RayleighEstimatorQuantile.c|Media:RayleighEstimatorQuantile.c]]
+[RayleighEstimatorQuantile.c](https://github.com/dbookstaber/ballistipedia/wiki/media/RayleighEstimatorQuantile.c)
 we simulated quantile curves for that as well:
-[[Media:RayleighEstimatorQuantiles.xls|Media:RayleighEstimatorQuantiles.xls]]
+[RayleighEstimatorQuantiles.xls](https://github.com/dbookstaber/ballistipedia/wiki/media/RayleighEstimatorQuantiles.xls)
 provides quantiles for groups ranging from 2 to 50 shots. From these
 data we can see that the 5% and 95% quantiles of the Rayleigh estimator
 reach the confidence range (0.81, 1.21) – the range the NRA protocol
