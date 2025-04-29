@@ -1,7 +1,7 @@
 # Precision vs Accuracy
 
 <figure>
-<img src="media/Precision_v_Accuracy.png" width="300" alt="Precision_v_Accuracy.png" />
+<img src="media/Precision_v_Accuracy.png" alt="Precision_v_Accuracy.png" />
 <figcaption>Precision vs Accuracy</figcaption>
 </figure>
 
