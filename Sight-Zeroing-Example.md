@@ -1,8 +1,4 @@
-... back to
-<a href="Closed_Form_Precision#How_many_sighter_shots_do_you_need?"
-class="wikilink"
-title="Closed Form Precision#How many sighter shots do you need?">Closed
-Form Precision#How many sighter shots do you need?</a>
+... back to [[How many sighter shots do you need?|Closed-Form-Precision#How-many-sight-shots-do-you-need]]
 
 This example shows how confidence in the center of impact increases with
 the number of shots used to compute it. We're showing the 90% Confidence
