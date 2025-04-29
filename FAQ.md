@@ -1,8 +1,7 @@
 ## What are the key points people should know about shooting precision?
 
 1.  [[Extreme spread|Describing-Precision#Extreme-Spread]] is *not* a good measure.
-2.  <a href="Describing_Precision#Circular_Error_Probable_.28CEP.29"
-    class="wikilink" title="CEP">CEP</a> *is* a good measure. (CEP and
+2.  [[CEP|Describing-Precision#Circular-Error-Probable]] *is* a good measure. (CEP and
     MR are close to the same thing since CEP is the radius of a circle
     expected to cover 50% of shots and MR is expected to cover 54%.)
     Once you “get” CEP and the idea of the radius of a covering circle
