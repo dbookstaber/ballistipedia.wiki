@@ -27,8 +27,7 @@ as two methods of adjustment. It contains 5 sheets:
     for muzzle velocity variance
 4.  **Rank Adjusted** Shot Data, correcting each shot by correlating
     each muzzle velocity measurement with the vertical point of impact
-5.  [[#Target-Data|Chart of both
-    the raw and rank-adjusted shot data]]
+5.  [[Chart of both the raw and rank-adjusted shot data|#Target-Data]]
 
 The **Statistical Adjustment** based on variances is a *lower bound* on
 the inherent precision of this system after controlling for the spread
@@ -43,8 +42,7 @@ Nevertheless, the Rank Adjustment is probably close to the true value
 because it reduces the vertical variance to the same magnitude as the
 horizontal variance, and also because the resulting sigma is in line
 with
-[[Predicting-Precision#Typical-values-of-.CF.83|typical values
-of light factory rifle precision]].
+[[typical values of light factory rifle precision|Predicting-Precision#Typical-values-of-.CF.83]].
 
 # Target Data
 
@@ -53,4 +51,4 @@ of light factory rifle precision]].
 <figcaption>300BLK_Subsonic_Target_w_MV_Adjustment.png</figcaption>
 </figure>
 
-[[Category:-Examples|Category: Examples]]
+[[Category: Examples|Category:-Examples]]

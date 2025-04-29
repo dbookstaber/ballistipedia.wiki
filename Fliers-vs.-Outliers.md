@@ -178,7 +178,7 @@ dispersion model that allows us to exclude samples that may be due to a
 defective round, wind gust, etc. But practically we are already pushing
 the bounds on the sample size needed just to determine covariance for a
 general bivariate normal model, so adding a fourth parameter to the
-[[Precision-Models#Models-of-Dispersion|models of dispersion]] may be a bridge
+[[models of dispersion|Precision-Models#Models-of-Dispersion]] may be a bridge
 too far.
 
 # Counting Fliers
@@ -318,7 +318,4 @@ of outliers.*
 <hr/>
 
 <small>Note on spelling: *Flier* vs *flyer* has not been well
-established. We use the former spelling here because [*flyer* seems to
-be more commonly used to refer to leaflets and architectural features,
-as opposed to "things that
-fly"](http://www.dailywritingtips.com/flier-vs-flyer/).</small>
+established. We use the former spelling here because [*flyer* seems to be more commonly used to refer to leaflets and architectural features, as opposed to "things that fly"](http://www.dailywritingtips.com/flier-vs-flyer/).</small>

@@ -1,4 +1,4 @@
-<B>Previous:</B> [[Precision-Models|Precision Models]]
+<B>Previous:</B> [[Precision Models|Precision-Models]]
 
 # Symmetric Bivariate Normal Shots Imply Rayleigh Distributed Distances
 
@@ -17,10 +17,10 @@ NB: It is common to describe normal distributions using variance, or
 $\sigma^2$, because variances have some convenient linear
 characteristics that are lost when we take the square root. For similar
 reasons many prefer to describe the Rayleigh distribution using a
-parameter $\gamma = \sigma^2$. To clarify our parameterization **the *σ*
-we will be describing is the standard deviation of the bivariate normal
-distribution, and the parameter that produces the following pdf for the
-Rayleigh distribution**:
+parameter $\gamma = \sigma^2$. To clarify our parameterization **the
+*σ* we will be describing is the standard deviation of the bivariate
+normal distribution, and the parameter that produces the following pdf
+for the Rayleigh distribution**:
 
   
   $\frac{x}{\sigma^2}e^{-x^2/2\sigma^2}$
@@ -99,13 +99,11 @@ reflecting *n* shots and that we are able to determine the center
 coordinates *x* and *y* for each shot.
 
 (One easy way to compile these data is to process an image of the target
-through a program like [OnTarget Precision
-Calculator](http://ontargetshooting.com/features.html).)
+through a program like [OnTarget Precision Calculator](http://ontargetshooting.com/features.html).)
 
 ## Variance Estimates
 
-For a single axis the [unbiased estimate of
-variance](http://en.wikipedia.org/wiki/Bessel's_correction#Formula) for
+For a single axis the [unbiased estimate of variance](http://en.wikipedia.org/wiki/Bessel's_correction#Formula) for
 a normal distribution is $s_x^2 = \frac{\sum (x_i - \bar{x})^2}{n-1} $, from which the unbiased
 estimate of standard deviation is $\widehat{\sigma_x} = c_G(n) \sqrt{(s_x^2)}$.
 
@@ -124,13 +122,12 @@ never get to observe the true center, so we begin by calculating the
 sample center $(\bar{x}, \bar{y})$. Then for each shot we can compute
 the sample radius $$r_i = \sqrt{(x_i - \bar{x})^2 + (y_i - \bar{y})^2}$$.
 
-The [unbiased Rayleigh
-estimator](http://en.wikipedia.org/wiki/Rayleigh_distribution#Parameter_estimation)
+The [unbiased Rayleigh estimator](http://en.wikipedia.org/wiki/Rayleigh_distribution#Parameter_estimation)
 is $$\widehat{\sigma_R^2} = c_B(n) \frac{\sum r_i^2}{2n} = \frac{c_B(n)}{2} \overline{r^2}$$, which is literally a restatement of the
 combined variance estimate $s^2$. Hence the unbiased
 parameter estimate is once again $$\hat{\sigma} = c_G(2n-1) \sqrt{\widehat{\sigma_R^2}}$$.
 
-[[Rayleigh-sigma-estimate|Rayleigh sigma estimate]] provides a
+[[Rayleigh sigma estimate|Rayleigh-sigma-estimate]] provides a
 derivation of this formula.
 
 ### Multiple Groups
@@ -141,7 +138,7 @@ estimate. So if we are aggregating results from *g* sample groups then:
   
   $$\hat{\sigma} = c_G(2n+1-2g) \sqrt{\frac{\sum r_i^2}{2n-2g}}$$
 
-[[Rayleigh-sigma-estimate#Known-true-center|When the true center is known]]
+[[When the true center is known|Rayleigh-sigma-estimate#Known-true-center]]
 then this formula is correct with *g* = 0.
 
 ## Confidence Intervals
@@ -174,7 +171,7 @@ correction factors are needed to compute the confidence interval on the
 Rayleigh parameter itself:
 
   
-  $$\widehat{\sigma} \in \left[ \sqrt{\frac{\sum r^2}{\chi_L^2}},  \ \sqrt{\frac{\sum r^2}{\chi_U^2}} \right]$$
+  $$\widehat{\sigma} \in \left[ \sqrt{\frac{\sum r^2}{\chi_L^2}}, \ \sqrt{\frac{\sum r^2}{\chi_U^2}} \right]$$
 
 Note that for large *n* the median of this $\chi^2$
 distribution is very close to the MLE: $$\widehat{\sigma} \approx \sqrt{\frac{\sum r^2}{\chi_{50\%}^2}}$$
@@ -184,7 +181,9 @@ distribution is very close to the MLE: $$\widehat{\sigma} \approx \sqrt{\frac{\s
 <figure>
 <img src="media/ConfidenceIntervals.png" width="450" alt="ConfidenceIntervals.png" />
 <figcaption>ConfidenceIntervals.png</figcaption>
-</figure> Confidence intervals are a
+</figure>
+
+ Confidence intervals are a
 function of both the sample size and the sample sigma. The adjacent
 chart shows the 95% confidence intervals in terms of the estimated σ so
 we can see how the interval tightens as sample size increases.
@@ -214,9 +213,7 @@ i.e.:
     100 yards)
 3.  The group was not cherry-picked from a larger sample — e.g., the
     best of an unknown number of test 3-shot groups
-4.  The group was not clipped from a larger group (in the style of [the
-    "Texas
-    Sharpshooter"](http://www.ar15.com/forums/t_3_118/500913_.html))
+4.  The group was not clipped from a larger group (in the style of [the "Texas Sharpshooter"](http://www.ar15.com/forums/t_3_118/500913_.html))
 
 — if all of these conditions are satisfied, then we have a statistically
 valid sample. In this case our group is an equilateral triangle with ½"
@@ -257,7 +254,7 @@ Therefore, we expect 39% of shots to fall within a circle of radius *σ*,
 
 Using the characteristics of the Rayleigh distribution we can
 immediately compute the three most useful
-[[Describing-Precision#Measures|precision measures]]:
+[[precision measures|Describing-Precision#Measures]]:
 
 ## Mean Radius (MR)
 
@@ -280,7 +277,7 @@ limit the true value of one is a constant multiple of the other.)
 For the Rayleigh distribution, the 50%-Circular Error Probable is
 $$CEP(0.5) = \sigma \sqrt{\ln(4)} \ \approx 1.18 \ \sigma$$. 50% of shots should fall within a circle with
 this radius around the point-of-aim. See
-[[Circular-Error-Probable|Circular Error Probable]] for a more
+[[Circular Error Probable|Circular-Error-Probable]] for a more
 detailed discussion.
 
 (In theory CEP is the median radius, but especially for small *n* **the
@@ -314,7 +311,7 @@ to cover proportion *F* of shots as $CEP(F) = \sigma \sqrt{-2 \ln(1-F)}$. E.g.,
 A lower bound on *σ* is probably that displayed by rail guns in 100-yard
 competition. On average they can place 10 rounds into a quarter-inch
 group, which
-[[Predicting-Precision#Spread-Measures|as we will see shortly]] suggests *σ* =
+[[as we will see shortly|Predicting-Precision#Spread-Measures]] suggests *σ* =
 0.070MOA, or under 0.025mil.
 
 The U.S. Precision Sniper Rifle specification requires a statistically
@@ -338,11 +335,11 @@ precision standard for light rifles.
 <figcaption>99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim.</figcaption>
 </figure>
 How many shots do you need to zero your scope? As detailed in
-[[Sighter-Distribution|Sighter Distribution]] we know that the
+[[Sighter Distribution|Sighter-Distribution]] we know that the
 distance from the true center of a "sighting group" of *n* shots has a
 Rayleigh distribution with parameter $\sigma / \sqrt{n}$.
 
-[[Sight-Zeroing-Example|Sight Zeroing Example]] shows the effect
+[[Sight Zeroing Example|Sight-Zeroing-Example]] shows the effect
 of increasing the number of shots used to check sight alignment.
 
 Following is a table showing the mean distance of a sighting group from
@@ -405,8 +402,7 @@ on 96% Target</p></th>
 
 The [Rice distribution](http://en.wikipedia.org/wiki/Rice_distribution)
 gives the expected hit probabilities when incorporating a sighting error
-*ε σ*. The Rice CDF is hard to calculate so here we used [Wolfram
-Alpha](http://www.wolframalpha.com/) to compute CDF values as
+*ε σ*. The Rice CDF is hard to calculate so here we used [Wolfram Alpha](http://www.wolframalpha.com/) to compute CDF values as
 $F(x|ε, \sigma) = P(X \leq x)$ `= MarcumQ[1, ε, 0, x]`, which gives the
 probability of a hit within distance *x σ* given a sighting error of *ε
 σ*. (We can also use Python `scipy.stats.rice.cdf(x, ε, scale=σ)`.)
@@ -428,7 +424,7 @@ $F(t|0, \sigma) - F(t|ε, \sigma)$.
 
 <HR/>
 
-<B>Next:</B> [[:Category:Examples|Examples]]
+<B>Next:</B> [[Examples|:Category:Examples]]
 
 [^1]: <a href="Prior_Art#Hogema.2C_2005.2C_Shot_group_statistics"
     class="wikilink"

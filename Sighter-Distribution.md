@@ -14,7 +14,7 @@ distance from the true POI center.
 
 To analyze the characteristics of sighting error we continue to use the
 symmetric bivariate normal model of shot impacts that allowed us to
-perform [[Closed-Form-Precision|Closed Form Precision]] analysis. Using
+perform [[Closed Form Precision|Closed-Form-Precision]] analysis. Using
 Cartesian coordinates we have
 
 \$\$X, Y \sim N(0, \sigma)\$\$

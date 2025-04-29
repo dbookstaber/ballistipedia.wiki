@@ -4,26 +4,25 @@ precision of projectile weapon systems.[^1]
 High level topics, which are good places to start exploring the site,
 include:
 
-- [[What-is-Precision?|What is Precision?]]: An important
+- [[What is Precision?|What-is-Precision?]]: An important
   explanation of the difference between precision and accuracy as the
   terms are used in statistics
-- [[Why-BPC|Why BPC]]: How
+- [[Why BPC|Why-BPC]]: How
   people go wrong evaluating precision
-- [[Describing-Precision|Describing Precision]]: Units, terms,
+- [[Describing Precision|Describing-Precision]]: Units, terms,
   and relationships
-- [[Precision-Models|Precision Models]]: Statistical approaches
+- [[Precision Models|Precision-Models]]: Statistical approaches
   for efficient estimation and inference of precision
-- [[Prior-Art|Prior Art]]:
+- [[Prior Art|Prior-Art]]:
   Reviews of past efforts to address this question
 - [[FAQ|FAQ]]
-- [[Ballistic-Precision-Classification|Ballistic Precision
-  Classification]]: A proposed industry standard for determining and
+- [[Ballistic Precision Classification|Ballistic-Precision-Classification]]: A proposed industry standard for determining and
   describing precision
 
 # Synopsis
 
 When testing a gun, shooter, and/or ammunition the most popular measure
-is [[Range-Statistics#Extreme-Spread|Extreme Spread]] or "group size" of a sample of
+is [[Extreme Spread|Range-Statistics#Extreme-Spread]] or "group size" of a sample of
 target shots. However Extreme Spread must be used with care since it is
 frequently and easily abused.[^2] As with all measures, the single best
 measurement is meaningless in isolation. The proper statistical
@@ -32,8 +31,8 @@ estimator is an "average" (a.k.a., *expected value*) of the measurement.
 Another consideration is that some measures, such as Extreme Spread,
 change value when there are more shots in a group. Measures that have
 such a dependency will be referred to here as *variant measures*. There
-are *[[Describing-Precision#Invariant-Measures|invariant measures]]*, like
-[[Circular-Error-Probable|Circular Error Probable]] or Mean
+are *[[invariant measures|Describing-Precision#Invariant-Measures]]*, like
+[[Circular Error Probable|Circular-Error-Probable]] or Mean
 Radius, for which the expected values do not change with the number of
 shots in a group. Instead
 <a href="Precision_Models#How_large_a_sample_do_we_need.3F"
@@ -48,14 +47,14 @@ dispersion, then it is possible to use theoretical models to estimate
 measurements and their precision. The distributions are of two basic
 types: If the expected values and the expected precision factor for the
 measurements depend on distributions which have an
-[[Closed-Form-Precision|explicit solution]] then the values can be
+[[explicit solution|Closed-Form-Precision]] then the values can be
 calculated formulaically. If the values don't have a distribution with a
 closed form expression then they can be estimated via Monte Carlo
 approaches.
 
-[[:Category:Examples|Examples]] of the application of these
-[[Precision-Models|methods]]
-and [[Measuring-Tools|tools]]
+[[Examples|:Category:Examples]] of the application of these
+[[methods|Precision-Models]]
+and [[tools|Measuring-Tools]]
 include:
 
 - Determining how many sighter shots you should take.
@@ -82,9 +81,6 @@ include:
 [^2]: <small>Many
     [[references|references]]
     are worth reading for further background on how Extreme Spread is
-    broadly misunderstood. Recommended include [Understanding Rifle
-    Precision](https://www.thetruthaboutguns.com/understanding-rifle-precision/),
-    [Thinking
-    Statistically](https://www.autotrickler.com/blog/thinking-statistically),
-    and [Rifle Ammunition Load
-    Workup](http://www.bisonops.com/2019/08/17/rifle-ammunition-load-workup/).</small>
+    broadly misunderstood. Recommended include [Understanding Rifle Precision](https://www.thetruthaboutguns.com/understanding-rifle-precision/),
+    [Thinking Statistically](https://www.autotrickler.com/blog/thinking-statistically),
+    and [Rifle Ammunition Load Workup](http://www.bisonops.com/2019/08/17/rifle-ammunition-load-workup/).</small>

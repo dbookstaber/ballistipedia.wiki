@@ -1,4 +1,4 @@
-<B>Previous:</B> [[Precision-Models|Precision Models]]
+<B>Previous:</B> [[Precision Models|Precision-Models]]
 
 # Preserving Asymmetry
 
@@ -13,8 +13,7 @@ There are two significant sources of dispersion asymmetry in ballistics:
 Given (*x, y*) coordinate data of impacts on a target, we can preserve
 asymmetry in the precision models and their application by treating each
 axis separately.
-[[Closed-Form-Precision#Variance-Estimates|As described in Closed
-Form Precision]], for variance in one dimension:
+[[As described in Closed Form Precision|Closed-Form-Precision#Variance-Estimates]], for variance in one dimension:
 
   
   $$\hat{\sigma}_x^2 = s_x^2 = \frac{1}{n-1}\sum{(x_i - \bar{x})^2}$$

@@ -1,6 +1,6 @@
 ## What are the key points people should know about shooting precision?
 
-1.  [[Describing-Precision#Extreme-Spread|Extreme spread]] is *not* a good measure.
+1.  [[Extreme spread|Describing-Precision#Extreme-Spread]] is *not* a good measure.
 2.  <a href="Describing_Precision#Circular_Error_Probable_.28CEP.29"
     class="wikilink" title="CEP">CEP</a> *is* a good measure. (CEP and
     MR are close to the same thing since CEP is the radius of a circle
@@ -24,10 +24,8 @@
 <figcaption>Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ.</figcaption>
 </figure>
 *σ* ("sigma") is a single number that characterizes precision. In
-statistics *σ* represents [standard
-deviation](http://en.wikipedia.org/wiki/Standard_deviation), which is a
-measure of dispersion, and which is a parameter for the [normal
-distribution](http://en.wikipedia.org/wiki/Normal_distribution).
+statistics *σ* represents [standard deviation](http://en.wikipedia.org/wiki/Standard_deviation), which is a
+measure of dispersion, and which is a parameter for the [normal distribution](http://en.wikipedia.org/wiki/Normal_distribution).
 
 The <a
 href="Closed_Form_Precision#Symmetric_Bivariate_Normal_.3D_Rayleigh_Distribution"
@@ -35,13 +33,12 @@ class="wikilink" title="most convenient statistical model">most
 convenient statistical model</a> for shooting precision uses a bivariate
 normal distribution to characterize the point of impact of shots on a
 target. In this model the same *σ* that characterizes the dispersion
-along each axis is also the parameter for the [Rayleigh
-distribution](http://en.wikipedia.org/wiki/Rayleigh_distribution), which
+along each axis is also the parameter for the [Rayleigh distribution](http://en.wikipedia.org/wiki/Rayleigh_distribution), which
 describes how far we expect shots to fall from the center of impact on a
 target.
 
 Shooting precision is described using
-[[Describing-Precision#Units|angular units]], so
+[[angular units|Describing-Precision#Units]], so
 <a href="Closed_Form_Precision#Typical_values_of_.CF.83"
 class="wikilink" title="typical values of σ">typical values of
 <em>σ</em></a> are things like 0.1mil or 0.5MOA.
@@ -51,8 +48,7 @@ class="wikilink" title="typical values of σ">typical values of
 <figcaption>Rayleigh distribution of shots given σ</figcaption>
 </figure>
 With respect to shooting precision the meaning of *σ* has an analog to
-the "[68-95-99.7
-rule](http://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule)" for
+the "[68-95-99.7 rule](http://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule)" for
 standard deviation: The 39-86-99 rule. I.e., we expect 39% of shots to
 fall within 1*σ* of center, 86% within 2*σ*, and 99% within 3*σ*. Other
 common values are listed in the following table:
@@ -60,8 +56,8 @@ common values are listed in the following table:
 | Name | Multiple of *σ* | Shots Covered |
 |----|----|----|
 |  | 1 | 39% |
-| [[Circular-Error-Probable|CEP]] | 1.18 | 50% |
-| [[Describing-Precision#Mean-Radius-.28MR.29|MR]] | 1.25 | 54% |
+| [[CEP|Circular-Error-Probable]] | 1.18 | 50% |
+| [[MR|Describing-Precision#Mean-Radius-.28MR.29]] | 1.25 | 54% |
 |  | 2 | 86% |
 |  | 3 | 99% |
 
@@ -90,19 +86,18 @@ rounds through a rifle, we could pick any three at random as a 3-shot
 group. Therefore, a precision guarantee has to hold over a large number
 of shots and is more aptly expressed in terms of probabilities. E.g.,
 "99% of shots with our rifle will fall within a ½MOA radius." As we will
-see in [[Closed-Form-Precision|Closed Form Precision]] such a 99% claim
+see in [[Closed Form Precision|Closed-Form-Precision]] such a 99% claim
 is the same as saying 3*σ* = ½MOA, or that the rifle's precision *σ* =
 1/6MOA. Which is the same as saying
-[[Circular-Error-Probable|Circular Error Probable]] = 0.2MOA.
+[[Circular Error Probable|Circular-Error-Probable]] = 0.2MOA.
 
 There are two qualifications to the preceding:
 
 1.  We do know that the sample size of a 3-shot group is smaller than
     the sample size of larger groups, simply because
-    [[Precision-Models#Bessel-correction-factor|the
-    sample center is almost certainly some distance from the true center]].
+    [[the sample center is almost certainly some distance from the true center|Precision-Models#Bessel-correction-factor]].
     This effect is covered in the section on
-    [[Precision-Models#Correction-Factors|Correction Factors]]. For example, the
+    [[Correction Factors|Precision-Models#Correction-Factors]]. For example, the
     average 3-shot group has a mean radius $1/\sqrt{c_B(3)} \approx 80\%$ the size
     of the mean radius measured from twenty or more shots.
 2.  It is not exactly true that guns have no memory: The effects of
@@ -120,7 +115,7 @@ There are two qualifications to the preceding:
 <img src="media/Extreme_Spread_Relative_Efficiency.png" width="400" alt="Relative Efficiency of Extreme Spread estimation by group size." />
 <figcaption>Relative Efficiency of Extreme Spread estimation by group size.</figcaption>
 </figure>
-[[Range-Statistics#Efficient-Estimators|Five or six]].
+[[Five or six|Range-Statistics#Efficient-Estimators]].
 
 If you intend to use "group size" (e.g., Extreme Spread) to estimate
 precision then you'll spend 13% more bullets shooting 3-shot groups to
@@ -232,14 +227,13 @@ This question appears frequently in various forms. For example:
 3.  Does this accessory affect the precision of my gun?
 
 The mathematics for answering such questions is called
-[[Statistical-Inference|Statistical Inference]].
+[[Statistical Inference|Statistical-Inference]].
 
 ## What is an "unbiased estimate," and how is it different from just sampling the value?
 
 Many statistics, including Mean Radius and sigma, have a known bias:
 **the *sample* values always underestimate the *true* value**. The
-reasons for this are often [hidden in the
-math](http://en.wikipedia.org/wiki/Standard_deviation#Unbiased_sample_standard_deviation).
+reasons for this are often [hidden in the math](http://en.wikipedia.org/wiki/Standard_deviation#Unbiased_sample_standard_deviation).
 With very large (i.e., 3-digit) samples the bias almost disappears, but
 since most of the time we deal in small samples we have to apply
 corrections for these biases.
@@ -254,7 +248,7 @@ estimated value constant the confidence interval is a function *only* of
 sample size, so it is most useful for comparing the significance of
 estimates based on different sample sizes.)
 
-[[Describing-Precision#Invariant-Measures|Invariant statistics]] like MR, CEP, and
+[[Invariant statistics|Describing-Precision#Invariant-Measures]] like MR, CEP, and
 standard deviation do not depend on the sample size. I.e., there is a
 “true” value, and we try to discover it by taking sample shots. We start
 with a vague guess and as we add samples we become more confident that
@@ -267,14 +261,12 @@ in this case, “you shooting a sample of that size with that gun with
 that ammo in those conditions”). 10% of the time the calculated
 confidence interval will *not* contain the true value.
 
-[[Range-Statistics|Range Statistics]], including the
+[[Range Statistics|Range-Statistics]], including the
 ever-popular extreme spread, increase in expected value as sample size
 increases. Therefore their confidence intervals shrink with the number
 of sample groups, not sample shots.
 
 **How do you get confidence intervals?** You hope
-[[Closed-Form-Precision#Confidence-Intervals|somebody has
-derived the formulas to calculate them]]! And for those where no
+[[somebody has derived the formulas to calculate them|Closed-Form-Precision#Confidence-Intervals]]! And for those where no
 closed-form solution is likely to exist you
-[[Range-Statistics#Small-Samples|get
-somebody to generate lookup tables via numeric methods]].
+[[get somebody to generate lookup tables via numeric methods|Range-Statistics#Small-Samples]].

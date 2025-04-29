@@ -3,8 +3,7 @@
 Improve the accuracy of 300BLK subsonic ammunition.
 
 The standard subsonic 300BLK load exhibits significant variation in
-muzzle velocity, which results in [excessive vertical
-dispersion](http://www.300blktalk.com/forum/viewtopic.php?f=140&t=86927).
+muzzle velocity, which results in [excessive vertical dispersion](http://www.300blktalk.com/forum/viewtopic.php?f=140&t=86927).
 
 We will test various products and hypotheses to determine whether
 improving internal ballistics can statistically increase the precision
@@ -75,8 +74,7 @@ result in markedly lower muzzle velocities — a well-known phenomenon
 with MoS2. But no hBN users consulted to date have observed
 significantly reduced muzzle velocities. Rather, the most frequently
 cited benefit of the proper use of hBN is reduced bore fouling. Experts
-like David Tubb and [Swiss
-Products](http://theswissriflesdotcommessageboard.yuku.com/topic/9031/hBN-again-and-this-time-Ill-leave-it#.U6BsPPldXEV)
+like David Tubb and [Swiss Products](http://theswissriflesdotcommessageboard.yuku.com/topic/9031/hBN-again-and-this-time-Ill-leave-it#.U6BsPPldXEV)
 claim that shooting only hBN-plated bullets and bores result in bores
 that can be cleaned with a single dry patch. The fact that copper is not
 being deposited on the bore does sound consistent with reduced friction.
@@ -108,10 +106,7 @@ The consensus is that hBN is easily stripped from both *coated* and
 *Rydol* bores by most cleaning chemicals. Therefore we will be able to
 "reset" test barrels when necessary via regular cleaning.
 
-We already performed one test of plated bullets: [We compared 50 rounds
-handloaded with the standard specifications to 50 rounds using the same
-specifications but with hBN-plated
-bullets](http://www.300blktalk.com/forum/viewtopic.php?p=817836#p817836).
+We already performed one test of plated bullets: [We compared 50 rounds handloaded with the standard specifications to 50 rounds using the same specifications but with hBN-plated bullets](http://www.300blktalk.com/forum/viewtopic.php?p=817836#p817836).
 From a 16" stainless barrel there was no significant difference in
 muzzle velocity variance between the plated and unplated bullets:
 
@@ -123,8 +118,7 @@ interact with stainless steel as effectively as it does with other
 standard barrel alloys. Therefore this test will be repeated with 4140
 chrome-moly nitride barrels.
 
-While studying [[300BLK-Test#Guns|the barrels assembled for
-this test]] we found one more potential variable: the bore and rifling
+While studying [[the barrels assembled for this test|300BLK-Test#Guns]] we found one more potential variable: the bore and rifling
 dimensions. Although all three use 5-land rifling the lands on the
 Noveske barrel are far wider than on the AAC barrel. *We need to slug
 the barrels and determine whether cross section varies enough to explain
@@ -282,19 +276,15 @@ Bullets are seated with a Forster Benchrest Seater die.
 Two chronographs will be positioned in line starting 15 feet from
 muzzle.
 
-1.  [Competition Electronics ProChono
-    Digital](https://www.competitionelectronics.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=20&category_id=7&vmcchk=1&option=com_virtuemart&Itemid=79)
-2.  [Caldwell Ballistic Precision
-    Chronograph](http://www.btibrands.com/product/ballistic-precision-chronograph/)
+1.  [Competition Electronics ProChono Digital](https://www.competitionelectronics.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=20&category_id=7&vmcchk=1&option=com_virtuemart&Itemid=79)
+2.  [Caldwell Ballistic Precision Chronograph](http://www.btibrands.com/product/ballistic-precision-chronograph/)
 
 Thermocouple to check barrel temperature secured with electrical tape to
 top of barrel 2.5" forward of gas block.
 
 # Procedures
 
-All guns will be shot without suppressors, [which increase dispersion of
-muzzle
-velocity](http://david.bookstaber.com/Interests/2007/03/freebore-boost-effects/).
+All guns will be shot without suppressors, [which increase dispersion of muzzle velocity](http://david.bookstaber.com/Interests/2007/03/freebore-boost-effects/).
 
 Muzzles will be shot with bare threads, to avoid the risk that thread
 protectors or any other device might loosen or affect harmonics.

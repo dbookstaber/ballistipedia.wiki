@@ -22,8 +22,7 @@ gun is already
 <a href="Closed_Form_Precision#How_many_sighter_shots_do_you_need.3F"
 class="wikilink" title="zeroed">zeroed</a>.
 
-[Monte Carlo simulation
-here](https://github.com/dbookstaber/ballistipedia/blob/main/Simulations.ipynb)
+[Monte Carlo simulation here](https://github.com/dbookstaber/ballistipedia/blob/main/Simulations.ipynb)
 as well as [further analysis here](http://lstange.github.io/mcgs/).
 
 ## Motivational Example
@@ -59,7 +58,7 @@ practice it’s better to have a way to get the metric you want directly
 with the least amount of math to be done in the field.
 
 One nice side effect of choosing $R_{90}$ is that it allows
-to sidestep the tricky [[Fliers-vs.-Outliers|Fliers_vs._Outliers]] question. We simply
+to sidestep the tricky [[Fliers-vs.-Outliers|Fliers-vs.-Outliers]] question. We simply
 decide to not care about the few worst shots, regardless of the reason.
 And if fliers are more frequent, they probably aren’t really fliers.
 

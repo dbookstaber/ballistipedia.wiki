@@ -3,7 +3,9 @@
 <figure>
 <img src="media/Precision_v_Accuracy.png" width="300" alt="Precision_v_Accuracy.png" />
 <figcaption>Precision_v_Accuracy.png</figcaption>
-</figure> Before going any further
+</figure>
+
+ Before going any further
 we need to distinguish precision from accuracy, and show why we care so
 much about the former, but won't be dealing with the latter at all. Note
 that here we use the specific statistical meaning of these terms, even
@@ -42,8 +44,7 @@ error is something like:
 \sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Sighting}^2
 $$
 
-On one extreme are devices like [rail
-guns](http://www.google.com/url?q=http%3A%2F%2Fwww.box.net%2Fshared%2Fstatic%2Fvs86o5rcf9.jpg&sa=D&sntz=1&usg=AFQjCNHgAZE23FQbP9UpZsu5eFClvL4cGQ),
+On one extreme are devices like [rail guns](http://www.google.com/url?q=http%3A%2F%2Fwww.box.net%2Fshared%2Fstatic%2Fvs86o5rcf9.jpg&sa=D&sntz=1&usg=AFQjCNHgAZE23FQbP9UpZsu5eFClvL4cGQ),
 which are little more than barrels which are overly large and clamped
 rigidly in a machine rest. Rail firearms are typically built to such
 fine tolerances that their extraordinary shooting precision is
@@ -279,7 +280,9 @@ $$
 <figure>
 <img src="media/ShotStatWiki.png" width="67" alt="ShotStatWiki.png" />
 <figcaption>ShotStatWiki.png</figcaption>
-</figure> Note also that precision shooters will often
+</figure>
+
+ Note also that precision shooters will often
 intentionally align their sights so that groups do *not* center on their
 aiming point so that their aiming point isn't degraded or "shot out" for
 subsequent shots. For example, a common load development target is the
@@ -323,15 +326,13 @@ particular type of ammunition.
 
 # Reference Values
 
-At [National Bench Rest
-competitions](http://www.google.com/url?q=http%3A%2F%2Fwww.bughole.info%2FMatchResults%2F2009_NBRSA_Nationals_4Gun.html&sa=D&sntz=1&usg=AFQjCNHxXIdOiD5-Y3bo7H83vNait8Vk5Q)
+At [National Bench Rest competitions](http://www.google.com/url?q=http%3A%2F%2Fwww.bughole.info%2FMatchResults%2F2009_NBRSA_Nationals_4Gun.html&sa=D&sntz=1&usg=AFQjCNHxXIdOiD5-Y3bo7H83vNait8Vk5Q)
 it is common to see rail guns, which practically remove shooter error
 from the equation, shoot 10-round groups measuring less than .3MOA in
 diameter, and bench-rest rifles with custom loads handled by experts
 shoot 5-round groups with the same precision.
 
-The [requirement for the U.S. military’s Precision Sniper
-Rifle](https://en.wikipedia.org/wiki/Precision_Sniper_Rifle) is fifty
+The [requirement for the U.S. military’s Precision Sniper Rifle](https://en.wikipedia.org/wiki/Precision_Sniper_Rifle) is fifty
 10-round groups, 80% of which must show less than 1MOA vertical spread
 at 1500 meters, and none of which may show more than 1.5MOA vertical
 spread.
@@ -343,4 +344,4 @@ groups not to exceed 4.00” mean radius maximum average at 200 yards.
 
 <hr/>
 
-Next: [[Describing-Precision|Describing Precision]]
+Next: [[Describing Precision|Describing-Precision]]

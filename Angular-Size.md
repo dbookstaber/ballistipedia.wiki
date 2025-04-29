@@ -9,7 +9,7 @@ the unit circle." />
 the unit circle.</figcaption>
 </figure>
 
-As mentioned in [[Describing-Precision|Describing Precision]], group size is
+As mentioned in [[Describing Precision|Describing-Precision]], group size is
 often measured in terms of its angular diameter in addition to reporting
 absolute length. Angles can be measured equivalently either in degree or
 in radian. If $x$ is the angular measurement in radian,
@@ -34,8 +34,7 @@ absolute size and these common units for angular size:
 - mil (NATO definition). The unit circle circumference of
   $2 \pi$ is divided into 6400 mils.
 
-The [shotGroups web
-app](http://shiny.imbei.uni-mainz.de:3838/shotGroups_AngularSize/)
+The [shotGroups web app](http://shiny.imbei.uni-mainz.de:3838/shotGroups_AngularSize/)
 provides an interactive online tool to convert between absolute and
 angular size units.
 

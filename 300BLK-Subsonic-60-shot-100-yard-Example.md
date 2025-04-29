@@ -15,8 +15,7 @@
 - **Precision:** 0.80MOA
 
 In contrast to the
-[[300BLK-Subsonic-20-shot-100-yard-Example|300BLK Subsonic 20-shot
-100-yard Example]], which was done with factory ammunition, these
+[[300BLK Subsonic 20-shot 100-yard Example|300BLK-Subsonic-20-shot-100-yard-Example]], which was done with factory ammunition, these
 handloads exhibit much less variation in muzzle velocity: standard
 deviation is 16fps compared to 32fps on the factory ammunition. This
 variance is still significant at this speed and range, however, so the
@@ -35,4 +34,4 @@ analysis.
 <figcaption>300BLK_Subsonic_Handloads_100yds.png</figcaption>
 </figure>
 
-[[Category:-Examples|Category: Examples]]
+[[Category: Examples|Category:-Examples]]

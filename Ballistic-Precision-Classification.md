@@ -9,7 +9,7 @@ rifles. It provides information that is:
 - Statistically sound enough for experts to validate
 
 *For more background see
-[[Why-BPC|Why BPC]].*
+[[Why BPC|Why-BPC]].*
 
 All firearms and components can be assigned a Ballistic Precision Class™
 (BPC™), which fully characterizes their accuracy potential. Lower
@@ -149,8 +149,7 @@ Group Spread</p></th>
 ### Understanding MOA
 
 Accuracy is described in
-[[Angular-Size|angular
-terms]], most commonly using the unit "Minute of Arc" (MOA). One arc
+[[angular terms|Angular-Size]], most commonly using the unit "Minute of Arc" (MOA). One arc
 minute spans 1.047" at 100 yards. Rifle shooters often practice on 100
 yard targets, and so they often think in terms of how wide their groups
 are at 100 yards. People often just round it off and think of 1 MOA as
@@ -172,8 +171,7 @@ subsonic projectiles can begin to suffer after just 25 yards.
 
 BPC™ is only meaningful when it conforms to established terms and
 conventions. BPC must be determined by testing in accordance with
-[[#Protocol|the BPC
-Protocol]] described in this document.
+[[the BPC Protocol|#Protocol]] described in this document.
 
 Ballistic Precision Classification™ must be supported by the following
 descriptive parameters:
@@ -238,8 +236,7 @@ density function:
   
   $$f(r,\sigma)=\frac{r}{\sigma^2}e^{−r^2/2\sigma^2}$$
 
-The [[Closed-Form-Precision#Rayleigh-Estimates|unbiased estimator for
-the parameter σ]] comes from $\widehat{\sigma^2} = \frac{\sum r_i^2}{2(n−1)}$, with confidence
+The [[unbiased estimator for the parameter σ|Closed-Form-Precision#Rayleigh-Estimates]] comes from $\widehat{\sigma^2} = \frac{\sum r_i^2}{2(n−1)}$, with confidence
 $$\widehat{\sigma^2} \sim \frac{\sum r^2}{\chi_{2n-2}^2}$$.
 
 ### Simulation

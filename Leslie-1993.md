@@ -48,8 +48,7 @@ accurately and using fewer sample shots than the other measures.
     well.
 2.  Leslie, like Grubbs, estimates MR by sampling the mean of radii.
     This is less efficient than using
-    [[Closed-Form-Precision#Mean-Radius-.28MR.29|the
-    MR computed from the Rayleigh parameter fitted to the sample]].
+    [[the MR computed from the Rayleigh parameter fitted to the sample|Closed-Form-Precision#Mean-Radius-.28MR.29]].
     The latter process is equally and maximally efficient for all
     invariant measures that are products of the Rayleigh distribution
     parameter $\Re$.

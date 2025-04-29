@@ -1,6 +1,6 @@
-<B>Previous:</B> [[What-is-Precision?|What is Precision?]]
+<B>Previous:</B> [[What is Precision?|What-is-Precision?]]
 
-# [[Angular-Size|Units]]
+# [[Units|Angular-Size]]
 
 When we talk about shooting precision we are referring to the amount of
 dispersion we expect to see of each shot about a center point (which
@@ -12,8 +12,7 @@ common to quote precision in inches of extreme spread at 100 yards, or
 "inches per hundred yards" (IPHY).
 
 It is more common, however, to describe
-[[Angular-Size|Angular
-Size]] – i.e., the angle of the cone at its tip – since this is
+[[Angular Size|Angular-Size]] – i.e., the angle of the cone at its tip – since this is
 independent of the distance at which a target is shot. The higher the
 precision, the tighter the cone and the smaller the angle at its tip.
 
@@ -34,8 +33,7 @@ inches at 100 yards — is almost exactly equal to a mil so there’s no
 harm interchanging *mil*, *mrad*, *milrad*, and *milliradian*.
 
 **NB: 1 mil = 3.6 SMOA $\approx$ 3.44 MOA**. See
-[[Angular-Size|Angular
-Size]] for detailed illustrations and conversion formulas.
+[[Angular Size|Angular-Size]] for detailed illustrations and conversion formulas.
 
 # Examples
 
@@ -46,12 +44,10 @@ significance.
 
 Following are common measurements used in the industry:
 
-- [[Range-Statistics|Extreme Spread]] of a 3-shot group, usually
+- [[Extreme Spread|Range-Statistics]] of a 3-shot group, usually
   at 100 yards. This is statistically almost meaningless, especially
   when there is no reference to how many 3-shot groups were sampled.
-  ([An extended practical, and amusing, critique of the 3-shot group is
-  archived
-  here](http://www.ar15.com/mobile/topic.html?b=3&f=118&t=279218).)
+  ([An extended practical, and amusing, critique of the 3-shot group is archived here](http://www.ar15.com/mobile/topic.html?b=3&f=118&t=279218).)
 - Extreme Spread of a 5-shot group, sometimes excluding the worst shot.
   Hardly any better.
 - Average, Max, and Min Extreme Spread of five 5-shot groups.
@@ -84,8 +80,7 @@ As is customary, the mean value of a set of values $\lbrace x \rbrace$
 is called "x-bar" and defined as $\bar{x} \equiv \sum_{}^n x_i / n$.
 
 (There are some methods for dealing with the case of targets with
-[[ragged-holes|ragged
-holes]] in which we can't determine the precise coordinates of each
+[[ragged holes|ragged-holes]] in which we can't determine the precise coordinates of each
 shot.)
 
 ## Mean Radius (MR)
@@ -93,33 +88,17 @@ shot.)
   
   $\bar{R} = \sum_{}^n r_i / n$ where $$r_i = \sqrt{(x_i - \bar{x})^2 + (y_i - \bar{y})^2}$$
 
-As we will see in [[Closed-Form-Precision|Closed Form Precision]], the Mean Radius
+As we will see in [[Closed Form Precision|Closed-Form-Precision]], the Mean Radius
 is typically only 6% larger than the Circular Error Probable. Since this
 is within the margin of error of most real-world usage the terms MR and
 CEP may be casually interchanged.
 
-## [[Circular-Error-Probable|Circular Error Probable]] (CEP)
+## [[Circular Error Probable|Circular-Error-Probable]] (CEP)
 
-CEP(*p*), for $p \in [0, 1)$, is the expected radius of the
-smallest circle that covers proportion *p* of the shot group. When *p*
-is not indicated it is assumed to be 50%, which is the true **median
-shot radius**.
-
-## Horizontal and Vertical Variance
-
-  
-  $$\sigma_h^2 = \frac{\sum^{n}(x_i - \bar{x})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(y_i - \bar{y})^2}{n - 1}$$
-
-(Often these will be given as standard deviations, which is just the
-square root of variance.)
-
-## Radial Standard Deviation (RSD)
-
-RSD is typically defined in the
-[[Prior-Art|Prior Art]] as
+CEP(*p*), for $p \in [0, 1)$, is the expected radius of the smallest circle that covers proportion *p* of the shot group. When *p* is not indicated it is assumed to be 50%, which is the true **median shot radius**. ## Horizontal and Vertical Variance   $$\sigma_h^2 = \frac{\sum^{n}(x_i - \bar{x})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(y_i - \bar{y})^2}{n - 1}$$ (Often these will be given as standard deviations, which is just the square root of variance.) ## Radial Standard Deviation (RSD) RSD is typically defined in the [[Prior Art|Prior-Art]] as
 $\sqrt{\sigma_x^2 + \sigma_y^2}$. This does not express the standard deviation of
 shot radii. However it turns out to be $\sqrt{2}$ times the
-biased estimator of the [[Closed-Form-Precision|Closed Form Precision]] model and has
+biased estimator of the [[Closed Form Precision|Closed-Form-Precision]] model and has
 therefore served as a useful reference.
 
 In order to avoid confusion with this measure that is both biased and
@@ -131,7 +110,7 @@ the variance of radii is $$\frac{\sigma_x^2}{\pi} (\pi - 2 K^2(1 - \frac{\sigma_
 elliptic integral.
 
 In the special case that $\sigma_x = \sigma_y$ then, per the Rayleigh
-model described in [[Closed-Form-Precision|Closed Form Precision]], we get the
+model described in [[Closed Form Precision|Closed-Form-Precision]], we get the
 following simple formula:
 
   
@@ -165,7 +144,7 @@ measure *group size*.
 
 # Which Measure is Best?
 
-[[Precision-Models|Precision Models]] will detail the
+[[Precision Models|Precision-Models]] will detail the
 mathematical relationships between many of these measures.
 
 ## Invariant Measures
@@ -183,7 +162,7 @@ In fact we will see that when $\sigma_h = \sigma_v$ each of these four
 measures is just a scalar function of *σ*, so they all convey the same
 underlying information.
 
-## [[Range-Statistics|Range Statistics]]
+## [[Range Statistics|Range-Statistics]]
 
 - Extreme Spread
 - Diagonal
@@ -194,7 +173,7 @@ These measures increase with group size. They are more commonly used
 because they are easier to calculate. But they are statistically far
 weaker because they virtually ignore inner data points.
 
-## [[Order-Statistics|Order Statistics]]
+## [[Order Statistics|Order-Statistics]]
 
 This relatively new approach combines the computational ease of Range
 Statistics with more statistical power and robustness.
@@ -203,4 +182,4 @@ Statistics with more statistical power and robustness.
 
 <HR/>
 
-<B>Next:</B> [[Precision-Models|Precision Models]]
+<B>Next:</B> [[Precision Models|Precision-Models]]

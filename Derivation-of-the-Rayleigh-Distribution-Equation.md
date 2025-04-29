@@ -18,11 +18,7 @@ $$
     f(h,v) =
       \frac{1}{2 \pi  \sigma_h \sigma_v \sqrt{1-\rho^2}}
       \exp\left(
-        -\frac{1}{2(1-\rho^2)}\left[
-          \frac{(h-\mu_h)^2}{\sigma_h^2} +
-          \frac{(v-\mu_v)^2}{\sigma_v^2} -
-          \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v}
-        \right]
+        -\frac{1}{2(1-\rho^2)}\left[ \frac{(h-\mu_h)^2}{\sigma_h^2} + \frac{(v-\mu_v)^2}{\sigma_v^2} - \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v} \right]
       \right)
   $$
 
@@ -44,8 +40,8 @@ Given a translation to point $(\mu_h, \mu_v)$ then let:
 $h_* =  h - \mu_h, \, \, v_* =  v - \mu_v$
 
 Since the derivative of $h_*$ with respect to
-$(h - \mu_h)$ is 1, (and similarity for $v_*$)
-then no change results to the integration constant of the function. Thus
+$(h - \mu_h)$ is 1, (and similarity for $v_*$) then
+no change results to the integration constant of the function. Thus
 $h_*$ can be substituted for $(h - \mu_h)$ and
 $v_*$ for $(v - \mu_v)$. At this point the
 asterisk subscript is superfluous and will be dropped, giving the Hoyt
@@ -56,11 +52,7 @@ $$
   f(h,v) =
       \frac{1}{2 \pi  \sigma_h \sigma_v \sqrt{1-\rho^2}}
       \exp\left(
-        -\frac{1}{2(1-\rho^2)}\left[
-          \frac{h^2}{\sigma_h^2} +
-          \frac{v^2}{\sigma_v^2} -
-          \frac{2\rho h v }{\sigma_h \sigma_v}
-        \right]
+        -\frac{1}{2(1-\rho^2)}\left[ \frac{h^2}{\sigma_h^2} + \frac{v^2}{\sigma_v^2} - \frac{2\rho h v }{\sigma_h \sigma_v} \right]
       \right)
   $$
 
@@ -100,11 +92,7 @@ $$
     f(h,v) =
       \frac{1}{2 \pi  \sigma_h \sigma_v \sqrt{1-\rho^2}}
       \exp\left(
-        -\frac{1}{2(1-\rho^2)}\left[
-          \frac{(h-\mu_h)^2}{\sigma_h^2} +
-          \frac{(v-\mu_v)^2}{\sigma_v^2} -
-          \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v}
-        \right]
+        -\frac{1}{2(1-\rho^2)}\left[ \frac{(h-\mu_h)^2}{\sigma_h^2} + \frac{(v-\mu_v)^2}{\sigma_v^2} - \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v} \right]
       \right)
   $$
 
@@ -115,10 +103,7 @@ $$
     f(h,v) =
       \frac{1}{2 \pi  \sigma_h \sigma_v }
       \exp\left(
-        -\frac{1}{2}\left[
-          \frac{(h-\mu_h)^2}{\sigma_h^2} +
-          \frac{(v-\mu_v)^2}{\sigma_v^2} 
-        \right]
+        -\frac{1}{2}\left[ \frac{(h-\mu_h)^2}{\sigma_h^2} + \frac{(v-\mu_v)^2}{\sigma_v^2} \right]
       \right)
   $$
 
@@ -131,9 +116,7 @@ $$
     f(h,v) =
       \frac{1}{2 \pi  \sigma^2 }
       \exp\left(
-        -\left[
-          \frac{(h-\mu_h)^2 + (v-\mu_h)^2}{2\sigma^2} 
-        \right]
+        -\left[ \frac{(h-\mu_h)^2 + (v-\mu_h)^2}{2\sigma^2} \right]
       \right)
   $$
 

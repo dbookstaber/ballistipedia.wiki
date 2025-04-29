@@ -43,8 +43,7 @@ $$
 $$
 
 However, taking the square root of the unbiased variance estimate makes
-it biased ([Jensen's
-inequality](http://en.wikipedia.org/wiki/Jensen%27s_inequality)).
+it biased ([Jensen's inequality](http://en.wikipedia.org/wiki/Jensen%27s_inequality)).
 Specifically, since the square root is concave, the bias is negative and
 $\sqrt{\widehat{\sigma^{2}_{ub}}}$ underestimates $\sigma$. Another
 correction factor is needed to counter this effect. To this end, let
@@ -86,9 +85,9 @@ $$
 $$
 
 The penultimate expression is
-[[CEP-literature#Singh1992|Singh's 1992]] definition 3.3 for estimator
+[[Singh's 1992|CEP-literature#Singh1992]] definition 3.3 for estimator
 $C_{2}$, also given by
-[[CEP-literature#Moranda1959|Moranda (1959)]].
+[[Moranda (1959)|CEP-literature#Moranda1959]].
 
 ## Known true center
 
@@ -111,5 +110,5 @@ $$
 $$
 
 The penultimate expression is
-[[CEP-literature#Singh1992|Singh's 1992]] definition 2.2 for estimator
+[[Singh's 1992|CEP-literature#Singh1992]] definition 2.2 for estimator
 $C_{1}$.

@@ -21,8 +21,7 @@ example the inches in diameter of a group of shots at 100 yards. Thus a
 linear distance measure should change in direct proportion to the
 distance.
 
-*[[Angular-Size|Angular
-Size]]* is another common unit and is the angle at the tip of the
+*[[Angular Size|Angular-Size]]* is another common unit and is the angle at the tip of the
 *cone of fire* since this is independent of the distance at which a
 target is shot. The higher the precision, the tighter the cone and hence
 the smaller the angle at its tip.
@@ -88,8 +87,7 @@ clarity the latter unit is properly called "Shooters MOA," or **SMOA**.
 
 ## Conversions between measuring units
 
-See [[Angular-Size|Angular
-Size]] wiki page for detailed illustrations and conversion formulas.
+See [[Angular Size|Angular-Size]] wiki page for detailed illustrations and conversion formulas.
 
 # Variant and Invariant Target Measures
 
@@ -213,7 +211,9 @@ quality, the same quality, or better quality.
 <td><p><figure>
 <img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
 <figcaption>Bullseye.jpg</figcaption>
-</figure> '''</p></td>
+</figure>
+
+ '''</p></td>
 <td><p>CAREFUL</p></td>
 <td><p><strong>An old adage:</strong>A fool with a tool is still a
 fool.'''<br />
@@ -249,7 +249,7 @@ For mathematical symbols and symbols see the
 The following headings for each measure are linked to a more detailed
 discussion of that measure.
 
-### [[Circular-Error-Probable|Circular Error Probable]] (CEP)
+### [[Circular Error Probable|Circular-Error-Probable]] (CEP)
 
 <figure>
 <img src="media/SCAR17_150gr_100yd.png" width="365" alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
@@ -278,8 +278,7 @@ distribution shape parameter to the data then it is not a robust
 estimator.
 
 **See Also:**
-[[Covering-Circle-Radius-versus-Extreme-Spread|Covering Circle
-Radius versus Extreme Spread]] - A discussion of the difference and
+[[Covering Circle Radius versus Extreme Spread|Covering-Circle-Radius-versus-Extreme-Spread]] - A discussion of the difference and
 interrelationship between the Covering Circle Radius and the Extreme
 Spread measurements.
 
@@ -338,8 +337,7 @@ is unlikely that this measurement would use the medians so that it would
 be robust since that would require an extraordinary amount of
 experimental data to get a good value.  
 
-### [[Extreme-Spread|Extreme
-Spread]] (ES)
+### [[Extreme Spread|Extreme-Spread]] (ES)
 
 The *Extreme Spread* is is the largest center-to-center distance between
 any two points, *i* and *j*, in the group.
@@ -360,8 +358,7 @@ will often refer to the range of values from a chronograph as the
 correct meaning of the phrase.
 
 **See Also:**
-[[Covering-Circle-Radius-versus-Extreme-Spread|Covering Circle
-Radius versus Extreme Spread]] - A discussion of the difference and
+[[Covering Circle Radius versus Extreme Spread|Covering-Circle-Radius-versus-Extreme-Spread]] - A discussion of the difference and
 interrelationship between the Covering Circle Radius and the Extreme
 Spread measurements.
 
@@ -408,7 +405,7 @@ Formula:
 The MR measurement is not a robust estimator since one large extreme
 value could change the value significantly.
 
-As we will see in [[Closed-Form-Precision|Closed Form Precision]], the Mean Radius
+As we will see in [[Closed Form Precision|Closed-Form-Precision]], the Mean Radius
 is typically only 6% larger than the Circular Error Probable. Since this
 is within the margin of error of most real-world usage the terms MR and
 CEP may be interchanged in casual usage.
@@ -445,9 +442,9 @@ require an extraordinary amount of experimental data.
 
 The Radial Standard Deviation (RSD) is typically defined as
 $\sqrt{\sigma_h^2 + \sigma_v^2}$ in the literature. It is proportional to the
-constant coefficient, the Rayleigh shape parameter
-$\Re$, in the Rayleigh distribution equation, and has
-therefore served as a useful reference to that constant.
+constant coefficient, the Rayleigh shape parameter $\Re$,
+in the Rayleigh distribution equation, and has therefore served as a
+useful reference to that constant.
 
    $RSD = \Re \sqrt{2}$
 
@@ -533,34 +530,29 @@ Ellipitical ! Dispersion
 Class ! Accuracy  
   - or -  
 Precision \|- \|
-[[#Circular-Error-Probable-.28CEP.29| Circular Error Probable
-(CEP)]] \| Invariant \| Maybe \| Circular \| Rayleigh \| Precision \|-
-\| [[#Covering-Circle-Radius-.28CCR.29| Covering Circle Radius (CCR)]]
+[[ Circular Error Probable (CEP)|#Circular-Error-Probable-.28CEP.29]] \| Invariant \| Maybe \| Circular \| Rayleigh \| Precision \|-
+\| [[ Covering Circle Radius (CCR)|#Covering-Circle-Radius-.28CCR.29]]
 \| Variant \| No \| Circular \| Rayleigh \| Precision \|- \|
-[[#Diagonal-.28D.29|
-Diagonal (D)]] \| Variant \| No \| Circular \| Rayleigh \| Precision
-\|- \| [[#Elliptical-Error-Probable-.28EEP.29| Elliptical Error Probable
-(EEP)]] \| Invariant \| Unlikely \| Elliptical \| Hoyt \| Precision
-\|- \| [[#Extreme-Spread-.28ES.29| Extreme Spread (ES)]] \| Variant \| No
+[[ Diagonal (D)|#Diagonal-.28D.29]] \| Variant \| No \| Circular \| Rayleigh \| Precision
+\|- \| [[ Elliptical Error Probable (EEP)|#Elliptical-Error-Probable-.28EEP.29]] \| Invariant \| Unlikely \| Elliptical \| Hoyt \| Precision
+\|- \| [[ Extreme Spread (ES)|#Extreme-Spread-.28ES.29]] \| Variant \| No
 \| Circular \| Rayleigh \| Precision \|- \|
-[[#Figure-of-Merit-.28FOM.29| Figure of Merit (FOM)]] \| Variant \|
+[[ Figure of Merit (FOM)|#Figure-of-Merit-.28FOM.29]] \| Variant \|
 No \| Circular \| Rayleigh \| Precision \|- \|
-[[#Horizontal-and-Vertical-Variances| Horiz. and Vert. Variances]] \|
+[[ Horiz. and Vert. Variances|#Horizontal-and-Vertical-Variances]] \|
 Invariant \| No \| Elliptical \| Orthogonal Elliptical  
   - or -  
 Hoyt \| Precision \|- \|
-[[#Mean-Radius-.28MR.29| Mean Radius (MR)]] \| Invariant \| No \|
+[[ Mean Radius (MR)|#Mean-Radius-.28MR.29]] \| Invariant \| No \|
 Circular \| Rayleigh \| Precision \|- \|
-[[#Rayleigh-Distribution-Mode-.28RDM.29| Rayleigh Distribution Mode
-(RDM)]] \| Invariant \| Unlikely \| Circular \| Rayleigh \| Precision
-\|- \| [[#Radial-Standard-Deviation-.28RSD.29| Radial Standard Deviation
-(RSD)]] \| Invariant \| No \| Circular \| Rayleigh \| Precision \|- \|
-[[#String-Length-.28SL.29-Method| String Length]] \| Variant \| No \| Circular
+[[ Rayleigh Distribution Mode (RDM)|#Rayleigh-Distribution-Mode-.28RDM.29]] \| Invariant \| Unlikely \| Circular \| Rayleigh \| Precision
+\|- \| [[ Radial Standard Deviation (RSD)|#Radial-Standard-Deviation-.28RSD.29]] \| Invariant \| No \| Circular \| Rayleigh \| Precision \|- \|
+[[ String Length|#String-Length-.28SL.29-Method]] \| Variant \| No \| Circular
 \| Rice \| SL = F(Precision, Accuracy) \|}
 
 # Which Measure is Best?
 
-[[Precision-Models|Precision Models]] discusses in more detail
+[[Precision Models|Precision-Models]] discusses in more detail
 the assumptions about shot dispersion. The disconcerting truth is that
 there is no *universally best measurement*. All measurements are
 dependent on assumptions about the "true" distribution for the
@@ -617,10 +609,12 @@ robust estimators</a>.
 | <figure>
 <img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
 <figcaption>Bullseye.jpg</figcaption>
-</figure> "The difference between theory and practice is larger in practice than in theory." |
+</figure>
+
+ "The difference between theory and practice is larger in practice than in theory." |
 
   
 
 <hr />
 
-<B>Next:</B> [[Precision-Models|Precision Models]]
+<B>Next:</B> [[Precision Models|Precision-Models]]

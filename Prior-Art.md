@@ -1,7 +1,6 @@
 # [Danielson, 2005, *Testing loads*](http://www.public.iastate.edu/~jessie/PPB/Stats/Testing%20loads.htm)
 
-[Brent J.
-Danielson](http://www.public.iastate.edu/~jessie/PPB/Stats/Testing%20loads.htm)
+[Brent J. Danielson](http://www.public.iastate.edu/~jessie/PPB/Stats/Testing%20loads.htm)
 suggests that a practical way to assess and compare precision is to
 shoot many 2-shot groups and measure the extreme spread of each.
 
@@ -38,8 +37,7 @@ Grubbs, 1964</a>.
 
 # [Hogema, 2005, *Shot group statistics*](http://sport-shooters-ots.com/various/ballist/sgs/sgs.htm)
 
-[Jeroen
-Hogema](http://sport-shooters-ots.com/various/ballist/sgs/sgs.htm)
+[Jeroen Hogema](http://sport-shooters-ots.com/various/ballist/sgs/sgs.htm)
 provides an accessible proof of the equivalence between the symmetric
 bivariate normal and Rayleigh distributions. He provides extensive
 examples, simulations, and applications to scoring and load selection,
@@ -47,8 +45,7 @@ and begins to address the problem of estimating the Rayleigh parameter.
 
 # [Hogema, 2006, *Measuring Precision*](http://sport-shooters-ots.com/various/ballist/precision/Measuring_precision.htm)
 
-[*Picking the most precise ammo,
-probably.*](http://sport-shooters-ots.com/various/ballist/precision/Measuring_precision.htm)
+[*Picking the most precise ammo, probably.*](http://sport-shooters-ots.com/various/ballist/precision/Measuring_precision.htm)
 Jeroen Hogema:
 
 - Reproduces Leslie’s 1993 results.
@@ -87,15 +84,13 @@ accurately and using fewer sample shots than the other measures.
 Note that, like Grubbs, Leslie estimates MR by sampling the mean of
 radii. This is less efficient than using the Rayleigh estimator on the
 radii, and then
-[[Closed-Form-Precision#Mean-Radius-.28MR.29|computing MR
-based on the sample Rayleigh parameter]]. The latter process is
+[[computing MR based on the sample Rayleigh parameter|Closed-Form-Precision#Mean-Radius-.28MR.29]]. The latter process is
 equally and maximally efficient for all invariant measures that are
 products of the Rayleigh parameter σ.
 
 # [Kolbe, 2010, *Group Statistics*](http://www.geoffrey-kolbe.com/articles/rimfire_accuracy/group_statistics.htm)
 
-Attributing the work to [[Media:Sitton-1990.pdf|Sitton et. al., 1990]], [Geoffrey
-Kolbe](http://www.geoffrey-kolbe.com/articles/rimfire_accuracy/group_statistics.htm)
+Attributing the work to [[Sitton et. al., 1990|Media:Sitton-1990.pdf]], [Geoffrey Kolbe](http://www.geoffrey-kolbe.com/articles/rimfire_accuracy/group_statistics.htm)
 walks through applied statistics to show how many groups of how many
 shots are required to estimate Extreme Spread to within 10% of the true
 value with 90% confidence. Using the values from <a
@@ -104,15 +99,13 @@ class="wikilink" title="Grubb&#39;s">Grubb's</a> thousand-iteration
 simulations he determines that 7-shot groups are the most efficient for
 estimating Extreme Spread.
 
-Running [[Range-Statistics#Estimation|the same analysis]] with our
-[[Media:Sigma1RangeStatistics.xls|million-iteration simulation
-values]] reveals that 6-shot groups are actually optimal, and not
+Running [[the same analysis|Range-Statistics#Estimation]] with our
+[[million-iteration simulation values|Media:Sigma1RangeStatistics.xls]] reveals that 6-shot groups are actually optimal, and not
 significantly more so than 5-shot groups.
 
 # [Molon, 2006, *The Trouble With 3-Shot Groups*](http://www.ar15.com/mobile/topic.html?b=3&f=118&t=279218)
 
-[Through an extended forum
-thread](http://www.ar15.com/mobile/topic.html?b=3&f=118&t=279218) Molon
+[Through an extended forum thread](http://www.ar15.com/mobile/topic.html?b=3&f=118&t=279218) Molon
 offers intuitive explanations and illustrations of the problems with
 Extreme Spread samples.
 
@@ -128,7 +121,7 @@ class="wikilink"
 title="Approximate Probability Distributions for the Extreme Spread, Taylor &amp; Grubbs, 1975"><em>Approximate
 Probability Distributions for the Extreme Spread</em>, Taylor &amp;
 Grubbs, 1975</a>: notes that there is no closed-form expression for
-[[Describing-Precision#Extreme-Spread|Extreme Spread]]. Uses Monte Carlo simulations
+[[Extreme Spread|Describing-Precision#Extreme-Spread]]. Uses Monte Carlo simulations
 of 10,000 iterations to estimate the first four moments of the
 distribution of extreme spread for shot groups of size 3 to 34. Checks
 fit against the Chi, LogNormal, and Weibull distributions.

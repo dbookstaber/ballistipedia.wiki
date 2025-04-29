@@ -1,36 +1,34 @@
-<B>Previous:</B> [[Describing-Precision|Describing Precision]]
+<B>Previous:</B> [[Describing Precision|Describing-Precision]]
 
 # Models of Dispersion
 
 We present five models for measuring and analyzing precision:
 
-1.  [[Closed-Form-Precision|Closed Form Precision]]
-2.  [[Circular-Error-Probable|Circular Error Probable]]
-3.  [[Elliptic-Error-Probable|Elliptic Error Probable]]
-4.  [[Range-Statistics|Range Statistics]]
-5.  [[Order-Statistics|Order Statistics]]
+1.  [[Closed Form Precision|Closed-Form-Precision]]
+2.  [[Circular Error Probable|Circular-Error-Probable]]
+3.  [[Elliptic Error Probable|Elliptic-Error-Probable]]
+4.  [[Range Statistics|Range-Statistics]]
+5.  [[Order Statistics|Order-Statistics]]
 
 Before selecting one consider the following background:
 
 ## General Bivariate Normal
 
-[The normal, a.k.a. Gaussian,
-distribution](http://en.wikipedia.org/wiki/Normal_distribution) is the
+[The normal, a.k.a. Gaussian, distribution](http://en.wikipedia.org/wiki/Normal_distribution) is the
 broadly accepted model of a random variable like the dispersion of a
 physical gunshot from its center point. The normal distribution is
 parameterized by its mean and standard deviation, or
 $(\mu, \sigma)$. As explained in
-*[[What-is-Precision?|What is Precision?]]* we are only
+*[[What is Precision?|What-is-Precision?]]* we are only
 interested in the dispersion component, since the center point of impact
 is controlled by
-[[FAQ#How-many-shots-do-I-need-to-sight-in.3F|sighting in the gun]] (i.e., adjusting its
+[[sighting in the gun|FAQ#How-many-shots-do-I-need-to-sight-in.3F]] (i.e., adjusting its
 aiming device). Therefore we will assume that a gunner can dial
-$\mu \approx 0$ and leave that parameter out of the question in
-what follows.
+$\mu \approx 0$ and leave that parameter out of the question in what
+follows.
 
 Since we are interested in shot dispersion on a two-dimensional target
-we will look at a [bivariate normal
-distribution](http://en.wikipedia.org/wiki/Bivariate_normal_distribution),
+we will look at a [bivariate normal distribution](http://en.wikipedia.org/wiki/Bivariate_normal_distribution),
 which has separate parameters for the standard deviation in each
 dimension, $\sigma_x, \sigma_y$, as well as a correlation parameter *ρ*.
 
@@ -43,7 +41,7 @@ throughout our analysis we will assume *ρ* = 0.
 We do know that targets can often exhibit vertical or horizontal
 stringing, and therefore $\sigma_x \neq \sigma_y$. To the extent these
 parameters are not equal they produce
-[[Elliptic-Error-Probable|elliptic]] instead of circular shot groups.
+[[elliptic|Elliptic-Error-Probable]] instead of circular shot groups.
 
 However, we know some of the significant sources of stringing and can
 potentially factor them out:
@@ -65,35 +63,33 @@ potentially factor them out:
     remove this known source of dispersion from our samples via the
     equation ${\sigma'}_y^2 = \sigma_y^2 - \sigma_v^2$. This adjustment is shown in several
     of the examples:
-    - [[22LR-CCI-40gr-HV-40-shot-100-yard-Example|22LR CCI 40gr HV
-      40-shot 100-yard Example]]
-    - [[300BLK-Subsonic-20-shot-100-yard-Example|300BLK Subsonic 20-shot
-      100-yard Example]]
+    - [[22LR CCI 40gr HV 40-shot 100-yard Example|22LR-CCI-40gr-HV-40-shot-100-yard-Example]]
+    - [[300BLK Subsonic 20-shot 100-yard Example|300BLK-Subsonic-20-shot-100-yard-Example]]
 
 # Statistical Analysis of Dispersion
 
 In view of the preceding:
 
-1.  The [[Closed-Form-Precision|Closed Form Precision]] model
+1.  The [[Closed Form Precision|Closed-Form-Precision]] model
     requires that we assume the shot group is, or can be normalized to
     be, a fairly symmetric bivariate Gaussian process. This assumption
     is the most amenable to statistical analysis.
-2.  [[Order-Statistics|Order Statistics]] are slightly less
+2.  [[Order Statistics|Order-Statistics]] are slightly less
     efficient and amenable to abstract analysis, but are both more
     robust and easier to apply "in the field."
-3.  [[Circular-Error-Probable|Circular Error Probable]]
+3.  [[Circular Error Probable|Circular-Error-Probable]]
     disregards any ellipticity in the actual shot process in order to
     characterize precision using a single parameter. Since most of
     precision estimation is for the purposes of comparing loads, rifles,
     and shooters, we need a single number and we don't care if the
     dispersion is elliptic: tighter is always better.
-4.  [[Elliptic-Error-Probable|Elliptic Error Probable]] allows
+4.  [[Elliptic Error Probable|Elliptic-Error-Probable]] allows
     for a full characterization of the General Bivariate Normal model.
     For some applications – e.g., computing hit probabilities on
     non-circular targets – we want to preserve statistically significant
     ellipticity.
 5.  Extreme Spread and the other
-    [[Range-Statistics|Range Statistics]], which increase with
+    [[Range Statistics|Range-Statistics]], which increase with
     number of shots per group *n*, do not have any useful functional
     forms. The characteristics of these measures have to be derived from
     Monte Carlo simulation. They are the least efficient statistics but
@@ -102,11 +98,11 @@ In view of the preceding:
 
 One practical question that many shooters raise is what to do with
 outliers, known in the sport as "fliers." We address
-[[Fliers|fliers here]].
+[[fliers here|Fliers]].
 
 # Tools
 
-See [[Measuring-Tools|Measuring Tools]] for convenient ways of
+See [[Measuring Tools|Measuring-Tools]] for convenient ways of
 measuring and analyzing precision.
 
 # References

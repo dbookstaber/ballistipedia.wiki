@@ -8,7 +8,7 @@ This example shows how confidence in the center of impact increases with
 the number of shots used to compute it. We're showing the 90% Confidence
 region, or CEP(90%), which is the area (around the sample center) that
 should contain the true center 90% of the time.
-[[Closed-Form-Precision#Summary-Probabilities|As detailed here]], CEP(x) =
+[[As detailed here|Closed-Form-Precision#Summary-Probabilities]], CEP(x) =
 $\sigma \sqrt{-2 \ln(1-x)}$, and for purposes of estimating the true center the
 radius of that region scales with the square root of the number of shots
 *n* used to compute it. I.e., 90% of the time the true center is inside
@@ -49,4 +49,4 @@ Shots on all of the following targets were simulated with a center at
 <figcaption>SighterGroup4.png</figcaption>
 </figure>
 
-[[Category:-Examples|Category: Examples]]
+[[Category: Examples|Category:-Examples]]

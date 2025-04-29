@@ -5,11 +5,7 @@ equation was postulated with a parameter $\rho$.
     f(h,v; \mu_h, \mu_v, \sigma_h, \sigma_v, \rho) =
       \frac{1}{2 \pi  \sigma_h \sigma_v \sqrt{1-\rho^2}}
       \exp\left(
-        -\frac{1}{2(1-\rho^2)}\left[
-          \frac{(h-\mu_h)^2}{\sigma_h^2} +
-          \frac{(v-\mu_v)^2}{\sigma_v^2} -
-          \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v}
-        \right]
+        -\frac{1}{2(1-\rho^2)}\left[ \frac{(h-\mu_h)^2}{\sigma_h^2} + \frac{(v-\mu_v)^2}{\sigma_v^2} - \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v} \right]
       \right)
   $$
 
@@ -42,7 +38,9 @@ the line are positive and values below the line are negative.
 <figure>
 <img src="media/800px-Linear_regression.png" width="200" alt="800px-Linear_regression.png" />
 <figcaption>800px-Linear_regression.png</figcaption>
-</figure><figure>
+</figure>
+
+<figure>
 <img src="media/Linear_least_squares_example.png" width="200" alt="Linear_least_squares_example.png" />
 <figcaption>Linear_least_squares_example.png</figcaption>
 </figure>
@@ -57,8 +55,9 @@ $\rho$ is given by the equation:
 \| <figure>
 <img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
 <figcaption>Bullseye.jpg</figcaption>
-</figure>**!! CAREFUL !!**[Correlation does not prove
-causation](http://en.wikipedia.org/wiki/Correlation_does_not_imply_causation)
+</figure>
+
+**!! CAREFUL !!**[Correlation does not prove causation](http://en.wikipedia.org/wiki/Correlation_does_not_imply_causation)
 \|}
 
 The figure below shows some examples of the correlation coefficients for
@@ -79,15 +78,16 @@ is perfect correlation (i.e. all points are exactly on the line).
 \| <figure>
 <img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
 <figcaption>Bullseye.jpg</figcaption>
-</figure> **!! CAREFUL !!** Blithely accepting the
+</figure>
+
+ **!! CAREFUL !!** Blithely accepting the
 correlation coefficient as gospel is foolish. The residuals should be
 eyeballed in an effort to determine if there is some problem in the
 fitting. <figure>
 <img src="media/800px-Anscombe&#39;s_quartet_3.png" width="300" alt="800px-Anscombe&amp;#39;s_quartet_3.png" />
 <figcaption>800px-Anscombe&#39;s_quartet_3.png</figcaption>
 </figure>  
-The four sets of points, [Anscombe's
-quartet](http://en.wikipedia.org/wiki/Anscombe%27s_quartet), have the
+The four sets of points, [Anscombe's quartet](http://en.wikipedia.org/wiki/Anscombe%27s_quartet), have the
 same fit line and the same correlation coefficient. \|}
 
 Thus imagine an elliptical shot pattern, with a lot of shots to reduce
@@ -103,7 +103,9 @@ degree lines bisecting the horizontal and vertical axes.
 \| <figure>
 <img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
 <figcaption>Bullseye.jpg</figcaption>
-</figure> For any sample of shots, if there is a linear
+</figure>
+
+ For any sample of shots, if there is a linear
 relationship between the horizontal and vertical positions of a shot,
 then the point $(\mu_h, \mu_v)$ would be on the line. Thus with the
 axes translated to $(\mu_h, \mu_v)$ $b$ would not

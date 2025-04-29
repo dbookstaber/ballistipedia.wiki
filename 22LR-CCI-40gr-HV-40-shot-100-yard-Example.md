@@ -20,7 +20,7 @@ variance in each axis is practically identical.
 
 The precision analysis, as well as the data and process for adjusting
 the sample for muzzle velocity dispersion, is documented in
-[[Media:CCI-40gr-HV-100yd.xlsx|Media:CCI 40gr HV 100yd.xlsx]],
+[[Media:CCI 40gr HV 100yd.xlsx|Media:CCI-40gr-HV-100yd.xlsx]],
 which has four sheets:
 
 1.  Standard precision analysis of the raw data
@@ -28,8 +28,7 @@ which has four sheets:
     attributable to the dispersion in muzzle velocity
 3.  Precision analysis of the shot data adjusted for muzzle velocity
     variance
-4.  [[#Combined-Adjusted-Data|Chart of the adjusted shot
-    data]]
+4.  [[Chart of the adjusted shot data|#Combined-Adjusted-Data]]
 
 # Raw Targets
 
@@ -57,7 +56,6 @@ radius:
 <HR/>
 
 For a case in which velocity adjustment is applied by rank see
-[[300BLK-Subsonic-20-shot-100-yard-Example|300BLK Subsonic 20-shot
-100-yard Example]].
+[[300BLK Subsonic 20-shot 100-yard Example|300BLK-Subsonic-20-shot-100-yard-Example]].
 
-[[Category:-Examples|Category: Examples]]
+[[Category: Examples|Category:-Examples]]
