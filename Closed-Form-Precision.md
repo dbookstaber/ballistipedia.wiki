@@ -307,7 +307,7 @@ to cover proportion *F* of shots as $CEP(F) = \sigma \sqrt{-2 \ln(1-F)}$. E.g.,
 A lower bound on *σ* is probably that displayed by rail guns in 100-yard
 competition. On average they can place 10 rounds into a quarter-inch
 group, which
-[[as we will see shortly|Predicting-Precision#Spread-Measures]] suggests *σ* =
+[[from what we know of Extreme Spread|Range-Statistics]] suggests *σ* =
 0.070MOA, or under 0.025mil.
 
 The U.S. Precision Sniper Rifle specification requires a statistically
