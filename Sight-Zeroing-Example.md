@@ -23,7 +23,6 @@ simulation.
 
 <figure>
 <img src="media/SighterGroup1.png" alt="SighterGroup1.png" />
-<figcaption>SighterGroup1.png</figcaption>
 </figure>
 
 Based on the first group's center hitting near that point, the sights
@@ -36,17 +35,12 @@ Shots on all of the following targets were simulated with a center at
 
 <figure>
 <img src="media/SighterGroup2.png" alt="SighterGroup2.png" />
-<figcaption>SighterGroup2.png</figcaption>
 </figure>
 
 <figure>
 <img src="media/SighterGroup3.png" alt="SighterGroup3.png" />
-<figcaption>SighterGroup3.png</figcaption>
 </figure>
 
 <figure>
 <img src="media/SighterGroup4.png" alt="SighterGroup4.png" />
-<figcaption>SighterGroup4.png</figcaption>
 </figure>
-
-[[Category: Examples|Category:-Examples]]
