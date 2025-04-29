@@ -6,9 +6,8 @@ compute.
 A typical hunter is interested in the 90% CEP, also called
 R<sub>90</sub>: the radius around point of aim expected to contain 90%
 of shots.
-(<a href="Closed_Form_Precision#Summary_Probabilities" class="wikilink"
-title="As shown previously, R90 = 2.15 σ">As shown previously,
-R<sub>90</sub> = 2.15 <em>σ</em></a>.)
+([[As shown previously|Closed-Form-Precision#Summary-Probabilities]],
+R<sub>90</sub> = 2.15 <em>σ</em>.)
 
 Let $R_{m:n}$ be the *m<sup>th</sup>* smallest radius (i.e.,
 *(n-m+1)<sup>th</sup>* "worst") of *n* sample shots on a target.
@@ -18,9 +17,7 @@ Let $R_{m:n}$ be the *m<sup>th</sup>* smallest radius (i.e.,
 - If you take five shots and throw away the worst, $\hat{R_{90}} \approx 1.5 R_{4:5}$
 
 Note that estimates for *n*\<5 are only effective if you assume that the
-gun is already
-<a href="Closed_Form_Precision#How_many_sighter_shots_do_you_need.3F"
-class="wikilink" title="zeroed">zeroed</a>.
+gun is already [[zeroed|Closed-Form-Precision#How-many-sighter-shots-do-you-need]].
 
 [Monte Carlo simulation here](https://github.com/dbookstaber/ballistipedia/blob/main/Simulations.ipynb)
 as well as [further analysis here](http://lstange.github.io/mcgs/).
@@ -78,9 +75,6 @@ In examples below red circle has radius $R_{1:1}$ and blue
 circle has radius $\hat{R_{90}}$.
 
 > ![OrderStatisticsFig1.png"](media/OrderStatisticsFig1.png)
-> 
-> OrderStatisticsFig1.png
-> 
 
 All impact coordinates were pulled from the same standard bivariate
 normal distribution, but the circles look very different in size, which
