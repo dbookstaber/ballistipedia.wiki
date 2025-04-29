@@ -16,19 +16,17 @@ axis separately.
 [[As described in Closed Form Precision|Closed-Form-Precision#Variance-Estimates]], for variance in one dimension:
 
   
-  $$\hat{\sigma}_x^2 = s_x^2 = \frac{1}{n-1}\sum{(x_i - \bar{x})^2}$$
+$$\hat{\sigma}_x^2 = s_x^2 = \frac{1}{n-1}\sum{(x_i - \bar{x})^2}$$
 
 The confidence interval for variance in one dimension uses
 $\chi^2$ values with (*n* - 1) degrees of freedom:
 
   
-  $$\hat{\sigma}_x^2 \in \left[\, \frac{(n-1)s_x^2}{\chi_{\frac{\alpha}{2},n-1}^2}, \ \frac{(n-1)s_x^2}{\chi_{1-\frac{\alpha}{2},n-1}^2} \,\right]$$
+$$\hat{\sigma}_x^2 \in \left[\, \frac{(n-1)s_x^2}{\chi_{\frac{\alpha}{2},n-1}^2}, \ \frac{(n-1)s_x^2}{\chi_{1-\frac{\alpha}{2},n-1}^2} \,\right]$$
 
 As before, the estimates can be brought into unbiased standard deviation
 terms by multiplying the square root of estimated variance by the
-<a href="Closed_Form_Precision#Gaussian_correction_factor"
-class="wikilink" title="Gaussian correction term">Gaussian correction
-term</a>: $\hat{\sigma}_x=c_G(n) \sqrt{s_x^2}$
+[[Gaussian correction|Closed-Form-Precision#Gaussian-correction-factor]]: $\hat{\sigma}_x=c_G(n) \sqrt{s_x^2}$
 
 # Covering Ellipse
 
@@ -42,9 +40,6 @@ For example, here is a simulation of shots with $\sigma_x=3, \sigma_y=1$
 overlaid with the 50% covering ellipse:
 
 > ![Ellipse50CEP.png"](media/Ellipse50CEP.png)
-> 
-> Ellipse50CEP.png
-> 
 
 # Other target shapes
 
