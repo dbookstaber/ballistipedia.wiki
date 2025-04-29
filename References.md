@@ -130,10 +130,7 @@ Following is a complete list of useful References and Prior Art:
   Propagation, Vol. 66D, No. 2. (*Summarizes and extends Siddiqui,
   1961.*)
 
-***Important Note on Siddiqui**: Siddiqui parameterizes the Rayleigh
-distribution with $\frac{\sigma}{\sqrt{2}}$. Therefore, should you endeavor
-to relate Siddiqui's work to that referenced here and in more modern
-usage, remember that $\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}$.*
+> **Important Note on Siddiqui**: Siddiqui parameterizes the Rayleigh distribution with $\frac{\sigma}{\sqrt{2}}$. Therefore, should you endeavor to relate Siddiqui's work to that referenced here and in more modern usage, remember that $\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}$.
 
 - Strohm, Luke (2013). [**An Introduction to the Sources of Delivery Error for Direct-Fire Ballistic Projectiles** (ARL-TR-6494)](https://apps.dtic.mil/sti/tr/pdf/ADA588846.pdf).
 
@@ -152,20 +149,20 @@ usage, remember that $\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}$.*
 
 # Reference Data
 
-- ![](media/Confidence_Interval_Convergence.xlsx "Confidence_Interval_Convergence.xlsx"):
+- [Confidence_Interval_Convergence.xlsx](https://github.com/dbookstaber/ballistipedia/wiki/media/Confidence_Interval_Convergence.xlsx):
   Shows how precision confidence intervals shrink as sample size
   increases.
 
 <!-- -->
 
-- ![](media/Sigma1RangeStatistics.xls "Sigma1RangeStatistics.xls"): Simulated
+- [Sigma1RangeStatistics.xls](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1RangeStatistics.xls): Simulated
   median, 50%, 80%, and 95% quantiles, plus first four sample moments,
   for shot groups containing 2 to 100 shots, of: Extreme Spread,
   Diagonal, Figure of Merit.
 
 <!-- -->
 
-- ![](media/SymmetricBivariateSigma1.xls "SymmetricBivariateSigma1.xls"):
+- [SymmetricBivariateSigma1.xls](https://github.com/dbookstaber/ballistipedia/wiki/media/SymmetricBivariateSigma1.xls):
   Monte Carlo simulation results validating the
   [[Closed Form Precision|Closed-Form-Precision]] math.
 
