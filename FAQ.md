@@ -56,8 +56,8 @@ common values are listed in the following table:
 | Name | Multiple of *σ* | Shots Covered |
 |----|----|----|
 |  | 1 | 39% |
-| [[CEP|Circular-Error-Probable]] | 1.18 | 50% |
-| [[MR|Describing-Precision#Mean-Radius-.28MR.29]] | 1.25 | 54% |
+| CEP | 1.18 | 50% |
+| MR | 1.25 | 54% |
 |  | 2 | 86% |
 |  | 3 | 99% |
 
