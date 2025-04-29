@@ -2,11 +2,10 @@
 
 <figure>
 <img src="media/Precision_v_Accuracy.png" width="300" alt="Precision_v_Accuracy.png" />
-<figcaption>Precision_v_Accuracy.png</figcaption>
+<figcaption>Precision vs Accuracy</figcaption>
 </figure>
 
- Before going any further
-we need to distinguish precision from accuracy, and show why we care so
+Before going any further we need to distinguish precision from accuracy, and show why we care so
 much about the former, but won't be dealing with the latter at all. Note
 that here we use the specific statistical meaning of these terms, even
 though in casual usage they are often sloppily interchanged.
@@ -28,10 +27,8 @@ system by dialing some knob on the weapon.
 
 <figure>
 <img src="media/PrecisionVsAccuracy2.png" alt="PrecisionVsAccuracy2.png" />
-<figcaption>PrecisionVsAccuracy2.png</figcaption>
 </figure>
 
-  
 
 # Precision in Shooting
 
@@ -39,10 +36,9 @@ When discussing the precision of shooting systems it is typical to
 consider three major subsystems, the weapon, the ammunition, and the
 shooter. However when analyzing a target the only directly observable
 precision is the precision of the whole system. Thus the observable
-error is something like:  
-    $$
-\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Sighting}^2
-$$
+error is something like:
+
+$$\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Sighting}^2$$
 
 On one extreme are devices like [rail guns](http://www.google.com/url?q=http%3A%2F%2Fwww.box.net%2Fshared%2Fstatic%2Fvs86o5rcf9.jpg&sa=D&sntz=1&usg=AFQjCNHgAZE23FQbP9UpZsu5eFClvL4cGQ),
 which are little more than barrels which are overly large and clamped
@@ -82,10 +78,9 @@ sources will be discussed in the following subsections.
 
 In the real world the overall system variance includes measurement
 errors. Conceptually at least each hole position would have some error
-associated with it. So the overall system variance should really be:  
-    $$
-\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Measurement}^2
-$$
+associated with it. So the overall system variance should really be:
+
+$$\sigma_{System}^2 = \sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 + \sigma_{Measurement}^2$$
 
 Unless noted in some special considerations, it is assumed that
 $\sigma_{Measurement}^2$ is insignificant. For example when measuring
@@ -102,25 +97,13 @@ be modified to affect its overall precision. For instance consider a
 these modifications to a rifle:
 
 - Barrel Changes
-
-  
-  
-\- A "bad" barrel can be exchanged for a "good" barrel.
-
-\- It might be possible to fix a "bad" barrel, for example by recrowning
+  - A "bad" barrel can be exchanged for a "good" barrel.
+  - It might be possible to fix a "bad" barrel, for example by recrowning
 the barrel.
 
-- Sights
+- Sights: Iron sights might be replaced by a telescopic sight.
 
-  
-  
-Iron sights might be replaced by a telescopic sight.
-
-- Bedding
-
-  
-  
-The rifle might be bedded to the stock to effectively increase the
+- Bedding:  The rifle might be bedded to the stock to effectively increase the
 mechanical stiffness of the barrel and hence reduce the effects of
 vibrations and vibration harmonics. The mechanical stiffness is
 increased since after bedding the barrel should make the barrel contact
@@ -155,8 +138,7 @@ able to replicate the shooting process so perfectly so as to be an
 insignificant factor in the overall precision of the weapon. In the real
 world this doesn't happen because of a number of factors such as:
 
-- Shooting stance. Perhaps five different stances would need to be
-  considered. Prone, sitting, standing, rested, and bench rested.
+- Shooting stance. Perhaps five different stances would need to be considered. Prone, sitting, standing, rested, and bench rested.
   - Prone, sitting, and standing are done with the shooter not using any
     sort of mechanical support. Precision differences are typically
     observed between such positions with prone the best and standing the
@@ -168,34 +150,18 @@ world this doesn't happen because of a number of factors such as:
     resting on bags, front and rear, to reduce the shooter factor as
     much as possible, but still use a "real" weapon. "Real" weapon in
     the sense that the weapon is one which would be used in the field.
-- An ideal shooter can sight the gun to the exact same point each shot.
-
-  
-  
-No shooter can in fact hold sights absolutely steady. So the shooter
+- An ideal shooter can sight the gun to the exact same point each shot.  No shooter can in fact hold sights absolutely steady. So the shooter
 must be able to release the trigger at the point that the sight is
 crossing the desired POA.
 
-- An ideal shooter would release the trigger consistently.
+- An ideal shooter would release the trigger consistently.  Yanking the trigger for example would cause the sights to move.
 
-  
-  
-Yanking the trigger for example would cause the sights to move.
-
-- An ideal shooter would make perfect shoots regardless of distance.
-
-  
-  
-This requires the shooter to know both the distance to the target
+- An ideal shooter would make perfect shoots regardless of distance.  This requires the shooter to know both the distance to the target
 accurately, and the ability to make the corrections needed between the
 zeroed POA and the target distance.
 
 - An ideal shooter would be able to make the appropriate allowance for
-  wind.
-
-  
-  
-"Appropriate allowance" means good enough in this sense, or as good as
+  wind.  "Appropriate allowance" means good enough in this sense, or as good as
 the best shooter would be able to do.
 
 In the real world, the variations in the above factors, and others, are
@@ -220,14 +186,14 @@ coefficient. In essence such a ballistic coefficient allows for the time
 to the target to be calculated. From this time the projectile drop can
 be calculated.
 
-     $h_{Drop} = \frac{1}{2}gt^2$
+$$h_{Drop} = \frac{1}{2}gt^2$$
 
   
 using gravity constant as 32.2 ft/sec^2, 12 inches in a foot, and
 $t_{flight}$ as the flight time in seconds, then the drop in
 inches is:  
 
-     $h_{Drop} = 193.2 t_{flight}^2$
+$$h_{Drop} = 193.2 t_{flight}^2$$
 
 There is also the concept of *point blank range* which means that the
 difference vertical drop between two distances is insignificant with
@@ -273,16 +239,13 @@ Since perfection is unobtainable, the goal is to simply to make the
 sighting error insignificant. To effectively make the sighting error
 insignificant we should strive for at least:
 
-    $$
-\sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 > 3 \sigma_{Sighting}^2
-$$
+$$\sigma_{Weapon}^2 + \sigma_{Ammunition}^2 + \sigma_{Shooter}^2 > 3 \sigma_{Sighting}^2$$
 
 <figure>
 <img src="media/ShotStatWiki.png" width="67" alt="ShotStatWiki.png" />
-<figcaption>ShotStatWiki.png</figcaption>
 </figure>
 
- Note also that precision shooters will often
+Note also that precision shooters will often
 intentionally align their sights so that groups do *not* center on their
 aiming point so that their aiming point isn't degraded or "shot out" for
 subsequent shots. For example, a common load development target is the
@@ -297,29 +260,23 @@ isn't a complete discourse on ballistics the list isn't intended to be
 exhaustive, but rather illustrative. Consider the following factors for
 a rifle:
 
-Target distance differences  
+#### Target distance differences  
 The ballistic coefficient is determined by ammunition factors, but it
 effects time to target. The shooter must be able to correct for the
 difference in distance between the zero distance and the target
 distance. The muzzle velocity of a firearm is dependent on barrel
 length.
 
-<!-- -->
-
-Cheek weld  
+#### Cheek weld  
 If the rifle has a scope with a large diameter then it might be mounted
 so high above the boreline that the shooter can't get a good check weld
 on the stock.
 
-<!-- -->
-
-Rifle stock length  
+#### Rifle stock length  
 If a rifle stock is too long or too short then the shooter can't
 shoulder the weapon properly.
 
-<!-- -->
-
-Ammunition type  
+#### Ammunition type  
 Firearms are notoriously finicky about ammunition. It is absolutely to
 be expected that a given rifle will shoot the most precisely with a
 particular type of ammunition.
