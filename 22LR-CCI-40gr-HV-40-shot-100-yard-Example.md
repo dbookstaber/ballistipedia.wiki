@@ -32,14 +32,14 @@ which has four sheets:
 
 # Raw Targets
 
-<figure>
-<img src="media/40grCCI_HV_100Yards_String1.jpg" width="499" alt="40grCCI_HV_100Yards_String1.jpg" />
-<figcaption>40grCCI_HV_100Yards_String1.jpg</figcaption>
-</figure>
-<figure>
-<img src="media/40grCCI_HV_100Yards_String2.jpg" width="525" alt="40grCCI_HV_100Yards_String2.jpg" />
-<figcaption>40grCCI_HV_100Yards_String2.jpg</figcaption>
-</figure>
+> ![40grCCI_HV_100Yards_String1.jpg"](media/40grCCI_HV_100Yards_String1.jpg)
+> 
+> 40grCCI_HV_100Yards_String1.jpg
+> 
+> ![40grCCI_HV_100Yards_String2.jpg"](media/40grCCI_HV_100Yards_String2.jpg)
+> 
+> 40grCCI_HV_100Yards_String2.jpg
+> 
 
 # Combined Adjusted Data
 
@@ -48,10 +48,10 @@ indicated, and it happens to fully encompasses exactly 50% of the sample
 shots, although two more (for a total of 55%) are technically inside its
 radius:
 
-<figure>
-<img src="media/22LR_CCI_40gr_HV_40shot.png" alt="22LR_CCI_40gr_HV_40shot.png" />
-<figcaption>22LR_CCI_40gr_HV_40shot.png</figcaption>
-</figure>
+> ![22LR_CCI_40gr_HV_40shot.png"](media/22LR_CCI_40gr_HV_40shot.png)
+> 
+> 22LR_CCI_40gr_HV_40shot.png
+> 
 
 <HR/>
 

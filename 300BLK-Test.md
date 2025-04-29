@@ -432,14 +432,14 @@ bullet jump was a significant contributor to that accuracy.
 
 ## hBN plating
 
-<figure>
-<img src="media/UncoatedFired.jpg" width="320" alt="Micrograph of the beginning of rifled groove engraved on a .30&amp;quot; copper-jacketed bullet." />
-<figcaption>Micrograph of the beginning of rifled groove engraved on a .30&quot; copper-jacketed bullet.</figcaption>
-</figure>
-<figure>
-<img src="media/HBNfired.jpg" width="320" alt="Micrograph of rifled engraving on a .30&amp;quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black)." />
-<figcaption>Micrograph of rifled engraving on a .30&quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black).</figcaption>
-</figure>
+> ![Micrograph of the beginning of rifled groove engraved on a .30&amp;quot; copper-jacketed bullet."](media/UncoatedFired.jpg)
+> 
+> Micrograph of the beginning of rifled groove engraved on a .30&quot; copper-jacketed bullet.
+> 
+> ![Micrograph of rifled engraving on a .30&amp;quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black)."](media/HBNfired.jpg)
+> 
+> Micrograph of rifled engraving on a .30&quot; copper-jacketed bullet that was impact-plated with hBN (which appears in black).
+> 
 Testing the impact-plated bullets in both stainless and 4140 barrels,
 coated or uncoated, shows the bullet coating actually *adversely impacts
 performance*: **muzzle velocity is slightly higher, velocity dispersion

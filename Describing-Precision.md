@@ -64,10 +64,10 @@ Following are common measurements used in the industry:
 
 # Measures
 
-<figure>
-<img src="media/SCAR17_150gr_100yd.png" width="365" alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
-<figcaption>Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls</figcaption>
-</figure>
+> ![Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls"](media/SCAR17_150gr_100yd.png)
+> 
+> Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls
+> 
 Eight different measures have been used to characterize the dispersion
 of bullet holes in a sample target. Some are easier to calculate than
 others.

@@ -131,9 +131,9 @@ Following is a complete list of useful References and Prior Art:
   1961.*)
 
 ***Important Note on Siddiqui**: Siddiqui parameterizes the Rayleigh
-distribution with $\frac{\sigma}{\sqrt{2}}$. Therefore, should you endeavor to
-relate Siddiqui's work to that referenced here and in more modern usage,
-remember that $\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}$.*
+distribution with $\frac{\sigma}{\sqrt{2}}$. Therefore, should you endeavor
+to relate Siddiqui's work to that referenced here and in more modern
+usage, remember that $\sigma_{modern} = \sqrt{2} \sigma_{Siddiqui}$.*
 
 - Strohm, Luke (2013). [**An Introduction to the Sources of Delivery Error for Direct-Fire Ballistic Projectiles** (ARL-TR-6494)](https://apps.dtic.mil/sti/tr/pdf/ADA588846.pdf).
 

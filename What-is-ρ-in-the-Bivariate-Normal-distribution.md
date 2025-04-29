@@ -7,27 +7,8 @@ equation was postulated with a parameter $\rho$.
       \exp\left(
         -\frac{1}{2(1-\rho^2)}\left[ \frac{(h-\mu_h)^2}{\sigma_h^2} + \frac{(v-\mu_v)^2}{\sigma_v^2} - \frac{2\rho(h-\mu_h)(v-\mu_v)}{\sigma_h \sigma_v} \right]
       \right)
-  $$
-
-First a bit of explanation about what $\rho$ is. Assuming
-that two variables are correlated, a simple correlation to propose is
-that the two variables are linearly correlated. Thus for some point
-$i$ the equation of interest is:  
-   $v_i = v_0 + b h_i + \epsilon_i$
-
-Where $v_0$ is the intercept along the vertical axis,
-$b$ is the slope of the line, and $\epsilon_i$
-is the error in the $i$<sup>th</sup> measurement.
-Rearranging the equation for $\epsilon_i$:  
-   $\epsilon_i = v_i - v_0 - b h_i $
-
-Given the locations $(h_i, v_i)$ of the shots in the group on
-the target, the coefficients $v_0$ and
-$b$ are calculated to give a "best" fit to the data.
-The "best" fit is deemed to be when the sum of the squares of the errors
-(SSE) is minimized.
-
-$$SSE = \sum_{i=1}^n \epsilon_i^2 = \sum_{i=1}^n \lbrace v_i - v_0 - b h_i \rbrace^2$$
+$$First a bit of explanation about what $\rho$ is. Assuming that two variables are correlated, a simple correlation to propose is that the two variables are linearly correlated. Thus for some point $i$ the equation of interest is:      $v_i = v_0 + b h_i + \epsilon_i$  Where $v_0$ is the intercept along the vertical axis, $b$ is the slope of the line, and $\epsilon_i$ is the error in the $i$<sup>th</sup> measurement. Rearranging the equation for $\epsilon_i$:      $\epsilon_i = v_i - v_0 - b h_i $  Given the locations $(h_i, v_i)$ of the shots in the group on the target, the coefficients $v_0$ and $b$ are calculated to give a "best" fit to the data. The "best" fit is deemed to be when the sum of the squares of the errors (SSE) is minimized.$$
+SSE = \sum_{i=1}^n \epsilon_i^2 = \sum_{i=1}^n \lbrace v_i - v_0 - b h_i \rbrace^2$$
 
 There are two examples of best fits lines shown below. The graph on the
 right shows the "residuals" from the fit line as vertical line segments
@@ -35,15 +16,13 @@ from the horizontal value which is assumed to be absolutely accurate to
 the vertical value which is assumed to contain the error. Values above
 the line are positive and values below the line are negative.
 
-<figure>
-<img src="media/800px-Linear_regression.png" width="200" alt="800px-Linear_regression.png" />
-<figcaption>800px-Linear_regression.png</figcaption>
-</figure>
-
-<figure>
-<img src="media/Linear_least_squares_example.png" width="200" alt="Linear_least_squares_example.png" />
-<figcaption>Linear_least_squares_example.png</figcaption>
-</figure>
+> ![800px-Linear_regression.png"](media/800px-Linear_regression.png)
+> 
+> 800px-Linear_regression.png
+> > ![Linear_least_squares_example.png"](media/Linear_least_squares_example.png)
+> 
+> Linear_least_squares_example.png
+> 
 
 With the "best line" fit, then the correlation coefficient
 $\rho$ is given by the equation:  
@@ -52,41 +31,37 @@ $\rho$ is given by the equation:
   
 {\| class="wikitable"
 
-\| <figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
-**!! CAREFUL !!**[Correlation does not prove causation](http://en.wikipedia.org/wiki/Correlation_does_not_imply_causation)
+\| > ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+> **!! CAREFUL !!**[Correlation does not prove causation](http://en.wikipedia.org/wiki/Correlation_does_not_imply_causation)
 \|}
 
 The figure below shows some examples of the correlation coefficients for
-data fit to lines. The sign of $\rho$ is from the slope
-of the line. In terms of the absolute value of $\rho$,
+data fit to lines. The sign of $\rho$ is from the slope of
+the line. In terms of the absolute value of $\rho$,
 $\mid \rho \mid = 0 $ means that there is no correlation (i.e. the
 points are totally random) to $\mid \rho \mid = 1 $ which means that the
 is perfect correlation (i.e. all points are exactly on the line).
 
-<figure>
-<img src="media/Correlation_coefficient.png" width="400" alt="Correlation_coefficient.png" />
-<figcaption>Correlation_coefficient.png</figcaption>
-</figure>
+> ![Correlation_coefficient.png"](media/Correlation_coefficient.png)
+> 
+> Correlation_coefficient.png
+> 
 
   
 {\| class="wikitable"
 
-\| <figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
- **!! CAREFUL !!** Blithely accepting the
+\| > ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+>  **!! CAREFUL !!** Blithely accepting the
 correlation coefficient as gospel is foolish. The residuals should be
 eyeballed in an effort to determine if there is some problem in the
-fitting. <figure>
-<img src="media/800px-Anscombe&#39;s_quartet_3.png" width="300" alt="800px-Anscombe&amp;#39;s_quartet_3.png" />
-<figcaption>800px-Anscombe&#39;s_quartet_3.png</figcaption>
-</figure>  
+fitting. > ![800px-Anscombe&amp;#39;s_quartet_3.png"](media/800px-Anscombe&#39;s_quartet_3.png)
+> 
+> 800px-Anscombe&#39;s_quartet_3.png
+>   
 The four sets of points, [Anscombe's quartet](http://en.wikipedia.org/wiki/Anscombe%27s_quartet), have the
 same fit line and the same correlation coefficient. \|}
 
@@ -100,12 +75,10 @@ degree lines bisecting the horizontal and vertical axes.
   
 {\| class="wikitable"
 
-\| <figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
- For any sample of shots, if there is a linear
+\| > ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+>  For any sample of shots, if there is a linear
 relationship between the horizontal and vertical positions of a shot,
 then the point $(\mu_h, \mu_v)$ would be on the line. Thus with the
 axes translated to $(\mu_h, \mu_v)$ $b$ would not

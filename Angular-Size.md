@@ -1,13 +1,9 @@
 # Conversion between absolute and angular size units
 
-<figure>
-<img src="media/AnglesCircle.jpg" width="236" alt="Angle $\varphi$
-(degree) with corresponding arc length $x$ (radian) in
-the unit circle." />
-<figcaption>Angle $\varphi$
-(degree) with corresponding arc length $x$ (radian) in
-the unit circle.</figcaption>
-</figure>
+> ![Angle $\varphi$ (degree) with corresponding arc length $x$ (radian) in the unit circle."](media/AnglesCircle.jpg)
+> 
+> Angle $\varphi$ (degree) with corresponding arc length $x$ (radian) in the unit circle.
+> 
 
 As mentioned in [[Describing Precision|Describing-Precision]], group size is
 often measured in terms of its angular diameter in addition to reporting
@@ -40,16 +36,17 @@ angular size units.
 
   
 ## Calculating the angular diameter of an object
-<figure>
-<img src="media/AnglesCenter.jpg" width="417" alt="Angular diameter of object with absolute size $s$ at distance to target $d$. Right triangle formed by $d$ and object of size $s/2$. $s$ corresponds to angle $\alpha$ (degree) and arc length $x$ (radian)." />
-<figcaption>Angular diameter of object with absolute size $s$ at distance to target $d$. Right triangle formed by $d$ and object of size $s/2$. $s$ corresponds to angle $\alpha$ (degree) and arc length $x$ (radian).</figcaption>
-</figure>
+> ![Angular diameter of object with absolute size $s$ at distance to target $d$. Right triangle formed by $d$ and object of size $s/2$. $s$ corresponds to angle $\alpha$ (degree) and arc length $x$ (radian)."](media/AnglesCenter.jpg)
+> 
+> Angular diameter of object with absolute size $s$ at distance to target $d$. Right triangle formed by $d$ and object of size $s/2$. $s$ corresponds to angle $\alpha$ (degree) and arc length $x$ (radian).
+> 
 
 The angle $\alpha$ subtended by an object of size
 $s$ at distance $d$ can be
 calculated from the right triangle with hypotenuse of length
 $d$ and cathetus of length $s/2$ as
-$$\tan\left(\frac{\alpha}{2}\right) = \frac{s}{2} \cdot \frac{1}{d}$$, therefore $$\alpha = 2 \cdot \arctan\left(\frac{s}{2 d}\right)$$.
+$$\tan\left(\frac{\alpha}{2}\right) = \frac{s}{2} \cdot \frac{1}{d}$$
+, therefore $$\alpha = 2 \cdot \arctan\left(\frac{s}{2 d}\right)$$.
 
 Assuming that the result from functions $\tan(\cdot)$ and
 $\arctan(\cdot)$ is in radian, and that distance to target
@@ -63,7 +60,8 @@ $d$ and $s$**:
   $s=1$ inch at $d=100$ yards
   ($= 3600$ inch) is 1 SMOA. Conversion factors to/from MOA
   are $$\frac{21600}{\pi} \cdot \arctan\left(\frac{1}{2 \cdot 3600}\right) \approx 0.95493$$ (fairly close to $3/\pi$), and
-  $$\frac{\pi}{21600} \cdot \frac{1}{\arctan(1/7200)} \approx 1.04720$$ (fairly close to $\pi/3$).
+$$\frac{\pi}{21600} \cdot \frac{1}{\arctan(1/7200)} \approx 1.04720$$
+ (fairly close to $\pi/3$).
   Therefore: $$\alpha = \frac{\pi}{21600} \cdot \frac{1}{\arctan(1/7200)} \cdot \frac{21600}{\pi} \cdot \arctan\left(\frac{s}{2 d}\right) = \frac{1}{\arctan(1/7200)} \cdot \arctan\left(\frac{s}{2 d}\right)$$
 - Arc length $x$ in mrad: $x = 2000 \cdot \arctan\left(\frac{s}{2 d}\right)$
 - Arc length $x$ in NATO mil: $$x = \frac{6400}{\pi} \cdot \arctan\left(\frac{s}{2 d}\right)$$
@@ -81,7 +79,8 @@ target $d$**:
 - From angle $\alpha$ in SMOA: $$s = \frac{21600}{\pi} \cdot \arctan\left(\frac{1}{7200}\right) \cdot 2 \cdot d \cdot \tan\left(\alpha \cdot \frac{\pi}{21600}\right)$$
 - From arc length $x$ in mrad: $s = 2 \cdot d \cdot \tan(x / 2000)$
 - From arc length $x$ in NATO mil:
-  $$s = 2 \cdot d \cdot \tan\left(x \cdot \frac{\pi}{6400}\right)$$
+$$s = 2 \cdot d \cdot \tan\left(x \cdot \frac{\pi}{6400}\right)$$
+
 
 Similarly, we obtain the following **formulas for distance to target
 $d$ given absolute object size $s$
@@ -91,37 +90,20 @@ and angle $\alpha$**:
 - From angle $\alpha$ in SMOA: $$d = \frac{s}{2} \cdot \frac{1}{\tan(\alpha \cdot \arctan(1/7200))}$$
 - From arc length $x$ in mrad: $d = \frac{s}{2} \cdot \frac{1}{\tan(x / 2000)}$
 - From arc length $x$ in NATO mil:
-  $$d = \frac{s}{2} \cdot \frac{1}{\tan(x \cdot \pi/6400)}$$
+$$d = \frac{s}{2} \cdot \frac{1}{\tan(x \cdot \pi/6400)}$$
+
 
 ## Less accurate calculation of angular size
 
-<figure>
-<img src="media/AnglesSit.jpg" width="334" alt="Object &amp;quot;sits&amp;quot; on line of sight:
-right triangle formed by distance to target $d$ and
-object of size $s$. $s$ corresponds
-to angle $\alpha&amp;#039;$ (degree) and arc length
-$x&amp;#039;$ (radian)." />
-<figcaption>Object &quot;sits&quot; on line of sight:
-right triangle formed by distance to target $d$ and
-object of size $s$. $s$ corresponds
-to angle $\alpha&#039;$ (degree) and arc length
-$x&#039;$ (radian).</figcaption>
-</figure>
+> ![Object &quot;sits&quot; on line of sight: right triangle formed by distance to target $d$ and object of size $s$. $s$ corresponds to angle $\alpha&#039;$ (degree) and arc length $x&#039;$ (radian)."](media/AnglesSit.jpg)
+> 
+> Object "sits" on line of sight: right triangle formed by distance to target $d$ and object of size $s$. $s$ corresponds to angle $\alpha'$ (degree) and arc length $x'$ (radian).
+> 
 
-<figure>
-<img src="media/AnglesCmp.jpg" width="410" alt="Comparison between actual angular
-diameter $\alpha$ (red) and the approximate angular size
-$\alpha&amp;#039;$ (blue) as well as between arc lengths
-$x$ (red) and $x&amp;#039;$ (blue)
-corresponding to $s$ at distance
-$d$." />
-<figcaption>Comparison between actual angular
-diameter $\alpha$ (red) and the approximate angular size
-$\alpha&#039;$ (blue) as well as between arc lengths
-$x$ (red) and $x&#039;$ (blue)
-corresponding to $s$ at distance
-$d$.</figcaption>
-</figure>
+> ![Comparison between actual angular diameter $\alpha$ (red) and the approximate angular size $\alpha&#039;$ (blue) as well as between arc lengths $x$ (red) and $x&#039;$ (blue) corresponding to $s$ at distance $d$."](media/AnglesCmp.jpg)
+> 
+> Comparison between actual angular diameter $\alpha$ (red) and the approximate angular size $\alpha'$ (blue) as well as between arc lengths $x$ (red) and $x'$ (blue) corresponding to $s$ at distance $d$.
+> 
 
 Sometimes, a slightly different angular size is reported as
 corresponding to absolute size $s$ at distance

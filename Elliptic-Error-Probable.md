@@ -41,10 +41,10 @@ are given by the Rayleigh quantile function:
 For example, here is a simulation of shots with $\sigma_x=3, \sigma_y=1$
 overlaid with the 50% covering ellipse:
 
-<figure>
-<img src="media/Ellipse50CEP.png" width="470" alt="Ellipse50CEP.png" />
-<figcaption>Ellipse50CEP.png</figcaption>
-</figure>
+> ![Ellipse50CEP.png"](media/Ellipse50CEP.png)
+> 
+> Ellipse50CEP.png
+> 
 
 # Other target shapes
 

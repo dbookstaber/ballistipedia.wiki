@@ -2,10 +2,10 @@
 
 # Symmetric Bivariate Normal Shots Imply Rayleigh Distributed Distances
 
-<figure>
-<img src="media/Bivariate.png" width="400" alt="Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ." />
-<figcaption>Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ.</figcaption>
-</figure>
+> ![Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ."](media/Bivariate.png)
+> 
+> Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ.
+> 
 After factoring out the known sources of asymmetry in the bivariate
 normal model we might conclude that shot groups are sufficiently
 symmetric that we can assume $\sigma_x = \sigma_y$. In the case of the
@@ -166,6 +166,7 @@ Now the confidence intervals are given by the following:
   $$s^2 \in \left[ \frac{2(n-1) s^2}{\chi_L^2}, \ \frac{2(n-1) s^2}{\chi_U^2} \right]$$, or in equivalent Rayleigh terms
 $$\widehat{\sigma_R^2} \in \left[ \frac{\sum r^2}{\chi_L^2}, \ \frac{\sum r^2}{\chi_U^2} \right]$$
 
+
 Since convexity in the numerator and denominator cancel out, no
 correction factors are needed to compute the confidence interval on the
 Rayleigh parameter itself:
@@ -178,12 +179,10 @@ distribution is very close to the MLE: $$\widehat{\sigma} \approx \sqrt{\frac{\s
 
 ### How large a sample do we need?
 
-<figure>
-<img src="media/ConfidenceIntervals.png" width="450" alt="ConfidenceIntervals.png" />
-<figcaption>ConfidenceIntervals.png</figcaption>
-</figure>
-
- Confidence intervals are a
+> ![ConfidenceIntervals.png"](media/ConfidenceIntervals.png)
+> 
+> ConfidenceIntervals.png
+>  Confidence intervals are a
 function of both the sample size and the sample sigma. The adjacent
 chart shows the 95% confidence intervals in terms of the estimated σ so
 we can see how the interval tightens as sample size increases.
@@ -197,10 +196,10 @@ the parameter σ itself. At 20 it's just under 50%. It takes a group of
 
 ### The 3-shot Group
 
-<figure>
-<img src="media/3ShotSample.png" width="210" alt="Sample 3-shot group with 1/2&amp;quot; extreme spread. Sample center is in red. Each shot has r = .29&amp;quot;." />
-<figcaption>Sample 3-shot group with 1/2&quot; extreme spread. Sample center is in red. Each shot has r = .29&quot;.</figcaption>
-</figure>
+> ![Sample 3-shot group with 1/2&amp;quot; extreme spread. Sample center is in red. Each shot has r = .29&amp;quot;."](media/3ShotSample.png)
+> 
+> Sample 3-shot group with 1/2&quot; extreme spread. Sample center is in red. Each shot has r = .29&quot;.
+> 
 A rifle builder sends you a
 <a href="FAQ#How_meaningful_is_a_3-shot_precision_guarantee.3F"
 class="wikilink" title="3-shot group">3-shot group</a> measuring ½"
@@ -236,10 +235,10 @@ is somewhere in the range from approximately 0.2MOA to 0.6MOA.
 
 # Using *σ*
 
-<figure>
-<img src="media/RayleighProcess.png" width="250" alt="Rayleigh distribution of shots given σ" />
-<figcaption>Rayleigh distribution of shots given σ</figcaption>
-</figure>
+> ![Rayleigh distribution of shots given σ"](media/RayleighProcess.png)
+> 
+> Rayleigh distribution of shots given σ
+> 
 The *σ* we have carefully sampled and estimated is the parameter for the
 Rayleigh distribution with probability density function
 $\frac{x}{\sigma^2}e^{-x^2/2\sigma^2}$. The associated Cumulative Distribution Function
@@ -275,7 +274,8 @@ limit the true value of one is a constant multiple of the other.)
 ## Circular Error Probable (CEP)
 
 For the Rayleigh distribution, the 50%-Circular Error Probable is
-$$CEP(0.5) = \sigma \sqrt{\ln(4)} \ \approx 1.18 \ \sigma$$. 50% of shots should fall within a circle with
+$$CEP(0.5) = \sigma \sqrt{\ln(4)} \ \approx 1.18 \ \sigma$$
+. 50% of shots should fall within a circle with
 this radius around the point-of-aim. See
 [[Circular Error Probable|Circular-Error-Probable]] for a more
 detailed discussion.
@@ -330,10 +330,10 @@ precision standard for light rifles.
 
 ## How many sighter shots do you need?
 
-<figure>
-<img src="media/3ShotSighterError.png" width="265" alt="99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim." />
-<figcaption>99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim.</figcaption>
-</figure>
+> ![99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim."](media/3ShotSighterError.png)
+> 
+> 99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim.
+> 
 How many shots do you need to zero your scope? As detailed in
 [[Sighter Distribution|Sighter-Distribution]] we know that the
 distance from the true center of a "sighting group" of *n* shots has a

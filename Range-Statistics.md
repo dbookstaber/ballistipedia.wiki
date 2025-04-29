@@ -2,10 +2,10 @@
 
 # Range Statistics
 
-<figure>
-<img src="media/RangeStatistics.png" width="455" alt="Median values for size statistics when σ = 1. Bands cover 50% of samples around each median." />
-<figcaption>Median values for size statistics when σ = 1. Bands cover 50% of samples around each median.</figcaption>
-</figure>
+> ![Median values for size statistics when σ = 1. Bands cover 50% of samples around each median."](media/RangeStatistics.png)
+> 
+> Median values for size statistics when σ = 1. Bands cover 50% of samples around each median.
+> 
 The three measures that vary with *n*
 ([[Extreme Spread|Describing-Precision#Extreme-Spread]],
 [[Diagonal|Describing-Precision#Diagonal]], and
@@ -94,10 +94,10 @@ The required data and formulas for this calculation can be found in
 
 ## Efficient Estimators
 
-<figure>
-<img src="media/Extreme_Spread_Relative_Efficiency.png" width="400" alt="Relative Efficiency of Extreme Spread estimation by group size." />
-<figcaption>Relative Efficiency of Extreme Spread estimation by group size.</figcaption>
-</figure>
+> ![Relative Efficiency of Extreme Spread estimation by group size."](media/Extreme_Spread_Relative_Efficiency.png)
+> 
+> Relative Efficiency of Extreme Spread estimation by group size.
+> 
 If our goal is to characterize a range statistic using the least number
 of shots then we should pick our group size carefully.
 [[Kolbe|Prior-Art#Kolbe.2C-2010.2C-Group-Statistics]] et. al. noted that for any desired error and

@@ -45,7 +45,8 @@ Notes:
 
 Let's assume the following for an Extreme Spread measurements for the
 **population values**:  
-$$\sigma_{ES}^2 = \sigma_{ES,Weapon}^2 + \sigma_{ES,Ammunition}^2 + \sigma_{ES,shooter}^2$$  
+$$\sigma_{ES}^2 = \sigma_{ES,Weapon}^2 + \sigma_{ES,Ammunition}^2 + \sigma_{ES,shooter}^2$$
+  
 $\sigma_{ES,Weapon}^2 = 0.30$ inches
 
 $\sigma_{ES,Ammunition(1)}^2 = 0.50$ inches
@@ -57,13 +58,15 @@ $\sigma_{ES,Shooter}^2 = 0.40$ inches
 ### What is the expected precision, $\sigma_{ES(1)}$, for type 1 ammo?
 
 Substituting for the values into the general equation:  
-$$\sigma_{ES(1)}^2 = 0.30^2 + 0.50^2 + 0.40^2 = 0.50$$  
+$$\sigma_{ES(1)}^2 = 0.30^2 + 0.50^2 + 0.40^2 = 0.50$$
+  
 thus $\sigma_{ES(1)} = \sqrt{0.5} = 0.707 $ inches  
 
 ### What is the expected precision, $\sigma_{ES(2)}$, for type 2 ammo?
 
 Substituting for the values into the general equation:  
-$$\sigma_{ES(2)}^2 = 0.30^2 + 0.70^2 + 0.40^2 = 0.740 $$  
+$$\sigma_{ES(2)}^2 = 0.30^2 + 0.70^2 + 0.40^2 = 0.740$$
+  
 thus $\sigma_{ES(2)} = \sqrt{0.5} = 0.860 $ inches  
 
 ### From the population values, what is the expected difference between Type(1) and Type(2) ammo?
@@ -71,7 +74,8 @@ thus $\sigma_{ES(2)} = \sqrt{0.5} = 0.860 $ inches
 ## Examples Using Experimental System Errors Of The Populations
 
 Given:  
-$$s_{ES}^2 = s_{ES,Weapon}^2 + s_{ES,Ammunition}^2 + s_{ES,shooter}^2$$  
+$$s_{ES}^2 = s_{ES,Weapon}^2 + s_{ES,Ammunition}^2 + s_{ES,shooter}^2$$
+  
 $s_{ES(1)} = 0.707 $ inches, i.e. ammunition type 1  
 $s_{ES(2)} = 0.860 $ inches, i.e. ammunition type 2  
 
@@ -80,7 +84,8 @@ $s_{ES(2)} = 0.860 $ inches, i.e. ammunition type 2
 **There is a nasty surprise in this.**
 
 The precision with which this measurement can be made is very poor.  
-$$\sigma_{diff}^2 = \sigma_{ES(1)}^2 + \sigma_{ES(2)}^2$$ inches  
+$$\sigma_{diff}^2 = \sigma_{ES(1)}^2 + \sigma_{ES(2)}^2$$
+ inches  
 or:  
 $\sigma_{diff} = \sqrt{0.707^2 + 0.860^2} = 1.113$ inches  
 The nasty surprise is that while variances can be subtracted to get

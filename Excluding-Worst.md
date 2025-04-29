@@ -17,29 +17,29 @@ Here are some examples. Worst shot is marked with a red triangle. Solid
 red line is extreme spread. Dashed blue line is extreme spread excluding
 worst shot.
 
-<figure>
-<img src="media/Ex0-1.png" width="800" alt="Ex0-1.png" />
-<figcaption>Ex0-1.png</figcaption>
-</figure>
+> ![Ex0-1.png"](media/Ex0-1.png)
+> 
+> Ex0-1.png
+> 
 
 By convenient coincidence, extreme spread after excluding worst shot in
 a 10-shot group is about the same as extreme spread of regular 5-shot
 group.
 
-<figure>
-<img src="media/Ex1-1.png" width="800" alt="Ex1-1.png" />
-<figcaption>Ex1-1.png</figcaption>
-</figure>
+> ![Ex1-1.png"](media/Ex1-1.png)
+> 
+> Ex1-1.png
+> 
 
 In presence of outliers this metric performs even better. The example
 below shows contaminated normal distribution: to simulate outliers,
 random 3% of shots were pulled from distribution with standard deviation
 three times higher than usual.
 
-<figure>
-<img src="media/Ex2-1.png" width="800" alt="Ex2-1.png" />
-<figcaption>Ex2-1.png</figcaption>
-</figure>
+> ![Ex2-1.png"](media/Ex2-1.png)
+> 
+> Ex2-1.png
+> 
 
 Any ideas how to call this metric? Moderate spread? Less extreme spread?
 Trimmed group size?

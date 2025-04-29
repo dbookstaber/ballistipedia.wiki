@@ -1,11 +1,9 @@
 |                                                              |
 |--------------------------------------------------------------|
-| <figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
- This page is a draft and needs review!  |
+| > ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+>  This page is a draft and needs review!  |
 
 # Experimental Summary
 
@@ -109,12 +107,10 @@ bullet caliber subtracted to get a c-t-c measurement.
   
 {\| class="wikitable"
 
-\| <figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
- A cheap ($10-$20) vernier caliper
+\| > ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+>  A cheap ($10-$20) vernier caliper
 works fine. There is no need for a \$2,000 one that measures to
 1/10,000<sup>th</sup> of an inch and has National Bureau of Standards
 calibration. The vernier caliper is nice for the c-t-c measurement

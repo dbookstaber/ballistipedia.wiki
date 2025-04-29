@@ -237,7 +237,8 @@ density function:
   $$f(r,\sigma)=\frac{r}{\sigma^2}e^{−r^2/2\sigma^2}$$
 
 The [[unbiased estimator for the parameter σ|Closed-Form-Precision#Rayleigh-Estimates]] comes from $\widehat{\sigma^2} = \frac{\sum r_i^2}{2(n−1)}$, with confidence
-$$\widehat{\sigma^2} \sim \frac{\sum r^2}{\chi_{2n-2}^2}$$.
+$$\widehat{\sigma^2} \sim \frac{\sum r^2}{\chi_{2n-2}^2}$$
+.
 
 ### Simulation
 

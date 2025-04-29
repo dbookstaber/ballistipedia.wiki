@@ -19,10 +19,10 @@
 
 ## What is sigma (*σ*) and what does it mean?
 
-<figure>
-<img src="media/Bivariate.png" width="400" alt="Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ." />
-<figcaption>Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ.</figcaption>
-</figure>
+> ![Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ."](media/Bivariate.png)
+> 
+> Distribution of samples from a symmetric bivariate normal distribution. Axis units are multiples of σ.
+> 
 *σ* ("sigma") is a single number that characterizes precision. In
 statistics *σ* represents [standard deviation](http://en.wikipedia.org/wiki/Standard_deviation), which is a
 measure of dispersion, and which is a parameter for the [normal distribution](http://en.wikipedia.org/wiki/Normal_distribution).
@@ -43,10 +43,10 @@ Shooting precision is described using
 class="wikilink" title="typical values of σ">typical values of
 <em>σ</em></a> are things like 0.1mil or 0.5MOA.
 
-<figure>
-<img src="media/RayleighProcess.png" width="250" alt="Rayleigh distribution of shots given σ" />
-<figcaption>Rayleigh distribution of shots given σ</figcaption>
-</figure>
+> ![Rayleigh distribution of shots given σ"](media/RayleighProcess.png)
+> 
+> Rayleigh distribution of shots given σ
+> 
 With respect to shooting precision the meaning of *σ* has an analog to
 the "[68-95-99.7 rule](http://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule)" for
 standard deviation: The 39-86-99 rule. I.e., we expect 39% of shots to
@@ -111,10 +111,10 @@ There are two qualifications to the preceding:
 
 ## What is the best number of shots per group?
 
-<figure>
-<img src="media/Extreme_Spread_Relative_Efficiency.png" width="400" alt="Relative Efficiency of Extreme Spread estimation by group size." />
-<figcaption>Relative Efficiency of Extreme Spread estimation by group size.</figcaption>
-</figure>
+> ![Relative Efficiency of Extreme Spread estimation by group size."](media/Extreme_Spread_Relative_Efficiency.png)
+> 
+> Relative Efficiency of Extreme Spread estimation by group size.
+> 
 [[Five or six|Range-Statistics#Efficient-Estimators]].
 
 If you intend to use "group size" (e.g., Extreme Spread) to estimate
@@ -128,10 +128,10 @@ practically just as good.
 
 ## How many shots do I need to sight in?
 
-<figure>
-<img src="media/3ShotSighterError.png" width="265" alt="99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim." />
-<figcaption>99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim.</figcaption>
-</figure>
+> ![99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim."](media/3ShotSighterError.png)
+> 
+> 99% shooting errors expected from 3-shot sighting groups, which on average impact .7σ from the Point of Aim.
+> 
 It is impossible to perfectly align a sight with a gun's center of
 impact because if there is any dispersion in the gun's point of impact
 the center can only be estimated. The problem of sighting in a gun is

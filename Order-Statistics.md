@@ -77,10 +77,10 @@ $\hat{R_{90}} = 3 R_{1:1}$
 In examples below red circle has radius $R_{1:1}$ and blue
 circle has radius $\hat{R_{90}}$.
 
-<figure>
-<img src="media/OrderStatisticsFig1.png" width="800" alt="OrderStatisticsFig1.png" />
-<figcaption>OrderStatisticsFig1.png</figcaption>
-</figure>
+> ![OrderStatisticsFig1.png"](media/OrderStatisticsFig1.png)
+> 
+> OrderStatisticsFig1.png
+> 
 
 All impact coordinates were pulled from the same standard bivariate
 normal distribution, but the circles look very different in size, which
@@ -89,8 +89,8 @@ means that the variance of the estimate is quite high.
 ***Details***
 
 Here’s the math behind the magic number 3. Assume miss radiuses of
-individual shots follow Rayleigh distribution with
-$\sigma = 1$. Its probability density function is
+individual shots follow Rayleigh distribution with $\sigma = 1$.
+Its probability density function is
 
   
 $f(x)=x e^{-\frac{x^2}{2}}$
@@ -119,6 +119,7 @@ which should be equal to 10%:
   
 $$\int_{0}^{\infty}f(x)\left(1-F(kx)\right) dx = \int_{0}^{\infty}x e^{-\frac{x^2}{2}} e^{-\frac{k^2 x^2}{2}} dx = (1 - 90\%)$$
 
+
 This equation is easy to solve on paper, but it will soon get more
 interesitng so why not warm [Maxima](http://maxima.sourceforge.net) up
 now to find $k$.
@@ -134,10 +135,10 @@ then $$\hat{R_{90}} = \sqrt{2} R_{3:3} \approx 1.4 R_{3:3}$$
 In examples below red circle has radius $R_{3:3}$ and blue
 circle has radius $\hat{R_{90}}$.
 
-<figure>
-<img src="media/OrderStatisticsFig3.png" width="800" alt="OrderStatisticsFig3.png" />
-<figcaption>OrderStatisticsFig3.png</figcaption>
-</figure>
+> ![OrderStatisticsFig3.png"](media/OrderStatisticsFig3.png)
+> 
+> OrderStatisticsFig3.png
+> 
 
 ***Details***
 
@@ -148,15 +149,18 @@ shots is
   
 $$f_{m:n}(x)=\frac{n!}{(m-1)!(n-m)!}\left(F(x)\right)^{m-1}\left(1-F(x)\right)^{n-m}f(x)$$
 
+
 For $m=3$ and $n=3$
 
   
 $$f_{3:3}(x)=\frac{3!}{(3-1)!(3-3)!}\left(F(x)\right)^{3-1}\left(1-F(x)\right)^{3-3}f(x)=3\left(F(x)\right)^{2}f(x)=3\left(1-e^{-\frac{x^2}{2}}\right)^{2} x e^{-\frac{x^2}{2}}$$
 
+
 Integrating over all values of $x$
 
   
 $$\int_{0}^{\infty}f_{3:3}(x) (1-F(kx)) dx = \int_{0}^{\infty}3\left(1-e^{-\frac{x^2}{2}}\right)^{2} x e^{-\frac{x^2}{2}} e^{-\frac{k^2 x^2}{2}} dx = (1 - 90\%)$$
+
 
 Solving for $k$, we get
 
@@ -172,14 +176,15 @@ more shots we can finally do something about them: look at the
   
 $$\hat{\sigma} \approx 0.7 R_{4:5} \quad \therefore \quad \hat{R_{90}} \approx 1.5 R_{4:5}$$
 
+
 In examples below red circle has radius $R_{4:5}$
 (4<sup>th</sup>-smallest miss radius in a 5-shot group), and blue circle
 has radius $\hat{R_{90}}$.
 
-<figure>
-<img src="media/OrderStatisticsFig5.png" width="800" alt="OrderStatisticsFig5.png" />
-<figcaption>OrderStatisticsFig5.png</figcaption>
-</figure>
+> ![OrderStatisticsFig5.png"](media/OrderStatisticsFig5.png)
+> 
+> OrderStatisticsFig5.png
+> 
 
 ***Details***
 
@@ -191,9 +196,10 @@ $R_{m:n}$ is
   
 $$m \approx 0.79681(n+1)-0.39841+\frac{1.16312}{n+1}$$
 
-For $n=5$ optimum estimator is $m=5$,
-but $m=4$ is not far behind (relative efficiency 96.3%)
-and is less sensitive to outliers. There is a sharp drop after that,
+
+For $n=5$ optimum estimator is $m=5$, but
+$m=4$ is not far behind (relative efficiency 96.3%) and
+is less sensitive to outliers. There is a sharp drop after that,
 relative efficiency of $m=3$ (median miss radius) is
 76.3%.
 
@@ -203,15 +209,18 @@ $n$ shots is
   
 $$f_{m:n}(x)=\frac{n!}{(m-1)!(n-m)!}\left(F(x)\right)^{m-1}\left(1-F(x)\right)^{n-m}f(x)$$
 
+
 For $m=4$ and $n=5$
 
   
 $$f_{4:5}(x) = \frac{5!}{(4-1)!(5-4)!}\left(F(x)\right)^{4-1}\left(1-F(x)\right)^{5-4}f(x) = 20\left(F(x)\right)^{3}\left(1-F(x)\right)f(x) = 20\left(1-e^{-\frac{x^2}{2}}\right)^{3} e^{-\frac{x^2}{2}} x e^{-\frac{x^2}{2}}$$
 
+
 Integrating over all values of $x$
 
   
 $$\int_{0}^{\infty}f_{4:5}(x) (1-F(kx)) dx = \int_{0}^{\infty} 20\left(1-e^{-\frac{x^2}{2}}\right)^{3} e^{-\frac{x^2}{2}} x e^{-\frac{x^2}{2}} x e^{-\frac{k^2 x^2}{2}} dx = (1 - 90\%)$$
+
 
 Solving for $k$
 
@@ -248,6 +257,7 @@ can plug into our *σ* estimator to get
 
   
 $$\hat{\sigma} = c_G(2n-1)\sqrt{\frac{n \widehat{R^2}}{2(n-1)}} \approx \sqrt{\frac{10}{18}(0.4913 R^2_{(6)} + 0.3030 R^2_{(9)})} \approx \sqrt{0.28 R^2_{(6)} + 0.17 R^2_{(9)})}$$
+
 
 Here is a sample 10-shot target with this calculation:
 ![](media/10-shotOrderStatistics1.png "10-shotOrderStatistics1.png")

@@ -29,9 +29,9 @@ analysis.
 
 # Target Data
 
-<figure>
-<img src="media/300BLK_Subsonic_Handloads_100yds.png" width="600" alt="300BLK_Subsonic_Handloads_100yds.png" />
-<figcaption>300BLK_Subsonic_Handloads_100yds.png</figcaption>
-</figure>
+> ![300BLK_Subsonic_Handloads_100yds.png"](media/300BLK_Subsonic_Handloads_100yds.png)
+> 
+> 300BLK_Subsonic_Handloads_100yds.png
+> 
 
 [[Category: Examples|Category:-Examples]]

@@ -46,9 +46,9 @@ with
 
 # Target Data
 
-<figure>
-<img src="media/300BLK_Subsonic_Target_w_MV_Adjustment.png" alt="300BLK_Subsonic_Target_w_MV_Adjustment.png" />
-<figcaption>300BLK_Subsonic_Target_w_MV_Adjustment.png</figcaption>
-</figure>
+> ![300BLK_Subsonic_Target_w_MV_Adjustment.png"](media/300BLK_Subsonic_Target_w_MV_Adjustment.png)
+> 
+> 300BLK_Subsonic_Target_w_MV_Adjustment.png
+> 
 
 [[Category: Examples|Category:-Examples]]

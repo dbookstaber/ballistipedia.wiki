@@ -1,5 +1,8 @@
 <figure>
-![](media/Covering_circle.jpg)
+> ![](media/Covering_circle.jpg)
+> 
+> 
+> 
 </figure>
 
 The figure to the right illustrates the difference between the Covering

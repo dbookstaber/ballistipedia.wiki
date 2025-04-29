@@ -69,12 +69,11 @@ If you kept your sight zeroed and marked every shot taken with a given
 rifle and lot of ammunition, after 1000 shots[^2] your aggregated target
 would look something like this:
 
-<figure>
-<img src="media/1000Shots.png" alt="1000 shot simulation. Dots represent the center of each hit,
-not the size of the holes cut by the bullets." />
-<figcaption>1000 shot simulation. Dots represent the center of each hit,
-not the size of the holes cut by the bullets.</figcaption>
-</figure>
+> ![1000 shot simulation. Dots represent the center of each hit, not the size of the holes cut by the bullets."](media/1000Shots.png)
+> 
+> 1000 shot simulation. Dots represent the center of each hit,
+> not the size of the holes cut by the bullets.
+> 
 
 It doesn’t matter how accurate or inaccurate your gun: its shot
 distribution is the same as the one that produced this picture. The only

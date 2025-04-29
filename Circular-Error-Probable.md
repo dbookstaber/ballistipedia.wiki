@@ -6,14 +6,12 @@ The Circular Error Probable $CEP(p)$ for
 $p \in [0,1)$ is the estimated radius of the smallest circle that is expected to cover proportion $p$ of the shot group. Some authors restrict the name "CEP" to the case of $p = 0.5$, and refer to, e.g., $R95$ for $p = 0.95$. We make no such distinction here. How $CEP(p)$ should be estimated depends on what assumptions are made regarding the distribution of radial errors, i.e., the distribution of miss distances of shots to the point of aim (POA). In turn, the distribution of radial error depends on the bivariate distribution of ***x***- and ***y***-coordinates of the shots. If the ***x**''- and***y**''-coordinates of the shots follow a bivariate normal distribution, the radial error around the POA can follow one of several distributions, depending on the cirumstances (Beckmann [[1962|CEP-literature#Beckmann1962]];
 [[1964|CEP-literature#Beckmann1964]]):
 
-<figure>
-<img src="media/radialErrorDistributions.jpg" width="400" alt="Distribution of radial error (red arrow) in different kinds
-of bivariate normal distribution. POA = point of aim, POI = mean point
-of impact" />
-<figcaption>Distribution of radial error (red arrow) in different kinds
-of bivariate normal distribution. POA = point of aim, POI = mean point
-of impact</figcaption>
-</figure>
+> ![Distribution of radial error (red arrow) in different kinds of bivariate normal distribution. POA = point of aim, POI = mean point of impact"](media/radialErrorDistributions.jpg)
+> 
+> Distribution of radial error (red arrow) in different kinds
+> of bivariate normal distribution. POA = point of aim, POI = mean point
+> of impact
+> 
 
 1.  **Rayleigh**: When the true center of the coordinates and the POA
     coincide, the radial error around the POA in a bivariate
@@ -206,9 +204,8 @@ reasonable values of ***p*** and ellipticity.
   the true distribution not only in mean and variance but also in
   skewness. Both the Grubbs-Pearson and Grubbs-Patnaik estimators are
   easy to calculate with standard software as long as the central
-  $\chi^{2}$-distribution is available (as it is, for
-  example, in
-  [[spreadsheets|Measuring-Tools#Spreadsheet-Analysis]]).
+  $\chi^{2}$-distribution is available (as it is, for example,
+  in [[spreadsheets|Measuring-Tools#Spreadsheet-Analysis]]).
 - If systematic accuracy bias is taken into account, the Grubbs-Liu
   estimator has the theoretical advantage over the Grubbs-Pearson
   estimator that the approximating distribution matches the true

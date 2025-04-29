@@ -179,14 +179,12 @@ measurement.
 
 # Dispersion Measures about COI
 
-<figure>
-<img src="media/raleigh.jpg" width="365" alt="When shots are dispersed circularly about the true COI,
-then the distance from each shot to the true COI follows a Rayleigh
-distribution." />
-<figcaption>When shots are dispersed circularly about the true COI,
-then the distance from each shot to the true COI follows a Rayleigh
-distribution.</figcaption>
-</figure>
+> ![When shots are dispersed circularly about the true COI, then the distance from each shot to the true COI follows a Rayleigh distribution."](media/raleigh.jpg)
+> 
+> When shots are dispersed circularly about the true COI,
+> then the distance from each shot to the true COI follows a Rayleigh
+> distribution.
+> 
 
 Different measures have been used to characterize the precision of
 bullet holes in a sample target. The measures detailed below are
@@ -208,12 +206,10 @@ quality, the same quality, or better quality.
 <table>
 <tbody>
 <tr>
-<td><p><figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
- '''</p></td>
+<td><p>> ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+>  '''</p></td>
 <td><p>CAREFUL</p></td>
 <td><p><strong>An old adage:</strong>A fool with a tool is still a
 fool.'''<br />
@@ -251,10 +247,10 @@ discussion of that measure.
 
 ### [[Circular Error Probable|Circular-Error-Probable]] (CEP)
 
-<figure>
-<img src="media/SCAR17_150gr_100yd.png" width="365" alt="Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls" />
-<figcaption>Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls</figcaption>
-</figure>
+> ![Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls"](media/SCAR17_150gr_100yd.png)
+> 
+> Precision Measures diagrammed on a 10-shot 100-yard group. Data in Media:SCAR17_150gr_100yd.xls
+> 
 CEP(p), for $0 \leq p \leq 1$, is the radius of the smallest circle,
 centered at the COI, that is expected to cover proportion *p* of the
 shot group. When *p* is not indicated it is assumed to be CEP(0.5),
@@ -308,10 +304,10 @@ averaging the horizontal and vertical ranges as:
 
 ### Elliptical Error Probable (EEP)
 
-<figure>
-<img src="media/Hoyt.jpg" width="250" alt="Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution." />
-<figcaption>Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution.</figcaption>
-</figure>
+> ![Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution."](media/Hoyt.jpg)
+> 
+> Hoyt Distribution - If the shots dispersed about the true COI in an elliptical pattern which has its major axis at an angle to the coordinate axes, then the distances from the shots to the true COI follow the Hoyt distribution.
+> 
 The EEP(p) is analogous to the Circular Error Probable (CEP), in that
 covers proportion *p* of the shot group with $0 \leq p \le 1$, the
 ellipse being centered about the COI. When *p* is not indicated it is
@@ -381,7 +377,8 @@ the *average* of both ranges to be calculated?"
 
 The FOM is averaging the horizontal and vertical ranges. The Diagonal
 uses square root of the horizontal and vertical ranges squared.  
-$$D = \sqrt{(h_{max} - h_{min})^2 + (v_{max} - v_{min})^2)}$$  
+$$D = \sqrt{(h_{max} - h_{min})^2 + (v_{max} - v_{min})^2)}$$
+  
 
 ### Horizontal and Vertical Variances
 
@@ -442,9 +439,9 @@ require an extraordinary amount of experimental data.
 
 The Radial Standard Deviation (RSD) is typically defined as
 $\sqrt{\sigma_h^2 + \sigma_v^2}$ in the literature. It is proportional to the
-constant coefficient, the Rayleigh shape parameter $\Re$,
-in the Rayleigh distribution equation, and has therefore served as a
-useful reference to that constant.
+constant coefficient, the Rayleigh shape parameter
+$\Re$, in the Rayleigh distribution equation, and has
+therefore served as a useful reference to that constant.
 
    $RSD = \Re \sqrt{2}$
 
@@ -457,8 +454,8 @@ In terms of the Rayleigh shape parameter $\Re$:
 In spite of the rather sexy name there is nothing special about the RSD.
 Since the Raleigh distribution has a single constant to be fitted, any
 of its expressions which is directly proportional to to
-$\Re$ would have the same relative error (i.e. error as
-a %) as the fitted constant $\Re$.
+$\Re$ would have the same relative error (i.e. error as a
+%) as the fitted constant $\Re$.
 
 Using a "standard deviation" as a measure also lacks a certain intuitive
 feel. The other measures are all in linear units (or angular
@@ -481,14 +478,12 @@ shot values are weighted more heavily.
 
 ### String Length (SL) Method
 
-<figure>
-<img src="media/Rice.jpg" width="250" alt="Rice Distribution - The distances of the shots to the true
-COI follow a Rayleigh distribution, but the distances of the shots to
-the offset center of the target follow a Rice distribution." />
-<figcaption>Rice Distribution - The distances of the shots to the true
-COI follow a Rayleigh distribution, but the distances of the shots to
-the offset center of the target follow a Rice distribution.</figcaption>
-</figure>
+> ![Rice Distribution - The distances of the shots to the true COI follow a Rayleigh distribution, but the distances of the shots to the offset center of the target follow a Rice distribution."](media/Rice.jpg)
+> 
+> Rice Distribution - The distances of the shots to the true
+> COI follow a Rayleigh distribution, but the distances of the shots to
+> the offset center of the target follow a Rice distribution.
+> 
 
 This is what could be called an "old-fashion" method for measuring a
 shooters skill. There are variations of the method as well.
@@ -606,12 +601,10 @@ robust estimators</a>.
 
 |  |
 |----|
-| <figure>
-<img src="media/Bullseye.jpg" width="50" alt="Bullseye.jpg" />
-<figcaption>Bullseye.jpg</figcaption>
-</figure>
-
- "The difference between theory and practice is larger in practice than in theory." |
+| > ![Bullseye.jpg"](media/Bullseye.jpg)
+> 
+> Bullseye.jpg
+>  "The difference between theory and practice is larger in practice than in theory." |
 
   
 

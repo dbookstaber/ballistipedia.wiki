@@ -24,8 +24,8 @@ interested in the dispersion component, since the center point of impact
 is controlled by
 [[sighting in the gun|FAQ#How-many-shots-do-I-need-to-sight-in.3F]] (i.e., adjusting its
 aiming device). Therefore we will assume that a gunner can dial
-$\mu \approx 0$ and leave that parameter out of the question in what
-follows.
+$\mu \approx 0$ and leave that parameter out of the question in
+what follows.
 
 Since we are interested in shot dispersion on a two-dimensional target
 we will look at a [bivariate normal distribution](http://en.wikipedia.org/wiki/Bivariate_normal_distribution),
