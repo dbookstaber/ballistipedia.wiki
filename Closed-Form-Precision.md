@@ -23,7 +23,7 @@ normal distribution, and the parameter that produces the following pdf
 for the Rayleigh distribution**:
 
   
-  $\frac{x}{\sigma^2}e^{-x^2/2\sigma^2}$
+$$\frac{x}{\sigma^2}e^{-x^2/2\sigma^2}$$
 
 Where the bivariate normal distribution describes the coordinates (*x*,
 *y*) of shots on target, the Rayleigh distribution describes the
@@ -41,7 +41,7 @@ will almost certainly be some distance from the true center, and thus
 underestimate the true distance of the sample shots to the distribution
 center. (Average distance from sample center to true center is listed in
 the second column of
-[[Media:Sigma1ShotStatistics.ods|Media:Sigma1ShotStatistics.ods]].)
+[Sigma1ShotStatistics.ods](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1ShotStatistics.ods).)
 The Rayleigh model describes the distribution of shots from the
 (unobservable) true center. When the center is unknown we have to use
 the sample center, and we fall back on characteristics of the normal
@@ -55,8 +55,8 @@ formulas.
 Note that all of these correction factors are \> 1, are significant for
 very small *n*, and converge towards 1 as $n \to \infty$. Their
 values are listed for *n* up to 100 in
-[[Media:Sigma1ShotStatistics.ods|Media:Sigma1ShotStatistics.ods]].
-![](media/SymmetricBivariate.c "SymmetricBivariate.c") uses Monte Carlo
+[Sigma1ShotStatistics.ods](https://github.com/dbookstaber/ballistipedia/wiki/media/Sigma1ShotStatistics.ods).
+[SymmetricBivariate.c](https://github.com/dbookstaber/ballistipedia/wiki/media/SymmetricBivariate.c) uses Monte Carlo
 simulation to confirm that their application produces valid corrected
 estimates.
 
@@ -64,8 +64,7 @@ estimates.
 
 The Bessel correction removes bias in sample variance.
 
-  
-  $c_{B}(n) = \frac{n}{n-1}$
+$$c_{B}(n) = \frac{n}{n-1}$$
 
 ### [Gaussian correction factor](http://en.wikipedia.org/wiki/Unbiased_estimation_of_standard_deviation#Results_for_the_normal_distribution)
 
@@ -73,7 +72,7 @@ The Gaussian correction (sometimes called $c_4$) removes
 bias introduced by taking the square root of variance.
 
   
-  $$\frac{1}{c_{G}(n)} \equiv c_4 = \sqrt{\frac{2}{n-1}}\,\frac{\Gamma\left(\frac{n}{2}\right)}{\Gamma\left(\frac{n-1}{2}\right)} \, = \, 1 - \frac{1}{4n} - \frac{7}{32n^2} - \frac{19}{128n^3} + O(n^{-4})$$
+$$\frac{1}{c_{G}(n)} \equiv c_4 = \sqrt{\frac{2}{n-1}}\,\frac{\Gamma\left(\frac{n}{2}\right)}{\Gamma\left(\frac{n-1}{2}\right)} \, = \, 1 - \frac{1}{4n} - \frac{7}{32n^2} - \frac{19}{128n^3} + O(n^{-4})$$
 
 The third-order approximation is adequate. The following spreadsheet
 formula gives a more direct calculation:  $c_{G}(n)$
@@ -86,7 +85,7 @@ $\sigma^2$. The following[^2] corrects for the concavity
 introduced by taking the square root to get *σ*.
 
   
-  $$c_{R}(n) = \frac {\Gamma(N)\sqrt{N}} {\Gamma\left(N + \frac 1 2\right)} =c_G(2n+1)$$
+$$c_{R}(n) = \frac {\Gamma(N)\sqrt{N}} {\Gamma\left(N + \frac 1 2\right)} =c_G(2n+1)$$
 
 To avoid overflows this is better calculated using log-gammas, as in the
 following spreadsheet formula:
@@ -163,7 +162,8 @@ For example, using spreadsheet functions we have $\chi_L^2$ =
 Now the confidence intervals are given by the following:
 
   
-  $$s^2 \in \left[ \frac{2(n-1) s^2}{\chi_L^2}, \ \frac{2(n-1) s^2}{\chi_U^2} \right]$$, or in equivalent Rayleigh terms
+$$s^2 \in \left[ \frac{2(n-1) s^2}{\chi_L^2}, \ \frac{2(n-1) s^2}{\chi_U^2} \right]$$, or in equivalent Rayleigh terms:
+
 $$\widehat{\sigma_R^2} \in \left[ \frac{\sum r^2}{\chi_L^2}, \ \frac{\sum r^2}{\chi_U^2} \right]$$
 
 
@@ -171,21 +171,17 @@ Since convexity in the numerator and denominator cancel out, no
 correction factors are needed to compute the confidence interval on the
 Rayleigh parameter itself:
 
-  
-  $$\widehat{\sigma} \in \left[ \sqrt{\frac{\sum r^2}{\chi_L^2}}, \ \sqrt{\frac{\sum r^2}{\chi_U^2}} \right]$$
+$$\widehat{\sigma} \in \left[ \sqrt{\frac{\sum r^2}{\chi_L^2}}, \ \sqrt{\frac{\sum r^2}{\chi_U^2}} \right]$$
 
 Note that for large *n* the median of this $\chi^2$
 distribution is very close to the MLE: $$\widehat{\sigma} \approx \sqrt{\frac{\sum r^2}{\chi_{50\%}^2}}$$
 
 ### How large a sample do we need?
 
-> ![ConfidenceIntervals.png"](media/ConfidenceIntervals.png)
+> ![ConfidenceIntervals.png](media/ConfidenceIntervals.png)
 > 
-> ConfidenceIntervals.png
->  Confidence intervals are a
-function of both the sample size and the sample sigma. The adjacent
-chart shows the 95% confidence intervals in terms of the estimated σ so
-we can see how the interval tightens as sample size increases.
+
+Confidence intervals are a function of both the sample size and the sample sigma. The adjacent chart shows the 95% confidence intervals in terms of the estimated σ so we can see how the interval tightens as sample size increases.
 
 With a sample of 10 shots our 95% confidence interval is 77% as large as
 the parameter σ itself. At 20 it's just under 50%. It takes a group of
@@ -418,13 +414,7 @@ $F(t|0, \sigma) - F(t|ε, \sigma)$.
 
 # References
 
-<references />
-
-  
-
-<HR/>
-
-<B>Next:</B> [[Examples|:Category:Examples]]
+<B>Next:</B> [[Examples]]
 
 [^1]: <a href="Prior_Art#Hogema.2C_2005.2C_Shot_group_statistics"
     class="wikilink"
