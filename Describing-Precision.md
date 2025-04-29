@@ -84,7 +84,6 @@ is called "x-bar" and defined as $\bar{x} \equiv \sum_{}^n x_i / n$.
 shot.)
 
 ## Mean Radius (MR)
-
   
   $\bar{R} = \sum_{}^n r_i / n$ where $$r_i = \sqrt{(x_i - \bar{x})^2 + (y_i - \bar{y})^2}$$
 
@@ -95,7 +94,13 @@ CEP may be casually interchanged.
 
 ## [[Circular Error Probable|Circular-Error-Probable]] (CEP)
 
-CEP(*p*), for $p \in [0, 1)$, is the expected radius of the smallest circle that covers proportion *p* of the shot group. When *p* is not indicated it is assumed to be 50%, which is the true **median shot radius**. ## Horizontal and Vertical Variance   $$\sigma_h^2 = \frac{\sum^{n}(x_i - \bar{x})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(y_i - \bar{y})^2}{n - 1}$$ (Often these will be given as standard deviations, which is just the square root of variance.) ## Radial Standard Deviation (RSD) RSD is typically defined in the [[Prior Art|Prior-Art]] as
+CEP(*p*), for $p \in [0, 1)$, is the expected radius of the smallest circle that covers proportion *p* of the shot group. When *p* is not indicated it is assumed to be 50%, which is the true **median shot radius**.
+
+## Horizontal and Vertical Variance
+$$\sigma_h^2 = \frac{\sum^{n}(x_i - \bar{x})^2}{n - 1}, \quad \sigma_v^2 = \frac{\sum^{n}(y_i - \bar{y})^2}{n - 1}$$
+(Often these will be given as standard deviations, which is just the square root of variance.)
+
+## Radial Standard Deviation (RSD) RSD is typically defined in the [[Prior Art|Prior-Art]] as
 $\sqrt{\sigma_x^2 + \sigma_y^2}$. This does not express the standard deviation of
 shot radii. However it turns out to be $\sqrt{2}$ times the
 biased estimator of the [[Closed Form Precision|Closed-Form-Precision]] model and has
@@ -112,9 +117,8 @@ elliptic integral.
 In the special case that $\sigma_x = \sigma_y$ then, per the Rayleigh
 model described in [[Closed Form Precision|Closed-Form-Precision]], we get the
 following simple formula:
-
-  
-  $RSD = \sigma \sqrt{\frac{4 - \pi}{2}}$
+ 
+$$RSD = \sigma \sqrt{\frac{4 - \pi}{2}}$$
 
 ## Diagonal
 
