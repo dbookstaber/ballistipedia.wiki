@@ -1,4 +1,4 @@
-**NOTE:** This wiki [attempts to mirror](https://github.com/dbookstaber/mediawiki-to-github) http://ballistipedia.com/ but (as of 2025) falls short because GitHub wikis ... don't support many formatting features.
+**NOTE:** This wiki [attempts to mirror](https://github.com/dbookstaber/mediawiki-to-github) http://ballistipedia.com/ but (as of 2025) falls short because GitHub wikis ... don't support many formatting features.  Look instead at https://dbookstaber.github.io/ballistipedia
 
 ***
 
